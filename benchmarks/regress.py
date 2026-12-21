@@ -15,7 +15,7 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def compile_corpus(root, destination, manifest):
+def compile_corpus(root, destination, manifest, *, version=2):
     # No questions, labels or fixtures are available during synthesis.
     records = {}
     for name, digest in manifest.items():
@@ -28,7 +28,7 @@ def compile_corpus(root, destination, manifest):
         p.mkdir(parents=True, exist_ok=False)
         shutil.copyfile(src, p / "SKILL.md")
         start = time.monotonic()
-        spec = build(p)
+        spec = build(p, version=version)
         graph = compile_skill(p)
         seconds = time.monotonic() - start
         (p / "diagram.mmd").write_text(graph.get_graph().draw_mermaid())
@@ -36,6 +36,7 @@ def compile_corpus(root, destination, manifest):
             raise ValueError("copy changed")
         records[name] = dict(
             source=digest,
+            version=spec["version"],
             artifact=sha(p / "skill.graph.yaml"),
             nodes=len(spec["nodes"]),
             seconds=seconds,
@@ -45,7 +46,7 @@ def compile_corpus(root, destination, manifest):
     return records
 
 
-def run_row(path, question, choices, inputs, client=None):
+def run_row(path, question, choices, inputs, client=None, *, operation=None):
     """No answer key is accepted here."""
     calls = []
 
@@ -57,7 +58,7 @@ def run_row(path, question, choices, inputs, client=None):
         )
         return answer
 
-    graph = compile_skill(path, model=record if client else None)
+    graph = compile_skill(path, model=record if client else None, operation=operation)
     start = time.monotonic()
     out = graph.invoke({"input": dict(batch=inputs, task=question, choices=choices)})
     return dict(
@@ -125,18 +126,26 @@ def main():
         parser.add_argument(name, type=Path)
     parser.add_argument("--endpoint")
     parser.add_argument("--model")
+    parser.add_argument("--plan-version", type=int, choices=(2, 3), default=2)
     parser.add_argument(
         "--compare",
         action="store_true",
         help="Also send the full Markdown and a no-skill control to the endpoint",
     )
+    parser.add_argument(
+        "--auto-operation",
+        action="store_true",
+        help="Select v3 operations without per-case operation hints",
+    )
     a = parser.parse_args()
+    if a.auto_operation and a.plan_version != 3:
+        parser.error("--auto-operation requires --plan-version 3")
     if a.compare and not a.endpoint:
         parser.error("--compare requires an endpoint")
     if bool(a.endpoint) != bool(a.model):
         parser.error("pass endpoint and model together")
     manifest = json.loads(a.manifest.read_text())
-    compile_corpus(a.source, a.output, manifest)
+    compile_corpus(a.source, a.output, manifest, version=a.plan_version)
     rows = json.loads(a.cases.read_text())
     if len(rows) != len(manifest) or {r["name"] for r in rows} != set(manifest):
         raise ValueError("corpus mismatch")
@@ -152,7 +161,14 @@ def main():
         for mode, handler in [("native", None)] + (
             [("hybrid", client)] if client else []
         ):
-            result = run_row(path, row["question"], row["labels"], data, handler)
+            result = run_row(
+                path,
+                row["question"],
+                row["labels"],
+                data,
+                handler,
+                operation="auto" if a.auto_operation else row.get("operation"),
+            )
             (path / f"{mode}.json").write_text(json.dumps(result, indent=2))
             print(row["name"], mode, result["status"], len(result["calls"]), flush=True)
         if a.compare:

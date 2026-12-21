@@ -1,0 +1,289 @@
+{
+  "dialogue-parser": {
+    "task_sha256": "035dd4a72fdd09a122800c096acb99e9a1c00fa066f5797e36ce468e3e34ff3d",
+    "control": {
+      "task": "dialogue-parser",
+      "arm": "oracle",
+      "reward": 1.0,
+      "passed": 6,
+      "tests": 6,
+      "artifacts": {
+        "dialogue.json": "3fe57d1ffcf51427d756fd3a5d6625980890e59c9b5d93d7d2784ef7a8c6525d",
+        "dialogue.dot": "86c37a8b216825c541f065a7f4abddc6c12826d9d258209c187d95e1cb29952a"
+      },
+      "exit": 0,
+      "image": "sha256:60f22838336e2d7ca84d99fffa663e92b59c2cfe2fd183fec359993b78d0c382"
+    },
+    "rows": [
+      {
+        "task": "dialogue-parser",
+        "arm": "none",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "f4da7b0f9aded87ef1d1696170343de262704b6789ab34a65a569faeb9463839",
+        "seconds": 28.766,
+        "usage": {
+          "prompt_tokens": 453,
+          "completion_tokens": 733,
+          "total_tokens": 1186
+        },
+        "finish": "stop",
+        "response_sha256": "5bd4a0c6b8fc82539ee05edfb6b66e2935fa260b837a45c25f259d53852e13d6",
+        "route": {
+          "via": "direct"
+        },
+        "code_sha256": "6bfd4b86bbbe961a183de19e33611d4c251a39a137660157a785d854211ea25a",
+        "reward": 0.0,
+        "passed": 0,
+        "tests": 6,
+        "artifacts": {},
+        "exit": 1,
+        "image": "sha256:60f22838336e2d7ca84d99fffa663e92b59c2cfe2fd183fec359993b78d0c382",
+        "gateway": {
+          "ts": "2026-12-21T20:50:09Z",
+          "latency_ms": 28744.2
+        }
+      },
+      {
+        "task": "dialogue-parser",
+        "arm": "v3",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "141289f5d38b8bef5d01e0861619ffb0bbaccc171a4f702b766d81a874773641",
+        "seconds": 27.545,
+        "usage": {
+          "prompt_tokens": 678,
+          "completion_tokens": 709,
+          "total_tokens": 1387
+        },
+        "finish": "stop",
+        "response_sha256": "afad283b953a945c23d6632aedd6112405bc2cd26d83719a358d1e4f08db1103",
+        "route": {
+          "via": "model",
+          "selection": "missing_or_unsupported_task"
+        },
+        "code_sha256": "9e8ef5f85931813a5bc1dea8c1b40fbe65e1680c4da630556255a673413fe98e",
+        "reward": 0.0,
+        "passed": 0,
+        "tests": 6,
+        "artifacts": {},
+        "exit": 1,
+        "image": "sha256:60f22838336e2d7ca84d99fffa663e92b59c2cfe2fd183fec359993b78d0c382",
+        "gateway": {
+          "ts": "2026-12-21T20:50:37Z",
+          "latency_ms": 27523.7
+        }
+      },
+      {
+        "task": "dialogue-parser",
+        "arm": "text",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "0ec4bc8fca4d271ec0347edc0a5fa80791a0b47a87e6aec060a7322f77a062c6",
+        "seconds": 35.189,
+        "usage": {
+          "prompt_tokens": 1035,
+          "completion_tokens": 821,
+          "total_tokens": 1856
+        },
+        "finish": "stop",
+        "response_sha256": "4e1efc1f3022d6314e22cfe791ff20ce1dbe2bb84fb9a7c0c9de097a5c4caaca",
+        "route": {
+          "via": "direct"
+        },
+        "code_sha256": "dcf4bcf660ee73835d7c582d954c1dc64b06a37f5461a0310b7fe7c96ff45fda",
+        "reward": 0.0,
+        "passed": 0,
+        "tests": 6,
+        "artifacts": {},
+        "exit": 1,
+        "image": "sha256:60f22838336e2d7ca84d99fffa663e92b59c2cfe2fd183fec359993b78d0c382",
+        "gateway": {
+          "ts": "2026-12-21T20:51:13Z",
+          "latency_ms": 35170.6
+        }
+      },
+      {
+        "task": "dialogue-parser",
+        "arm": "v2",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "141289f5d38b8bef5d01e0861619ffb0bbaccc171a4f702b766d81a874773641",
+        "seconds": 30.342,
+        "usage": {
+          "prompt_tokens": 678,
+          "completion_tokens": 709,
+          "total_tokens": 1387
+        },
+        "finish": "stop",
+        "response_sha256": "afad283b953a945c23d6632aedd6112405bc2cd26d83719a358d1e4f08db1103",
+        "route": {
+          "via": "model",
+          "selection": null
+        },
+        "code_sha256": "9e8ef5f85931813a5bc1dea8c1b40fbe65e1680c4da630556255a673413fe98e",
+        "reward": 0.0,
+        "passed": 0,
+        "tests": 6,
+        "artifacts": {},
+        "exit": 1,
+        "image": "sha256:60f22838336e2d7ca84d99fffa663e92b59c2cfe2fd183fec359993b78d0c382",
+        "gateway": {
+          "ts": "2026-12-21T20:51:44Z",
+          "latency_ms": 30316.0
+        }
+      }
+    ],
+    "empty": {
+      "task": "dialogue-parser",
+      "arm": "empty",
+      "reward": 0.0,
+      "passed": 0,
+      "tests": 6,
+      "artifacts": {},
+      "exit": null,
+      "image": "sha256:60f22838336e2d7ca84d99fffa663e92b59c2cfe2fd183fec359993b78d0c382"
+    }
+  },
+  "llm-prefix-cache-replay": {
+    "task_sha256": "ce254bf1259f258f7f7663959f4f512e5720c8c3730bfdf94e7418d482d1e7d3",
+    "control": {
+      "task": "llm-prefix-cache-replay",
+      "arm": "oracle",
+      "reward": 1.0,
+      "passed": 6,
+      "tests": 6,
+      "artifacts": {
+        "report.json": "7195d32e538214dbb6fd674e0aa634097dd3901102216a42a6fb78ba16494a4d"
+      },
+      "exit": 0,
+      "image": "sha256:bc0baefbd2e3d31c8a7bbc665cb34463e2f616230955542f35256416003b4241"
+    },
+    "empty": {
+      "task": "llm-prefix-cache-replay",
+      "arm": "empty",
+      "reward": 0.0,
+      "passed": 0,
+      "tests": 6,
+      "artifacts": {},
+      "exit": null,
+      "image": "sha256:bc0baefbd2e3d31c8a7bbc665cb34463e2f616230955542f35256416003b4241"
+    },
+    "rows": [
+      {
+        "task": "llm-prefix-cache-replay",
+        "arm": "v2",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "365f33a5a8e19c6be6f4693a67486251540ad8fdf8d9f4d68fd9492fc515424a",
+        "seconds": 45.588,
+        "usage": {
+          "prompt_tokens": 1497,
+          "completion_tokens": 701,
+          "total_tokens": 2198
+        },
+        "finish": "stop",
+        "response_sha256": "3f7abf204d6edf2011d10ffb043af6c75a315b7c858e357e3d0a84cdebcc1d66",
+        "route": {
+          "via": "model",
+          "selection": null
+        },
+        "code_sha256": "799e6d1126ceb61183bfa153cd1dc619d2495ea4ea5788c416274b41d212f014",
+        "reward": 0.0,
+        "passed": 1,
+        "tests": 6,
+        "artifacts": {
+          "report.json": "4dedce01442d3b5efeca7cd43f44b3c9271dd3fe1826ae3d55ab0a3b157e697b"
+        },
+        "exit": 0,
+        "image": "sha256:bc0baefbd2e3d31c8a7bbc665cb34463e2f616230955542f35256416003b4241",
+        "gateway": {
+          "ts": "2026-12-21T20:52:30Z",
+          "latency_ms": 45565.1
+        }
+      },
+      {
+        "task": "llm-prefix-cache-replay",
+        "arm": "text",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "08f5f1fb6c4ecac916ed686162ed8ee9521d2ee42445c1e3b23af2f01471eb41",
+        "seconds": 324.289,
+        "usage": {
+          "prompt_tokens": 3986,
+          "completion_tokens": 935,
+          "total_tokens": 4921
+        },
+        "finish": "stop",
+        "response_sha256": "4b198c1244ad70fd1cdb394883a7a2dc0e7b72dc72e42ae9c090457483d9495e",
+        "route": {
+          "via": "direct"
+        },
+        "code_sha256": "780ba4fe66a92d4676422aaaf8a389e77c4bdffae5fcddc93b9a972e855fd34e",
+        "reward": 0.0,
+        "passed": 0,
+        "tests": 6,
+        "artifacts": {},
+        "exit": 1,
+        "image": "sha256:bc0baefbd2e3d31c8a7bbc665cb34463e2f616230955542f35256416003b4241",
+        "gateway": {
+          "ts": "2026-12-21T20:59:33Z",
+          "latency_ms": 323836.8
+        }
+      },
+      {
+        "task": "llm-prefix-cache-replay",
+        "arm": "v3",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "379191742f3dd3990fd9dc9dc4eda739dd30fe2fac89ea4d1258ccea26653d8a",
+        "seconds": 131.042,
+        "usage": {
+          "prompt_tokens": 2087,
+          "completion_tokens": 753,
+          "total_tokens": 2840
+        },
+        "finish": "stop",
+        "response_sha256": "b3086686ba5295de33e486695bba01efc63511ce48d7f3309978a6bd485a1ecb",
+        "route": {
+          "via": "model",
+          "selection": "missing_or_unsupported_task"
+        },
+        "code_sha256": "ad24f00203d2a08e9aa596efeaa1f515c9a8254a53f830bb14f978055ca1cd4b",
+        "reward": 0.0,
+        "passed": 0,
+        "tests": 6,
+        "artifacts": {},
+        "exit": 1,
+        "image": "sha256:bc0baefbd2e3d31c8a7bbc665cb34463e2f616230955542f35256416003b4241",
+        "gateway": {
+          "ts": "2026-12-21T21:01:48Z",
+          "latency_ms": 130905.3
+        }
+      },
+      {
+        "task": "llm-prefix-cache-replay",
+        "arm": "none",
+        "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+        "prompt_sha256": "5c161df8866b6b3e446d3d2ae17946b88176a3e3af08c2c741cade221650b886",
+        "seconds": 79.463,
+        "usage": {
+          "prompt_tokens": 330,
+          "completion_tokens": 743,
+          "total_tokens": 1073
+        },
+        "finish": "stop",
+        "response_sha256": "e1417c5d7335f4bd9cbb4672b6acfd4c2b31c49c2b8a46b05f9361cbb879765e",
+        "route": {
+          "via": "direct"
+        },
+        "code_sha256": "a380d8d6557bb9c419fd7852c57df1dbd5ae649993ad695fbf5eed7f0a5c8083",
+        "reward": 0.0,
+        "passed": 0,
+        "tests": 6,
+        "artifacts": {
+          "report.json": "afeeff1efd5e9e239cdc98709a48e889ba0653d551b8a769abe9819e593c492e"
+        },
+        "exit": 0,
+        "image": "sha256:bc0baefbd2e3d31c8a7bbc665cb34463e2f616230955542f35256416003b4241",
+        "gateway": {
+          "ts": "2026-12-21T21:03:09Z",
+          "latency_ms": 79428.1
+        }
+      }
+    ]
+  }
+}
