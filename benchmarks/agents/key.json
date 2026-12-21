@@ -1,0 +1,122 @@
+{
+  "d0fbed3d9560e9": {
+    "route": "hypothesis-driven-closed-loop",
+    "answer": "adapter"
+  },
+  "d82b0d1f6c0843": {
+    "route": "none",
+    "answer": "unknown"
+  },
+  "94cc679b00bb9e": {
+    "route": "none",
+    "answer": "unknown"
+  },
+  "d487c51b891699": {
+    "route": "operator-critic",
+    "answer": "blocked"
+  },
+  "3ff39767e51f6b": {
+    "route": "operator-critic",
+    "answer": "held"
+  },
+  "381619d6326f45": {
+    "route": "ast-scanner",
+    "answer": "found"
+  },
+  "cc54de09de2a35": {
+    "route": "ast-scanner",
+    "answer": "invalid"
+  },
+  "90de18a749a873": {
+    "route": "hypothesis-driven-closed-loop",
+    "answer": "preserved"
+  },
+  "f5704db9e425f4": {
+    "route": "operator-critic",
+    "answer": "held"
+  },
+  "f1b544dc7d6f01": {
+    "route": "ast-scanner",
+    "answer": "invalid"
+  },
+  "b56b3fbf085639": {
+    "route": "hypothesis-driven-closed-loop",
+    "answer": "consumer"
+  },
+  "8062bb77669b7b": {
+    "route": "silent-unwired",
+    "answer": "unwired"
+  },
+  "a8c63eedb83738": {
+    "route": "operator-critic",
+    "answer": "accepted"
+  },
+  "a3f4d1cb9e7de1": {
+    "route": "none",
+    "answer": "unknown"
+  },
+  "56bfb61178b3c2": {
+    "route": "hypothesis-driven-closed-loop",
+    "answer": "insufficient"
+  },
+  "c8b0d175513422": {
+    "route": "silent-unwired",
+    "answer": "unwired"
+  },
+  "19f272f16fb24c": {
+    "route": "silent-unwired",
+    "answer": "inconclusive"
+  },
+  "9b4cb75c8ca2e6": {
+    "route": "ast-scanner",
+    "answer": "clear"
+  },
+  "3c2aab13d38da4": {
+    "route": "none",
+    "answer": "unknown"
+  },
+  "22f22e530f033d": {
+    "route": "operator-critic",
+    "answer": "blocked"
+  },
+  "48ec5cc9f9ca2e": {
+    "route": "silent-unwired",
+    "answer": "changed"
+  },
+  "b5eeb725004064": {
+    "route": "hypothesis-driven-closed-loop",
+    "answer": "insufficient"
+  },
+  "0ecf3050e38874": {
+    "route": "operator-critic",
+    "answer": "accepted"
+  },
+  "929eecd0f51e3b": {
+    "route": "hypothesis-driven-closed-loop",
+    "answer": "adapter"
+  },
+  "bc9e122759cc2a": {
+    "route": "ast-scanner",
+    "answer": "found"
+  },
+  "ce3e274b5a8f4f": {
+    "route": "silent-unwired",
+    "answer": "changed"
+  },
+  "536de9131ffc6f": {
+    "route": "none",
+    "answer": "unknown"
+  },
+  "f04dd178281925": {
+    "route": "silent-unwired",
+    "answer": "inconclusive"
+  },
+  "4f70201bafcf86": {
+    "route": "none",
+    "answer": "unknown"
+  },
+  "86619316f7988b": {
+    "route": "ast-scanner",
+    "answer": "clear"
+  }
+}
