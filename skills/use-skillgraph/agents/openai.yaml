@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use SkillGraph"
+  short_description: "Select and verify a local SkillGraph check"
+  default_prompt: "Use $use-skillgraph to check these observations and explain the evidence."

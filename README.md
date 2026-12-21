@@ -6,6 +6,16 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Give an agent a graph check
+
+[Install use-skillgraph](skills/README.md) · [Русская инструкция](skills/README.ru.md) · [Six-arm comparison](benchmarks/agents/README.md)
+
+An agent can select a local check, inspect its trace and report the decision. Use `skillbench feedback STATE.json LABEL` to check whether a reported label agrees with the graph. A matching label says nothing about whether the agent chose the right check.
+
+## SkillBench
+
+Install this checkout with the command below to get both CLIs. Run `skillbench demo` offline, inspect a local Markdown procedure with `skillbench check PATH`, or [compare four arms on external SkillsBench tasks](benchmarks/external/README.md). The external runner checks the actual output files in a fresh container using the upstream verifier. See [the paired receipts](benchmarks/external/results.json) for the scope of the experiment.
+
 ## Compile prose with no editing
 
 Use Python 3.11+ in a virtual environment. From a checkout run the following.

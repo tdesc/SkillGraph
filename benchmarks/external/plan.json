@@ -1,0 +1,9 @@
+{
+  "upstream": "benchflow-ai/skillsbench",
+  "revision": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+  "tasks": {
+    "dialogue-parser": ["none","v3","text","v2"],
+    "llm-prefix-cache-replay": ["v2","text","v3","none"]
+  },
+  "method": "One fresh Python submission per cell. All Markdown concatenated in path order, no auxiliary scripts. No feedback. Run original verifier/test.sh in separate container. Primary metric is upstream reward per task, report unweighted mean. Missing submissions count as zero. Infrastructure failures reported separately. No oracle or test contents in prompts."
+}

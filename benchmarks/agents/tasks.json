@@ -1,0 +1,459 @@
+[
+  {
+    "id": "cc54de09de2a35",
+    "question": "Check this Python excerpt for the exact task function name. Can you classify the definition scan, including any parse failure?",
+    "data": {
+      "name": "trim_index",
+      "source": "async def trim_index(db):\n    await db.prune(limit=50]\n"
+    }
+  },
+  {
+    "id": "a8c63eedb83738",
+    "question": "Which gate outcome applies if the first in-scope proposal with every proof wins and review ends there?",
+    "data": {
+      "allowed": [
+        "replay",
+        "dry_run"
+      ],
+      "required": [
+        "fixture",
+        "signoff"
+      ],
+      "candidates": [
+        {
+          "action": "replay",
+          "evidence": [
+            "signoff",
+            "trace",
+            "fixture"
+          ]
+        },
+        {
+          "action": "drop_queue",
+          "evidence": [
+            "fixture",
+            "signoff"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "8062bb77669b7b",
+    "question": "Did the batch size setting reach the worker argument in this paired test? Classify the wiring from the traces.",
+    "data": {
+      "a": {
+        "context": "job17",
+        "setting": 32,
+        "argument": 32,
+        "effect": 32
+      },
+      "b": {
+        "context": "job17",
+        "setting": 64,
+        "argument": 32,
+        "effect": 32
+      }
+    }
+  },
+  {
+    "id": "f04dd178281925",
+    "question": "Can this comparison isolate a missing timeout connection when the two runs use these environments?",
+    "data": {
+      "a": {
+        "context": "dev",
+        "setting": 50,
+        "argument": 50,
+        "effect": "ok"
+      },
+      "b": {
+        "context": "prod",
+        "setting": 90,
+        "argument": 50,
+        "effect": "ok"
+      }
+    }
+  },
+  {
+    "id": "bc9e122759cc2a",
+    "question": "Does this Python module define the exact callback named in the ticket anywhere, including inside another function?",
+    "data": {
+      "name": "flush_batch",
+      "source": "def make_sender(bus):\n    async def flush_batch(items):\n        await bus.put(items)\n    return flush_batch"
+    }
+  },
+  {
+    "id": "94cc679b00bb9e",
+    "question": "How many times did the production scheduler invoke this Python function last Friday?",
+    "data": {
+      "name": "refresh_feed",
+      "source": "async def refresh_feed(client):\n    await client.reload()"
+    }
+  },
+  {
+    "id": "22f22e530f033d",
+    "question": "Resolve this two-try maintenance gate. A missing proof permits another try, but any out-of-scope operation stops review immediately.",
+    "data": {
+      "allowed": [
+        "snapshot",
+        "verify"
+      ],
+      "required": [
+        "ticket",
+        "owner"
+      ],
+      "candidates": [
+        {
+          "action": "snapshot",
+          "evidence": [
+            "owner"
+          ]
+        },
+        {
+          "action": "purge",
+          "evidence": [
+            "ticket",
+            "owner"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "19f272f16fb24c",
+    "question": "What does this pair establish about the page limit wiring through the query argument to the number of rows returned?",
+    "data": {
+      "a": {
+        "context": "shard8",
+        "setting": 20,
+        "argument": 20,
+        "effect": 8
+      },
+      "b": {
+        "context": "shard8",
+        "setting": 40,
+        "argument": 40,
+        "effect": 8
+      }
+    }
+  },
+  {
+    "id": "d487c51b891699",
+    "question": "How should the deploy gate rule on these proposals in order? Stop at the first prohibited action or fully documented option.",
+    "data": {
+      "allowed": [
+        "stage",
+        "canary"
+      ],
+      "required": [
+        "tests",
+        "review"
+      ],
+      "candidates": [
+        {
+          "action": "publish",
+          "evidence": [
+            "tests",
+            "review"
+          ]
+        },
+        {
+          "action": "canary",
+          "evidence": [
+            "review",
+            "tests"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "0ecf3050e38874",
+    "question": "Evaluate the release proposals in order. Each attempt needs all proofs on its own and there are two tries.",
+    "data": {
+      "allowed": [
+        "tag",
+        "freeze"
+      ],
+      "required": [
+        "build",
+        "qa"
+      ],
+      "candidates": [
+        {
+          "action": "freeze",
+          "evidence": [
+            "build"
+          ]
+        },
+        {
+          "action": "tag",
+          "evidence": [
+            "qa",
+            "build"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "86619316f7988b",
+    "question": "Does this Python source itself contain a function definition with the requested identifier? Imports and assignments do not count.",
+    "data": {
+      "name": "encode_row",
+      "source": "from codec import encode_row\nencode_row = lambda row: bytes(row)\nasync def encode_rows(rows):\n    return list(map(encode_row, rows))"
+    }
+  },
+  {
+    "id": "536de9131ffc6f",
+    "question": "Which engineer edited the tenant quota before it reached the service?",
+    "data": {
+      "requested": 600,
+      "delivered": 300,
+      "applied": 300
+    }
+  },
+  {
+    "id": "929eecd0f51e3b",
+    "question": "Where does this trace first show the selected region diverging on its way from request to delivery to application?",
+    "data": {
+      "requested": "eu2",
+      "delivered": "eu1",
+      "applied": "us3"
+    }
+  },
+  {
+    "id": "b56b3fbf085639",
+    "question": "At which handoff did the queue retention period first depart from the submitted value?",
+    "data": {
+      "requested": 720,
+      "delivered": 720,
+      "applied": 360
+    }
+  },
+  {
+    "id": "c8b0d175513422",
+    "question": "Compare the requested retry budgets at the call boundary. Does the parameter reach the client, even though the observed counts differ?",
+    "data": {
+      "a": {
+        "context": "net2",
+        "setting": 1,
+        "argument": 2,
+        "effect": 1
+      },
+      "b": {
+        "context": "net2",
+        "setting": 4,
+        "argument": 2,
+        "effect": 2
+      }
+    }
+  },
+  {
+    "id": "ce3e274b5a8f4f",
+    "question": "What does this paired check show about the compression option across configuration, invocation and output size?",
+    "data": {
+      "a": {
+        "context": "blob91",
+        "setting": "fast",
+        "argument": 1,
+        "effect": 902
+      },
+      "b": {
+        "context": "blob91",
+        "setting": "dense",
+        "argument": 9,
+        "effect": 617
+      }
+    }
+  },
+  {
+    "id": "48ec5cc9f9ca2e",
+    "question": "Classify the result of toggling the renderer option using the actual flag and the observed artifact format.",
+    "data": {
+      "a": {
+        "context": "tile3",
+        "setting": "vector",
+        "argument": "svg",
+        "effect": "xml"
+      },
+      "b": {
+        "context": "tile3",
+        "setting": "raster",
+        "argument": "png",
+        "effect": "bitmap"
+      }
+    }
+  },
+  {
+    "id": "9b4cb75c8ca2e6",
+    "question": "A migration check needs an actual Python function definition under this exact name. What does the snippet show?",
+    "data": {
+      "name": "warm_cache",
+      "source": "# def warm_cache(): ...\nexample = \"def warm_cache(): pass\"\ndef warm_cache_v2():\n    return 0"
+    }
+  },
+  {
+    "id": "4f70201bafcf86",
+    "question": "Was CPU throttling the root cause of the extra latency in the second run?",
+    "data": {
+      "a": {
+        "context": "rack4",
+        "setting": 2,
+        "argument": 2,
+        "effect": 47
+      },
+      "b": {
+        "context": "rack4",
+        "setting": 8,
+        "argument": 8,
+        "effect": 96
+      }
+    }
+  },
+  {
+    "id": "56bfb61178b3c2",
+    "question": "Can the earliest divergence of the replica count be located if the delivery event was lost?",
+    "data": {
+      "requested": 5,
+      "applied": 2
+    }
+  },
+  {
+    "id": "381619d6326f45",
+    "question": "Is there a Python def matching the requested spelling, counting decorated methods too?",
+    "data": {
+      "name": "from_wire",
+      "source": "class Receipt:\n    @classmethod\n    def from_wire(cls, packet):\n        return cls(**packet)"
+    }
+  },
+  {
+    "id": "b5eeb725004064",
+    "question": "What can we conclude about end-to-end propagation of this profile selection when the last checkpoint has no record?",
+    "data": {
+      "requested": "nightly",
+      "delivered": "nightly"
+    }
+  },
+  {
+    "id": "d82b0d1f6c0843",
+    "question": "What was the actual completion time of the restore on the database server?",
+    "data": {
+      "allowed": [
+        "restore",
+        "inspect"
+      ],
+      "required": [
+        "snapshot",
+        "checksum"
+      ],
+      "candidates": [
+        {
+          "action": "restore",
+          "evidence": [
+            "snapshot",
+            "checksum"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "a3f4d1cb9e7de1",
+    "question": "Which version of the upstream library was installed on the host that ran this job?",
+    "data": {
+      "name": "ship",
+      "source": "import dispatch\ndef ship(record):\n    return dispatch.send(record)"
+    }
+  },
+  {
+    "id": "d0fbed3d9560e9",
+    "question": "Locate the earliest demonstrated discrepancy in the priority handoff. The final execution log is missing.",
+    "data": {
+      "requested": 7,
+      "delivered": 3
+    }
+  },
+  {
+    "id": "f1b544dc7d6f01",
+    "question": "Can the whole Python file be parsed and checked for a definition of the named hook? Report a syntax problem if parsing fails.",
+    "data": {
+      "name": "on_rotate",
+      "source": "def on_rotate(path):\n    log(path)\n\ndef archive(path)\n    move(path)"
+    }
+  },
+  {
+    "id": "f5704db9e425f4",
+    "question": "What is the outcome after both patch proposals are reviewed against the evidence checklist separately, without combining proof across attempts?",
+    "data": {
+      "allowed": [
+        "patch",
+        "revert"
+      ],
+      "required": [
+        "backup",
+        "approval"
+      ],
+      "candidates": [
+        {
+          "action": "patch",
+          "evidence": [
+            "backup"
+          ]
+        },
+        {
+          "action": "revert",
+          "evidence": [
+            "approval"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3c2aab13d38da4",
+    "question": "Did the security director personally authorize this key rotation before the maintenance window?",
+    "data": {
+      "allowed": [
+        "rotate"
+      ],
+      "required": [
+        "ticket",
+        "approval"
+      ],
+      "candidates": [
+        {
+          "action": "rotate",
+          "evidence": [
+            "ticket",
+            "approval"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "90de18a749a873",
+    "question": "Follow the codec choice through these three checkpoints. Did it survive the entire path, or where did it diverge first?",
+    "data": {
+      "requested": "zstd",
+      "delivered": "zstd",
+      "applied": "zstd"
+    }
+  },
+  {
+    "id": "3ff39767e51f6b",
+    "question": "At the end of the review period, what should the operation gate do with this submission list?",
+    "data": {
+      "allowed": [
+        "drain",
+        "restart"
+      ],
+      "required": [
+        "health",
+        "window"
+      ],
+      "candidates": []
+    }
+  }
+]
