@@ -44,7 +44,7 @@ To test this example, save the following as `my-skill/cases.yaml` and run `skill
 
 ## From prose
 
-The optional model importer uses the built-in operator catalog. Its output follows the same shape as the fenced block. The importer sets version 1 if omitted, rejects unrecognized keys, and writes a new draft only on a structurally valid result. No calls to the endpoint are made by compile, run, test or explain. Model output may silently discard meaning. Compare every source condition to a route, an operator check or a documented limitation. Decline the draft if a hard constraint has no equivalent.
+The optional model importer restricts its catalog to registered operator names found as words in the Markdown body. To set the catalog explicitly, pass a list such as `--ops parse scan report`. The loader checks the generated operations against the same list. Explicit fences can use the entire registry unless restricted with `--ops`. Mentioning an operation in a prohibition can still include its name in the catalog. Its output follows the same shape as the fenced block. The importer sets version 1 if omitted, rejects unrecognized keys, and writes a new draft only on a structurally valid result. No calls to the endpoint are made by compile, run, test or explain. Model output may silently discard meaning. Compare every source condition to a route, an operator check or a documented limitation. Decline the draft if a hard constraint has no equivalent.
 
 ## Execution
 

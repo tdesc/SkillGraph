@@ -43,7 +43,7 @@ def execute(args):
         return sorted(p.name for p in BUILTINS.iterdir() if p.is_dir())
     p = locate(args.skill)
     if args.cmd == "init":
-        return init(p, args.endpoint, args.model)
+        return init(p, args.endpoint, args.model, args.ops)
     if args.cmd == "explain":
         return {
             "spec": load_spec(p),
@@ -79,6 +79,11 @@ def main(argv=None):
                 help="Explicit opt-in: send SKILL.md to this chat completions URL",
             )
             p.add_argument("--model")
+            p.add_argument(
+                "--ops",
+                nargs="+",
+                help="Limit draft operations to these registered names",
+            )
         if cmd == "run":
             p.add_argument("--input", required=True, help="JSON object")
         if cmd == "compile":

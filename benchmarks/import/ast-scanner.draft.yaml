@@ -1,0 +1,18 @@
+entry: parse
+max_steps: 4
+nodes:
+  parse:
+    op: parse
+    routes:
+      parsed: scan
+      invalid: report
+  scan:
+    op: scan
+    routes:
+      scanned: report
+  report:
+    op: report
+    routes:
+      done: END
+version: 1
+source_sha256: 8f6c421c2be4a1ef6b1277c3444b72e296ac5ec36e3ca0a8d30aa44fa2bd0a6e

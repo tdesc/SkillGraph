@@ -195,3 +195,25 @@ def test_typed_values():
     graph = compile_skill(BUILTINS / "hypothesis-driven-closed-loop")
     out = graph.invoke({"input": {"requested": True, "delivered": 1, "applied": 1}})
     assert out["facts"]["result"] == "adapter"
+
+
+def test_draft_rejects_unmentioned_operation(tmp_path, monkeypatch):
+    (tmp_path / "SKILL.md").write_text(
+        "---\nname: review\n---\nCall parse, scan and report."
+    )
+    spec = load_spec(BUILTINS / "operator-critic")
+    del spec["source_sha256"]
+    monkeypatch.setattr("skillgraph.draft.generate", lambda *a: json.dumps(spec))
+    with pytest.raises(ValueError, match="unknown operation"):
+        init(tmp_path, "local", "fake")
+    assert not (tmp_path / "skill.graph.draft.yaml").exists()
+
+
+def test_explicit_vocabulary(tmp_path, monkeypatch):
+    (tmp_path / "SKILL.md").write_text("Inspect Python definitions.")
+    spec = load_spec(BUILTINS / "ast-scanner")
+    del spec["source_sha256"]
+    monkeypatch.setattr("skillgraph.draft.generate", lambda *a: json.dumps(spec))
+    with pytest.raises(ValueError, match="--ops"):
+        init(tmp_path, "local", "fake")
+    assert init(tmp_path, "local", "fake", ["parse", "scan", "report"])["draft"]

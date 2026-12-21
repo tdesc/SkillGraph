@@ -68,6 +68,8 @@ Start with a directory containing `SKILL.md`. Use a [fenced graph](SPEC.md#offli
 skillgraph init ./my-skill --endpoint http://localhost:7339/v1/chat/completions --model mlx-community/Qwen2.5-7B-Instruct-4bit
 ```
 
+For prose, the importer offers only registered operator names mentioned in the body. Supply `--ops parse scan report` to choose an explicit vocabulary for a Python scanner. See [the import rules](SPEC.md#from-prose).
+
 Inspect `skill.graph.draft.yaml` against the original. Check each restriction, event, retry and stop. If satisfied, rename it to `skill.graph.yaml` and add a `cases.yaml`. Run `skillgraph test ./my-skill`. The loader ignores draft files.
 
 Version 1 targets procedures that can be expressed with registered Python operations. A model can omit a requirement or invent a route. Validation checks structure and source drift. Semantic review remains necessary. The four bundled specifications were authored by hand.
