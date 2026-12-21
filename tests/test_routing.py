@@ -198,3 +198,64 @@ def test_auto_cli_and_v2_boundary(tmp_path, capsys):
     build(folder)
     with pytest.raises(ValueError, match="v3"):
         compile_skill(folder, operation="auto")
+
+
+@pytest.mark.parametrize(
+    "task,choices",
+    [
+        (
+            "Find function definition. Use invalid when function exists.",
+            ["found", "clear", "invalid"],
+        ),
+        (
+            "Find function definition. Use invalid if source has a syntax error.",
+            ["found", "clear"],
+        ),
+        ("Find function definition. Use inconclusive when contexts differ.", None),
+        (
+            "Identify the first mismatch in the requested setting. Use insufficient if values match.",
+            None,
+        ),
+        (
+            "Compare paired arguments and effects use inconclusive when arguments differ.",
+            None,
+        ),
+        ("Compute elapsed minutes. Use unavailable when time is positive.", None),
+    ],
+)
+def test_incompatible_conditions_abstain(graph, task, choices):
+    out = invoke(graph, task, choices=choices)
+    assert out["status"] == "model_required"
+    assert out["trace"][0]["operation"] is None
+    assert out["facts"]["evidence"] == [{}]
+
+
+@pytest.mark.parametrize(
+    "task,row,result",
+    [
+        (
+            "Calculate elapsed minutes. Use unavailable when the end time is missing.",
+            dict(ROW, ready=None),
+            "unavailable",
+        ),
+        (
+            "Find function definition. Use invalid if source has a syntax error.",
+            dict(ROW, source="def ("),
+            "invalid",
+        ),
+        (
+            "Compare paired arguments and effects. Use inconclusive when contexts differ.",
+            dict(ROW, b=dict(OBS, context="other")),
+            "inconclusive",
+        ),
+        (
+            "Identify the first mismatch in the requested setting. Use insufficient if delivered is missing.",
+            {"requested": 42},
+            "insufficient",
+        ),
+    ],
+)
+def test_supported_conditions_follow_native_contract(graph, task, row, result):
+    out = invoke(graph, task, [row])
+    assert out["trace"][0]["reason"] == "matched"
+    assert out["facts"]["result"] == [result]

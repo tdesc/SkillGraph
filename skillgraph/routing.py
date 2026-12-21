@@ -18,12 +18,21 @@ _UNSUPPORTED = re.compile(
     r"не|нет|только|кроме|пропусти|вместо|пример|объясни|переведи|верни|"
     r"покажи|пришли|запиши|билет|выведи|список|час\w*|секунд\w*|средн\w*)\b|[;:/'\"«»“”\x60]"
 )
-# Additional sentences may qualify the vocabulary or clock, never add a task.
-_QUALIFIER = re.compile(
-    r"(?:use (?:insufficient|unavailable|inconclusive|invalid) (?:if|when) "
-    r"[\w -]+|(?:all )?(?:times|timestamps) (?:are )?(?:utc )?(?:on )?(?:the )?same day|"
-    r"(?:distinct|different) settings require different (?:provider|tool) arguments)"
-)
+# Accept extra sentences only when the selected operator guarantees them.
+_QUALIFIERS = {
+    "definitions": re.compile(
+        r"use invalid (?:if|when) (?:the )?source has a syntax error"
+    ),
+    "delivery": re.compile(r"use insufficient (?:if|when) delivered is missing"),
+    "differential": re.compile(
+        r"use inconclusive (?:if|when) contexts differ|"
+        r"(?:distinct|different) settings require different (?:provider|tool) arguments"
+    ),
+    "elapsed": re.compile(
+        r"use unavailable (?:if|when) (?:the )?end time is missing|"
+        r"(?:all )?(?:times|timestamps) (?:are )?(?:utc )?(?:on )?(?:the )?same day"
+    ),
+}
 _ACTION = re.compile(
     r"\b(?:calculate|compute|measure|find|check|compare|locate|classify|label|"
     r"detect|identify|determine|scan|проверь|вычисли|сравни|найди|определи|посчитай)\b"
@@ -136,13 +145,10 @@ def select(bindings, task, items, choices, lines):
     clauses = [
         " ".join(c.casefold().split()) for c in re.split(r"[.?!\n]+", task) if c.strip()
     ]
-    requests = [
-        c for c in clauses if not (_QUALIFIER.fullmatch(c) and not _ACTION.search(c))
-    ]
+    requests = [(c, kinds) for c in clauses if (kinds := _intent(c))]
     if len(requests) != 1:
-        return None, "ambiguous_task"
-    clause = requests[0]
-    intents = _intent(clause)
+        return None, "ambiguous_task" if len(clauses) > 1 else "unsupported_intent"
+    clause, intents = requests[0]
     if len(intents) != 1:
         return None, "unsupported_intent"
     matches = [b for b in bindings if b["kind"] in intents]
@@ -150,6 +156,20 @@ def select(bindings, task, items, choices, lines):
         return None, "no_unique_binding"
     binding = matches[0]
     kind = binding["kind"]
+    # The definition grammar below explicitly allows "check if ...".
+    if kind != "definitions" and re.search(r"\b(?:use|if|when|если|когда)\b", clause):
+        return None, "unsupported_qualifier"
+    for extra in clauses:
+        if extra == clause:
+            continue
+        if not _QUALIFIERS[kind].fullmatch(extra):
+            return None, "unsupported_qualifier"
+        if (
+            extra.startswith("use ")
+            and choices is not None
+            and extra.split()[1] not in choices
+        ):
+            return None, "incompatible_choices"
     if any(_PROHIBITION.search(lines[i]) for i in binding["lines"]):
         return None, "source_restriction"
     if not _supports_choices(kind, choices):
