@@ -22,6 +22,23 @@ python -m pytest -q
 
 The scanner returns `found` with the location of the async function. Inspect `trace` to see which tools ran. The CLI accepts either a bundled name or a directory. A local directory takes precedence.
 
+## Text vs graph
+
+We ran 20 paired engineering cases with Qwen2.5-7B-Instruct-4bit. The model chose each tool in the text arm. LangGraph chose tools in the graph arm. Both asked the same model for a final answer using their own observations.
+
+| Measurement | Text | Graph |
+|---|---:|---:|
+| Exact tool sequence | 8/20 | 20/20 |
+| Correct model answer | 13/20 | 16/20 |
+| Both correct | 6/20 | 16/20 |
+| Model calls | 84 | 20 |
+| Reported tokens | 22,275 | 5,784 |
+| Median time per case | 19.8 s | 6.6 s |
+
+Routing improved in 12 pairs. Answers improved in three. The model still misreported four graph outcomes. For example, an empty candidate list produced `held` in the workflow and `blocked` in the model reply. Use the checked state for automated decisions.
+
+These are purpose-built fixtures with hand-reviewed graphs, one run per arm. Timing depends on local server load. [Inspect every paired decision](benchmarks/RESULTS.md).
+
 ## What changes when you add a graph?
 
 Consider a reviewer checking a series of proposed actions. A proposal outside the allowed scope ends the review. Missing evidence permits one more proposal. The caller still owns every real-world decision.
@@ -72,7 +89,10 @@ assert state["status"] == "ok" and state["facts"]["result"] == "found"
 
 ```sh
 python -m benchmarks.report benchmarks/text.jsonl benchmarks/graph.jsonl
+python -m benchmarks.compare > comparison.html
 ```
+
+Open `comparison.html` locally to filter cases and inspect tool observations and raw model replies side by side.
 
 For fresh inference, start a compatible local endpoint with the model above. The runner creates new files and refuses to overwrite results.
 

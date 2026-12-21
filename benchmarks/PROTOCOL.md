@@ -19,3 +19,28 @@ incomplete runs. No retries for wrong answers. This measures following these
 procedures on known examples, not generalized software development quality.
 The graph encodes the intended routes. Exact trace scores are conformance
 checks. A different trace can still give a correct answer.
+
+## Replication details
+
+The recorded run used CPython 3.12.9, LangGraph 1.0.1, PyYAML 6.0.4,
+jsonschema 4.26.0 and an MLX endpoint reporting
+`mlx-community/Qwen2.5-7B-Instruct-4bit`. Text ran as one batch followed
+by graph as a second batch. The CLI's `--arm both` interleaves them instead.
+Use the separate commands in the README for the published order. No model
+revision or provider-side seed was recorded. Each trial starts without
+conversation history. The seed affects case ordering only.
+
+Only a completed operator is counted in a trace. A rejected precondition
+ends the tool loop. A label can therefore be correct using just the input.
+The text arm also receives the list of operator names from the graph and its
+global call budget. Per-node limits are in its written instructions. In the
+graph arm those limits are enforced before dispatch. The final model sees
+the same input and instructions, plus the observations each arm actually
+collected. A review event such as `accept` can itself signal the answer.
+
+During the run the YAML serialization of repeated fixtures was expanded to
+remove anchors. Parsed input and expected data were checked for equality.
+Input checks were hardened for malformed permissions and typed JSON values.
+Replay rebuilds all calls from the published code, including the actual trace
+and the exact prompts for both arms. Changes that affect any recorded prompt,
+observation or scored decision fail replay.
