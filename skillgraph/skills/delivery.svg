@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="466" viewBox="0 0 1040 466" role="img" aria-labelledby="title desc">
+  <title id="title">Где впервые изменилось значение</title>
+  <desc id="desc">Четыре пути от запрошенного к доставленному и применённому значению. Первое расхождение останавливает проверку.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#204b91"/></marker>
+    <style>
+      text {font-family:Arial, sans-serif;fill:#142b4b;font-size:21px}
+      .code {font-family:monospace;font-size:23px;font-weight:bold}
+      .label {font-size:17px;font-weight:bold;letter-spacing:1.5px;fill:#204b91}
+      .title {font-size:30px;font-weight:bold}
+      .accent {fill:#a53813}
+      .light {fill:#fffaf0}
+      .link {fill:none;stroke:#204b91;stroke-width:2.5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1040" height="466" rx="16" fill="#fff5e3"/>
+  <rect x="34" y="28" width="42" height="32" rx="5" fill="#204b91"/>
+  <text class="label light" x="55" y="50" text-anchor="middle">02</text>
+  <text x="94" y="54" class="title">Где впервые изменилось значение</text>
+  <path d="M34 83H1006" stroke="#cabda6"/>
+  <g text-anchor="middle">
+    <text class="code" x="135" y="123">requested</text>
+    <text class="code" x="387" y="123">delivered</text>
+    <text class="code" x="639" y="123">applied</text>
+    <text class="code" x="891" y="123">facts.result</text>
+    <g transform="translate(0 144)">
+      <rect x="34" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="135" y="33">fast</text>
+      <rect x="286" width="202" height="50" rx="8" fill="#ffd7bc"/><text class="code accent" x="387" y="33">slow</text>
+      <rect x="538" width="202" height="50" rx="8" fill="#ece3d2"/><text class="code" x="639" y="33">—</text>
+      <rect x="790" width="202" height="50" rx="8" fill="#142b4b"/><text class="code light" x="891" y="33">adapter</text>
+      <path class="link" d="M243 25H279"/>
+    </g>
+    <g transform="translate(0 210)">
+      <rect x="34" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="135" y="33">fast</text>
+      <rect x="286" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="387" y="33">fast</text>
+      <rect x="538" width="202" height="50" rx="8" fill="#ffd7bc"/><text class="code accent" x="639" y="33">slow</text>
+      <rect x="790" width="202" height="50" rx="8" fill="#142b4b"/><text class="code light" x="891" y="33">consumer</text>
+      <path class="link" d="M243 25H279"/><path class="link" d="M495 25H531"/>
+    </g>
+    <g transform="translate(0 276)">
+      <rect x="34" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="135" y="33">fast</text>
+      <rect x="286" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="387" y="33">fast</text>
+      <rect x="538" width="202" height="50" rx="8" fill="#ece3d2"/><text class="code" x="639" y="33">?</text>
+      <rect x="790" width="202" height="50" rx="8" fill="#142b4b"/><text class="code light" x="891" y="33">insufficient</text>
+      <path class="link" d="M243 25H279"/><path class="link" d="M495 25H531"/>
+    </g>
+    <g transform="translate(0 342)">
+      <rect x="34" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="135" y="33">fast</text>
+      <rect x="286" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="387" y="33">fast</text>
+      <rect x="538" width="202" height="50" rx="8" fill="#dae9fb"/><text class="code" x="639" y="33">fast</text>
+      <rect x="790" width="202" height="50" rx="8" fill="#142b4b"/><text class="code light" x="891" y="33">preserved</text>
+      <path class="link" d="M243 25H279"/><path class="link" d="M495 25H531"/>
+    </g>
+  </g>
+  <text x="34" y="438">«—»  Проверка уже завершена</text>
+  <text x="542" y="438">«?»  Нет наблюдения</text>
+</svg>

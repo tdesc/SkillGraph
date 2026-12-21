@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="452" viewBox="0 0 1040 452" role="img" aria-labelledby="title desc">
+  <title id="title">Как проверяется предложение</title>
+  <desc id="desc">Разрешённое действие со всеми метками даёт accepted. Выход за рамки даёт blocked. Если меток не хватает, можно проверить второе предложение. Без подходящего варианта результат held.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#204b91"/></marker>
+    <style>
+      text {font-family:Arial, sans-serif;fill:#142b4b;font-size:21px}
+      .code {font-family:monospace;font-size:23px;font-weight:bold}
+      .label {font-size:17px;font-weight:bold;letter-spacing:1.5px;fill:#204b91}
+      .title {font-size:30px;font-weight:bold}
+      .accent {fill:#a53813}
+      .light {fill:#fffaf0}
+      .link {fill:none;stroke:#204b91;stroke-width:2.5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1040" height="452" rx="16" fill="#fff5e3"/>
+  <rect x="34" y="28" width="42" height="32" rx="5" fill="#204b91"/>
+  <text class="label light" x="55" y="50" text-anchor="middle">01</text>
+  <text x="94" y="54" class="title">Как проверяется предложение</text>
+  <path d="M34 83H1006" stroke="#cabda6"/>
+  <rect x="34" y="182" width="219" height="84" rx="10" fill="#204b91"/>
+  <rect x="344" y="182" width="215" height="84" rx="10" fill="#204b91"/>
+  <g text-anchor="middle">
+    <text class="code light" x="144" y="217">propose</text>
+    <text class="light" x="144" y="246">Взять вариант</text>
+    <text class="code light" x="451" y="217">review</text>
+    <text class="light" x="451" y="246">Проверить</text>
+  </g>
+  <path class="link" d="M253 225H338"/>
+  <path class="link" d="M451 182V127H145V176"/>
+  <text x="298" y="113" text-anchor="middle">Не хватает меток · ещё одна попытка</text>
+  <path class="link" d="M559 201H602V137H764"/>
+  <path class="link" d="M559 248H764"/>
+  <path class="link" d="M144 266V358H764"/>
+  <text x="617" y="125">Всё есть</text>
+  <text x="583" y="235">Запрещено</text>
+  <text x="198" y="344">Список пуст или исчерпаны две попытки</text>
+  <g text-anchor="middle">
+    <rect x="770" y="103" width="236" height="68" rx="10" fill="#dae9fb"/>
+    <text x="888" y="146" class="code">accepted</text>
+    <rect x="770" y="214" width="236" height="68" rx="10" fill="#ffd7bc"/>
+    <text x="888" y="257" class="code accent">blocked</text>
+    <rect x="770" y="324" width="236" height="68" rx="10" fill="#ece3d2"/>
+    <text x="888" y="367" class="code">held</text>
+  </g>
+  <text x="34" y="425">Во всех трёх случаях узел report возвращает итог. Действие не выполняется.</text>
+</svg>

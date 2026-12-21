@@ -11,7 +11,7 @@ from skillgraph.draft import init
 
 
 def fixtures():
-    for path in sorted(BUILTINS.iterdir()):
+    for path in sorted(p for p in BUILTINS.iterdir() if p.is_dir()):
         for c in load_yaml((path / "cases.yaml").read_text()):
             yield pytest.param(path, c, id=f"{path.name}-{c['id']}")
 
