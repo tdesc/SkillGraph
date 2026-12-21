@@ -46,11 +46,13 @@ def execute(args):
     p = locate(args.skill)
     if args.cmd == "init":
         if args.legacy or args.ops or "```skillgraph" in read(p / "SKILL.md"):
+            if args.plan_version == 3:
+                raise ValueError("v3 requires the automatic Markdown importer")
             return init(p, args.endpoint, args.model, args.ops)
-        spec = build(p)
+        spec = build(p, version=args.plan_version)
         return {
             "artifact": str(p / "skill.graph.yaml"),
-            "version": 2,
+            "version": spec["version"],
             "sections": len(spec["ir"]["sections"]),
             "repairs": spec["repairs"],
         }
@@ -61,8 +63,10 @@ def execute(args):
             "meaning": "Reviewed YAML is executable. The digest checks source bytes only. Meaning, evidence and authority require human review.",
         }
     if args.cmd == "compile":
+        if args.plan_version == 3 and not args.auto:
+            raise ValueError("--plan-version 3 requires --auto for compile")
         if args.auto:
-            build(p)
+            build(p, version=args.plan_version)
         graph = compile_skill(p)
         return (
             graph.get_graph().draw_mermaid()
@@ -79,7 +83,7 @@ def execute(args):
     if bool(args.endpoint) != bool(args.model):
         raise ValueError("use --endpoint together with --model")
     model = endpoint_client(args.endpoint, args.model) if args.endpoint else None
-    return compile_skill(p, model=model).invoke({"input": x})
+    return compile_skill(p, model=model, operation=args.operation).invoke({"input": x})
 
 
 def main(argv=None):
@@ -89,6 +93,8 @@ def main(argv=None):
     for cmd in ["init", "compile", "run", "explain", "test"]:
         p = sub.add_parser(cmd)
         p.add_argument("skill", help="bundled name or path to a directory")
+        if cmd in ("compile", "init"):
+            p.add_argument("--plan-version", choices=[2, 3], type=int, default=2)
         if cmd == "init":
             p.add_argument(
                 "--legacy",
@@ -106,6 +112,9 @@ def main(argv=None):
                 help="Limit draft operations to these registered names",
             )
         if cmd == "run":
+            p.add_argument(
+                "--operation", help="Explicit host choice for a v3 native binding"
+            )
             p.add_argument(
                 "--endpoint",
                 help="Send selected instructions and input to this chat endpoint if needed",

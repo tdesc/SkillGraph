@@ -7,6 +7,7 @@ from pathlib import Path
 
 import yaml
 
+from . import v3
 from .compiler import LIMIT, read, source_hash, validate
 from .operators import Operator
 
@@ -54,6 +55,7 @@ REQUIRES = {
     "compare": "control",
 }
 EVENTS = {
+    "authorize": ("next",),
     "reason": ("next",),
     "transform": ("next",),
     "branch": ("next",),
@@ -149,7 +151,7 @@ def split(md):
     return sections, prose
 
 
-def extract(md):
+def extract(md, *, version=2):
     sections, prose = split(md)
     body = "\n".join(line for i, line in prose)
     rules = []
@@ -217,7 +219,7 @@ def extract(md):
     for part in sections:
         if not any(part["first"] <= k <= part["last"] for k in anchored):
             advisory.append(part["first"])
-    return dict(
+    ir = dict(
         sections=sections,
         bindings=bindings,
         rules=rules,
@@ -225,6 +227,9 @@ def extract(md):
         external_mentions=external,
         model_only_sections=advisory,
     )
+    if version == 3:
+        ir["policy"] = v3.policy(ir, prose)
+    return ir
 
 
 def repair(ir):
@@ -246,9 +251,11 @@ def repair(ir):
     raise ValueError("cannot close operator dependencies")
 
 
-def lower(ir):
+def lower(ir, *, version=2):
     # All edge targets and event names come from this compiler, never a document.
     stages = [("section_" + str(i), s["mode"]) for i, s in enumerate(ir["sections"])]
+    if version == 3:
+        stages.insert(0, ("authorize", "authorize"))
     for i, b in enumerate(ir["bindings"]):
         stages.extend((f"tool_{i}_{op}", op) for op in b["ops"])
     if ir["limits"]:
@@ -274,13 +281,17 @@ def lower(ir):
             "stop": dict(op="stop", routes={"done": "END"}),
         }
     )
-    return dict(version=2, entry=stages[0][0], max_steps=len(stages) + 9, nodes=nodes)
+    return dict(
+        version=version, entry=stages[0][0], max_steps=len(stages) + 9, nodes=nodes
+    )
 
 
-def plan(md):
-    ir = extract(md)
+def plan(md, *, version=2):
+    if type(version) is not int or version not in (2, 3):
+        raise ValueError("unsupported automatic plan version")
+    ir = extract(md, version=version)
     changes = repair(ir)
-    spec = lower(ir)
+    spec = lower(ir, version=version)
     spec.update(source_sha256=source_hash(md), ir=ir, repairs=changes)
     check(spec)
     return spec
@@ -298,7 +309,7 @@ def check(spec):
 
 
 def load_auto(md, spec):
-    canonical = plan(md)
+    canonical = plan(md, version=spec["version"])
     if json.dumps(spec, sort_keys=True) != json.dumps(canonical, sort_keys=True):
         raise ValueError(
             "automatic plan differs from source or compiler; regenerate in a fresh directory"
@@ -306,11 +317,11 @@ def load_auto(md, spec):
     return canonical
 
 
-def build(folder):
+def build(folder, *, version=2):
     """Write an immutable derived artifact only after successful compilation."""
     p = Path(folder)
     md = read(p / "SKILL.md")
-    spec = plan(md)
+    spec = plan(md, version=version)
     raw = yaml.safe_dump(spec, allow_unicode=True, sort_keys=False)
     if len(raw.encode()) > LIMIT:
         raise ValueError("plan exceeds 64 KiB")
@@ -320,7 +331,10 @@ def build(folder):
     assemble(md, load_auto(md, load_yaml(raw)))
     out = p / "skill.graph.yaml"
     if out.exists():
-        load_auto(md, load_yaml(read(out)))
+        existing = load_yaml(read(out))
+        if not isinstance(existing, dict) or existing.get("version") != version:
+            raise ValueError("plan version differs; build in a fresh directory")
+        load_auto(md, existing)
     else:
         with out.open("x", encoding="utf-8", newline="\n") as f:
             f.write(raw)

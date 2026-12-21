@@ -7,6 +7,7 @@ from datetime import datetime
 
 from langgraph.graph import END, START, StateGraph
 
+from . import v3
 from .compiler import LIMIT, Input
 from .operators import OPS
 
@@ -22,6 +23,7 @@ class Machine(Input, total=False):
     pending: list
     reply: str
     feedback: str
+    protected: list
 
 
 def endpoint_client(endpoint, model, *, max_tokens=512):
@@ -92,7 +94,7 @@ def words(value):
     }
 
 
-def interpret(section, lines, terms, rules):
+def interpret(section, lines, terms, rules, protected=()):
     """Rank evidence clauses within a source section. Give guard clauses extra weight."""
     mode = section["mode"]
     start, end = section["first"], section["last"]
@@ -114,7 +116,8 @@ def interpret(section, lines, terms, rules):
         scored.append((score, i))
     if not scored:
         return []
-    best = sorted(scored, key=lambda x: (-x[0], x[1]))[:4]
+    ranked = sorted(scored, key=lambda x: (-x[0], x[1]))
+    best = ranked[:4] + [pair for pair in ranked[4:] if pair[1] in protected]
     return [dict(line=i, text=lines[i], role=mode, score=score) for score, i in best]
 
 
@@ -167,7 +170,11 @@ def deadline(x, limits):
 
 
 def selected(state):
-    return sorted(state["instructions"], key=lambda c: (-c["score"], c["line"]))[:18]
+    ranked = sorted(state["instructions"], key=lambda c: (-c["score"], c["line"]))
+    mandatory = set(state.get("protected", ()))
+    return ranked[: v3.CONTEXT_TARGET] + [
+        row for row in ranked[v3.CONTEXT_TARGET :] if row["line"] in mandatory
+    ]
 
 
 def prompt_for(state, items, task, choices):
@@ -197,10 +204,15 @@ def prompt_for(state, items, task, choices):
     )
 
 
-def response(raw, n, choices):
+def array_reply(raw, n):
     data = json.loads(re.sub(r"^\x60{3}(?:json)?\s*|\s*\x60{3}$", "", raw.strip()))
     if not isinstance(data, list) or len(data) != n:
         raise ValueError(f"expected {n} answers")
+    return data
+
+
+def response(raw, n, choices):
+    data = array_reply(raw, n)
     if not all(type(v) in (str, int) and str(v).strip() for v in data):
         raise ValueError("expected nonempty answer strings")
     labels = list(map(str, data))
@@ -226,9 +238,17 @@ def coverage(ir, state, work):
     )
 
 
-def assemble(md, spec, model=None):
+def assemble(md, spec, model=None, *, operation=None):
     ir = spec["ir"]
-    lines = source_clauses(md)
+    modern = spec["version"] == 3
+    protected = set(ir.get("policy", {}).get("protected_lines", []))
+    if modern:
+        from .planner import split
+
+        v3.validate_operation(ir, operation)
+        lines = {i: line.strip() for i, line in split(md)[1]}
+    else:
+        lines = source_clauses(md)
     builder = StateGraph(Machine, input_schema=Input)
 
     def handler(name, node):
@@ -240,13 +260,21 @@ def assemble(md, spec, model=None):
             delta = {}
             detail = {}
             event = "next"
-            if name.startswith("section_"):
+            if op == "authorize":
+                detail["operation"] = operation
+                delta["protected"] = sorted(protected)
+                if operation is not None:
+                    binding = next(b for b in ir["bindings"] if b["kind"] == operation)
+                    for item in items:
+                        v3.validate_item(binding, item)
+            elif name.startswith("section_"):
                 part = ir["sections"][int(name.split("_")[1])]
                 clauses = interpret(
                     part,
                     lines,
                     words(json.dumps(state["input"], ensure_ascii=False)),
                     ir["rules"],
+                    protected,
                 )
                 delta["instructions"] = state.get("instructions", []) + clauses
                 detail["lines"] = [c["line"] for c in clauses]
@@ -254,7 +282,11 @@ def assemble(md, spec, model=None):
                 b = ir["bindings"][int(name.split("_")[1])]
                 events = []
                 for x, w in zip(items, work):
-                    if "result" in w or not all(k in x for k in b["inputs"]):
+                    if (
+                        (modern and operation != b["kind"])
+                        or "result" in w
+                        or not all(k in x for k in b["inputs"])
+                    ):
                         events.append("skipped")
                         continue
                     try:
@@ -292,9 +324,36 @@ def assemble(md, spec, model=None):
                     event = "unavailable"
                 else:
                     prompt = prompt_for(state, items, task, choices)
+                    if modern and len(prompt.encode()) > LIMIT:
+                        raise ValueError("v3 context exceeds 64 KiB; no rules dropped")
                     delta["reply"] = model(prompt)
                     delta["attempt"] = state.get("attempt", 0) + 1
                     event = "check"
+            elif op == "check" and modern:
+                pending = state["pending"]
+                try:
+                    answers = array_reply(state["reply"], len(pending))
+                except (ValueError, TypeError, AttributeError) as err:
+                    delta["feedback"] = str(err)
+                    event = "invalid"
+                else:
+                    unresolved = []
+                    for idx, value in zip(pending, answers):
+                        if (
+                            type(value) not in (str, int)
+                            or not str(value).strip()
+                            or (choices and str(value) not in choices)
+                        ):
+                            unresolved.append(idx)
+                        else:
+                            work[idx].update(result=str(value), via="model")
+                    delta["pending"] = unresolved
+                    detail["unresolved"] = unresolved
+                    event = "invalid" if unresolved else "valid"
+                    if unresolved:
+                        delta["feedback"] = (
+                            "Return one valid label per remaining input."
+                        )
             elif op == "check":
                 try:
                     answers = response(state["reply"], len(state["pending"]), choices)
