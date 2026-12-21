@@ -1,5 +1,7 @@
 # SkillGraph
 
+[Русский README](README.ru.md) · [Каталог навыков](skillgraph/skills/README.md)
+
 Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langchain-ai/langgraph) decision workflow. The compiler extracts sections, candidate rules and limits, links supported operations and builds every transition locally. A model can handle unresolved decisions when explicitly connected.
 
 **[Automatic plans](AUTO.md)** · **[Hand-authored YAML](SPEC.md)** · **[Examples](skillgraph/skills)** · **[License](LICENSE)**
