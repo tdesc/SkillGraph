@@ -1,0 +1,21 @@
+{
+  "scope": "30 fresh blinded structured decisions. Six per bundled graph and six unsupported questions. No model sees the reference key. Inputs are already structured. This is not a shell or open-ended coding benchmark.",
+  "weak": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "weak_revision": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+  "strong": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+  "arms": {
+    "A": "weak, no skill",
+    "B": "weak, full text of the four procedures",
+    "C": "weak, graph menu with short descriptions",
+    "D": "weak, graph menu and full use-skillgraph body",
+    "E": "weak, same as D plus one SkillBench feedback pass on disagreement or invalid output",
+    "S": "larger model, no skill, same prompts as A"
+  },
+  "method": "Five cases per fresh request, same task order, six batches. Graph arms first route by numeric tool ID then predict using actual bundled graph observations. Each arm generates independently. No feedback from labels. One feedback pass can revise answers only. No format retries in the other arms. Network or process interruptions may resume unfinished requests without regenerating completed calls.",
+  "primary": "Exact case-insensitive final answer over all 30 cases. Missing or invalid answers count as misses. E vs S is the prespecified primary contrast. Report paired wins, losses, ties and a two-sided exact sign test on discordant batch totals. Other comparisons exploratory.",
+  "secondary": "Routing, unsupported abstention, graph output before final answer, calls, tokens, failed formatting and disagreements. No latency ranking. One sample per task per arm.",
+  "batch": 5,
+  "max_tokens": 112,
+  "temperature": 0.1,
+  "seed": 69823
+}
