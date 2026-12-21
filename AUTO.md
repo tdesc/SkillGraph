@@ -1,6 +1,6 @@
 # Automatic compiler · 0.2
 
-This page describes the default v2 behavior. See the [v3 preview](V3.md) for explicit operation selection, context protection and partial retries.
+This page describes the default v2 behavior. See the [v3 preview](V3.md) for automatic or explicit operation selection, context protection and partial retries.
 
 The automatic compiler targets **local decision support**. It accepts a UTF-8 Markdown document with prose and emits a source-bound version 2 plan. It never interprets arbitrary YAML from a model. No application edits, publishing, command execution or authentication are implemented.
 

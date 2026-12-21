@@ -3,11 +3,10 @@
 import json
 import re
 import urllib.request
-from datetime import datetime
 
 from langgraph.graph import END, START, StateGraph
 
-from . import v3
+from . import routing, v3
 from .compiler import LIMIT, Input
 from .operators import OPS
 
@@ -24,6 +23,7 @@ class Machine(Input, total=False):
     reply: str
     feedback: str
     protected: list
+    selected_operation: str | None
 
 
 def endpoint_client(endpoint, model, *, max_tokens=512):
@@ -137,17 +137,10 @@ def source_clauses(md):
 
 
 def elapsed(x, b):
-    start, end = b["inputs"][0], b["end"]
-    if x.get(end) is None:
+    if x.get(b["end"]) is None:
         return "missing", dict(result="unavailable")
 
-    def minute(t):
-        d = datetime.strptime(t, "%H:%M")
-        return d.hour * 60 + d.minute
-
-    n = minute(x[end]) - minute(x[start])
-    if n < 0:
-        raise ValueError("expected ordered same-day times")
+    n = v3.elapsed_minutes(x, b)
     return "measured", dict(minutes=n, result=str(n))
 
 
@@ -245,7 +238,8 @@ def assemble(md, spec, model=None, *, operation=None):
     if modern:
         from .planner import split
 
-        v3.validate_operation(ir, operation)
+        if operation != "auto":
+            v3.validate_operation(ir, operation)
         lines = {i: line.strip() for i, line in split(md)[1]}
     else:
         lines = source_clauses(md)
@@ -261,10 +255,21 @@ def assemble(md, spec, model=None, *, operation=None):
             detail = {}
             event = "next"
             if op == "authorize":
-                detail["operation"] = operation
+                chosen = operation
+                if operation == "auto":
+                    chosen, reason = routing.select(
+                        ir["bindings"],
+                        state["input"].get("task"),
+                        items,
+                        choices,
+                        lines,
+                    )
+                    detail.update(selection="auto", reason=reason)
+                detail["operation"] = chosen
+                delta["selected_operation"] = chosen
                 delta["protected"] = sorted(protected)
-                if operation is not None:
-                    binding = next(b for b in ir["bindings"] if b["kind"] == operation)
+                if chosen is not None and operation != "auto":
+                    binding = next(b for b in ir["bindings"] if b["kind"] == chosen)
                     for item in items:
                         v3.validate_item(binding, item)
             elif name.startswith("section_"):
@@ -283,7 +288,7 @@ def assemble(md, spec, model=None, *, operation=None):
                 events = []
                 for x, w in zip(items, work):
                     if (
-                        (modern and operation != b["kind"])
+                        (modern and state["selected_operation"] != b["kind"])
                         or "result" in w
                         or not all(k in x for k in b["inputs"])
                     ):

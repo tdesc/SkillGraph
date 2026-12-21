@@ -113,7 +113,8 @@ def main(argv=None):
             )
         if cmd == "run":
             p.add_argument(
-                "--operation", help="Explicit host choice for a v3 native binding"
+                "--operation",
+                help="v3 native operation name or auto for local selection from the task",
             )
             p.add_argument(
                 "--endpoint",

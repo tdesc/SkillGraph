@@ -1,6 +1,7 @@
 """Policy shared by the v3 planner and its closed runtime."""
 
 import re
+from datetime import datetime
 
 CONTEXT_TARGET = 18
 
@@ -69,3 +70,15 @@ def validate_item(binding, item):
             and not isinstance(item[binding["end"]], str)
         ):
             raise ValueError("elapsed: expected time strings")
+
+
+def elapsed_minutes(item, binding):
+    """Validate a same-day clock pair. A missing end is a supported observation."""
+    start = datetime.strptime(item[binding["inputs"][0]], "%H:%M")
+    end = item.get(binding["end"])
+    if end is None:
+        return None
+    diff = datetime.strptime(end, "%H:%M") - start
+    if diff.days < 0:
+        raise ValueError("expected ordered same-day times")
+    return diff.seconds // 60

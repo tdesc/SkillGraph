@@ -4,6 +4,8 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 **[Automatic plans](AUTO.md)** · **[v3 preview](V3.md)** · **[Hand-authored YAML](SPEC.md)** · **[Examples](skillgraph/skills)** · **[License](LICENSE)**
 
+The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
+
 ## Compile prose with no editing
 
 Use Python 3.11+ in a virtual environment. From a checkout run the following.

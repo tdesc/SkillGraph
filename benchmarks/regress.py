@@ -132,7 +132,14 @@ def main():
         action="store_true",
         help="Also send the full Markdown and a no-skill control to the endpoint",
     )
+    parser.add_argument(
+        "--auto-operation",
+        action="store_true",
+        help="Select v3 operations without per-case operation hints",
+    )
     a = parser.parse_args()
+    if a.auto_operation and a.plan_version != 3:
+        parser.error("--auto-operation requires --plan-version 3")
     if a.compare and not a.endpoint:
         parser.error("--compare requires an endpoint")
     if bool(a.endpoint) != bool(a.model):
@@ -160,7 +167,7 @@ def main():
                 row["labels"],
                 data,
                 handler,
-                operation=row.get("operation"),
+                operation="auto" if a.auto_operation else row.get("operation"),
             )
             (path / f"{mode}.json").write_text(json.dumps(result, indent=2))
             print(row["name"], mode, result["status"], len(result["calls"]), flush=True)
