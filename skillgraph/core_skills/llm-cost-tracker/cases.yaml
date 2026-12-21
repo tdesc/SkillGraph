@@ -1,0 +1,48 @@
+- id: 1-example
+  input:
+    calls:
+    - call: q1
+      input_tokens: 100
+      output_tokens: 20
+      used: true
+    - call: q1
+      input_tokens: 100
+      output_tokens: 20
+      used: true
+    - call: q2
+      input_tokens: 100
+      output_tokens: 20
+      used: false
+    input_per_million: 2
+    output_per_million: 5
+  expected: accounted
+  evidence:
+    calls: 2
+    cost_microunits: 600
+    unused_output_tokens: 20
+- id: 2-conflicting_usage
+  input:
+    calls:
+    - call: q1
+      input_tokens: 100
+      output_tokens: 20
+      used: true
+    - call: q1
+      input_tokens: 100
+      output_tokens: 22
+      used: true
+    input_per_million: 2
+    output_per_million: 5
+  expected: conflicting_usage
+- id: 3-accounted
+  input:
+    calls:
+    - call: q1
+      input_tokens: 100
+      output_tokens: 20
+      used: true
+    input_per_million: 2
+    output_per_million: 0
+  expected: accounted
+  evidence:
+    cost_microunits: 200

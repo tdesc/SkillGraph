@@ -1,0 +1,55 @@
+- id: 1-example
+  input:
+    version: '2'
+    read_version: '2'
+    required:
+    - count
+    sent:
+      count: 0
+    received:
+      count: false
+  expected: changed
+  evidence:
+    field: count
+- id: 2-dropped
+  input:
+    version: '2'
+    read_version: '2'
+    required:
+    - count
+    sent:
+      count: 0
+    received: {}
+  expected: dropped
+- id: 3-version_mismatch
+  input:
+    version: '2'
+    read_version: '1'
+    required:
+    - count
+    sent:
+      count: 0
+    received:
+      count: false
+  expected: version_mismatch
+- id: 4-missing_at_source
+  input:
+    version: '2'
+    read_version: '2'
+    required:
+    - count
+    sent: {}
+    received:
+      count: false
+  expected: missing_at_source
+- id: 5-preserved
+  input:
+    version: '2'
+    read_version: '2'
+    required:
+    - count
+    sent:
+      count: null
+    received:
+      count: null
+  expected: preserved

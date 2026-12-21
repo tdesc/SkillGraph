@@ -1,6 +1,6 @@
 # SkillGraph
 
-[English](README.md) · [Каталог четырёх навыков](skillgraph/skills/README.md) · [Памятка для агента](skillgraph/skills/README.md#памятка-для-агента) · [Лицензия](LICENSE)
+[English](README.md) · [Инженерное ядро · 23 навыка](skillgraph/core_skills/README.ru.md) · [Четыре примера](skillgraph/skills/README.md) · [Памятка для агента](skillgraph/skills/README.md#памятка-для-агента) · [Лицензия](LICENSE)
 
 <img align="right" width="38%" src="skillgraph/skills/procedure.webp" alt="Лист с инструкциями превращается в граф с двумя ветвями">
 
@@ -35,7 +35,19 @@ skillgraph run ast-scanner --input '{"source":"async def save(): pass","name":"s
 
 Поле `trace` содержит фактическую последовательность операций. Здесь это `parse → scan → report`. Чтобы установить, вызывается ли функция при работе приложения, нужны отдельные наблюдения.
 
-## Как выбрать навык
+## Инженерное ядро
+
+[23 навыка для агента](skillgraph/core_skills/README.ru.md) охватывают диагностику, разработку, проверку изменений и оценку затрат. У каждого есть инструкция, граф v3 и тестовые примеры. Для локальной проверки не нужны модель и ключи API.
+
+```sh
+skillgraph list --core
+skillgraph test core
+skillgraph run core/why-is-that --input '{"chain":["saved","read","used"],"witnessed":["saved","used"]}'
+```
+
+Здесь `gap` означает, что для шага `read` нет подтверждения. Для подключения всего ядра выполните `skillgraph install core --dest .agents/skills` из каталога проекта агента.
+
+## Как выбрать один из четырёх ранних примеров
 
 | Задача | Навык |
 |---|---|

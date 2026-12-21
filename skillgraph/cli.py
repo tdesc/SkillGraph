@@ -22,6 +22,13 @@ def locate(name):
 
 
 def check(p):
+    spec = load_spec(p)
+    if spec["version"] == 3:
+        from . import core
+
+        for binding in spec["ir"]["bindings"]:
+            if binding["kind"].startswith("core/"):
+                return core.test(binding["kind"], folder=p)
     cases = load_yaml(read(p / "cases.yaml"))
     if not isinstance(cases, list) or not cases:
         raise ValueError("nonempty list of cases required")
@@ -42,8 +49,42 @@ def check(p):
 
 def execute(args):
     if args.cmd == "list":
-        return sorted(p.name for p in BUILTINS.iterdir() if p.is_dir())
-    p = locate(args.skill)
+        from .core import names, catalog
+
+        if args.core:
+            return catalog()
+
+        examples = sorted(p.name for p in BUILTINS.iterdir() if p.is_dir())
+        return examples + names()
+    if args.cmd == "install":
+        from . import core
+
+        return core.install(
+            core.names() if args.skill == ["core"] else args.skill, args.dest
+        )
+    if args.cmd == "test" and args.skill == "core":
+        from . import core
+
+        checks = [core.test(n) for n in core.names()]
+        return dict(
+            passed=all(c["passed"] for c in checks),
+            skill_count=len(checks),
+            case_count=sum(len(c["cases"]) for c in checks),
+            skills=checks,
+        )
+    bundled = args.skill.startswith("core/")
+    if bundled:
+        from . import core
+
+        p = core.locate(args.skill)
+        if args.cmd == "init" or (args.cmd == "compile" and args.auto):
+            raise ValueError("export the bundled check before rebuilding")
+        if args.cmd == "test":
+            return core.test(args.skill)
+        if args.cmd == "explain":
+            return dict(**core.describe(args.skill), spec=load_spec(p))
+    else:
+        p = locate(args.skill)
     if args.cmd == "init":
         if args.legacy or args.ops or "```skillgraph" in read(p / "SKILL.md"):
             if args.plan_version == 3:
@@ -80,16 +121,38 @@ def execute(args):
     x = json.loads(args.input)
     if not isinstance(x, dict):
         raise ValueError("input must be a JSON object")
+    if bundled:
+        if args.operation or args.endpoint or args.model:
+            raise ValueError(
+                "core names select a local check and accept no model or operation override"
+            )
+        return core.compile_core(args.skill).invoke({"input": x})
     if bool(args.endpoint) != bool(args.model):
         raise ValueError("use --endpoint together with --model")
     model = endpoint_client(args.endpoint, args.model) if args.endpoint else None
-    return compile_skill(p, model=model, operation=args.operation).invoke({"input": x})
+    out = compile_skill(p, model=model, operation=args.operation).invoke({"input": x})
+    if out.get("status") == "model_required" and args.operation is None:
+        for binding in load_spec(p)["ir"]["bindings"]:
+            if binding["kind"].startswith("core/"):
+                out["hint"] = (
+                    f"For a local check on this folder add --operation {binding['kind']}"
+                )
+    return out
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="skillgraph")
     sub = parser.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("list")
+    sub.add_parser("list").add_argument(
+        "--core", action="store_true", help="List Engineering Core descriptions"
+    )
+    install = sub.add_parser(
+        "install", help="Export core or selected core/NAME folders"
+    )
+    install.add_argument("skill", nargs="+")
+    install.add_argument(
+        "--dest", required=True, help="Parent directory for new skill folders"
+    )
     for cmd in ["init", "compile", "run", "explain", "test"]:
         p = sub.add_parser(cmd)
         p.add_argument("skill", help="bundled name or path to a directory")

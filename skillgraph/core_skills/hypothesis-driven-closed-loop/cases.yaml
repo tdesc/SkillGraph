@@ -1,0 +1,31 @@
+- id: 1-example
+  input:
+    predictions:
+      cache: old
+      adapter: missing
+    observation: missing
+  expected: candidate
+  evidence:
+    survivors:
+    - adapter
+- id: 2-probe
+  input:
+    predictions:
+      cache: old
+      adapter: missing
+    observation: null
+  expected: probe
+- id: 3-refuted
+  input:
+    predictions:
+      cache: old
+      adapter: missing
+    observation: new
+  expected: refuted
+- id: 4-indistinguishable
+  input:
+    predictions:
+      cache: missing
+      adapter: missing
+    observation: missing
+  expected: indistinguishable

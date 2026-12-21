@@ -1,0 +1,118 @@
+version: 3
+entry: authorize
+max_steps: 16
+nodes:
+  authorize:
+    op: authorize
+    routes:
+      next: section_0
+  section_0:
+    op: verify
+    routes:
+      next: section_1
+  section_1:
+    op: verify
+    routes:
+      next: tool_0_engineering
+  tool_0_engineering:
+    op: engineering
+    routes:
+      next: tool_1_hypothesize
+      settled: resolve
+  tool_1_hypothesize:
+    op: hypothesize
+    routes:
+      next: tool_1_trace
+      settled: resolve
+  tool_1_trace:
+    op: trace
+    routes:
+      next: tool_1_probe
+      settled: resolve
+  tool_1_probe:
+    op: probe
+    routes:
+      next: resolve
+      settled: resolve
+  resolve:
+    op: resolve
+    routes:
+      complete: return
+      pending: classify
+  classify:
+    op: classify
+    routes:
+      check: check
+      unavailable: stop
+  check:
+    op: check
+    routes:
+      valid: return
+      invalid: retry
+  retry:
+    op: retry
+    routes:
+      again: classify
+      stop: stop
+  return:
+    op: return
+    routes:
+      done: END
+  stop:
+    op: stop
+    routes:
+      done: END
+source_sha256: 62390ca0ddd6264609d67ad20376e0849ecae43b2fe415e107efc9f26fc8675c
+ir:
+  sections:
+  - title: Test competing explanations
+    first: 6
+    last: 11
+    mode: verify
+  - title: Check recorded observations
+    first: 13
+    last: 25
+    mode: verify
+  bindings:
+  - kind: core/hypothesis-driven-closed-loop
+    lines:
+    - 15
+    inputs:
+    - predictions
+    - observation
+    ops:
+    - engineering
+  - kind: delivery
+    lines:
+    - 8
+    - 9
+    - 11
+    inputs:
+    - requested
+    ops:
+    - hypothesize
+    - trace
+    - probe
+  rules:
+  - 9
+  - 10
+  - 19
+  limits: {}
+  external_mentions:
+  - 9
+  model_only_sections: []
+  policy:
+    operation_source: host
+    protected_lines:
+    - 9
+    - 10
+    - 19
+    optional_context_target: 18
+    retry_scope: unresolved_items
+repairs:
+- round: 1
+  before: probe
+  inserted: trace
+- round: 2
+  before: trace
+  inserted: hypothesize

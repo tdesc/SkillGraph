@@ -1,5 +1,7 @@
 # Use SkillGraph from an agent
 
+For [23 engineering skills](../skillgraph/core_skills/README.md), use `skillgraph install core --dest .agents/skills` separately.
+
 [Русская инструкция](README.ru.md) · [Skill](use-skillgraph/SKILL.md) · [Experiment](../benchmarks/agents/README.md)
 
 An agent with access to a terminal can run four reviewed graph checks. A host can also expose them as tools using the Python API. This skill is a guide to selecting a check and reporting its result. Installing the guide does not train a model or automatically grant tool access.

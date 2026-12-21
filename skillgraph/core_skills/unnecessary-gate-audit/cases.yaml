@@ -1,0 +1,27 @@
+- id: 1-example
+  input:
+    paths:
+      'yes': same
+      'no': same
+    mandatory: false
+  expected: redundant_candidate
+- id: 2-retain
+  input:
+    paths:
+      'yes': same
+      'no': same
+    mandatory: true
+  expected: retain
+- id: 3-insufficient
+  input:
+    paths:
+      'yes': same
+    mandatory: false
+  expected: insufficient
+- id: 4-retain
+  input:
+    paths:
+      'yes': run
+      'no': stop
+    mandatory: false
+  expected: retain

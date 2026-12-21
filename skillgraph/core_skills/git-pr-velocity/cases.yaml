@@ -1,0 +1,26 @@
+- id: 1-example
+  input:
+    goal_received: '2026-03-01T23:55:00Z'
+    base_adopted: '2026-03-02T00:00:00Z'
+    pr_opened: '2026-03-02T01:15:00+01:00'
+    checks: passed
+  expected: measured
+  evidence:
+    seconds: 1200
+    setup_seconds: 300
+- id: 2-not_opened
+  input:
+    goal_received: '2026-03-01T23:55:00Z'
+    base_adopted: '2026-03-02T00:00:00Z'
+    pr_opened: null
+    checks: passed
+  expected: not_opened
+- id: 3-measured
+  input:
+    goal_received: '2026-03-01T23:55:00Z'
+    base_adopted: '2026-03-02T00:00:00Z'
+    pr_opened: '2026-03-02T01:15:00+01:00'
+    checks: failed
+  expected: measured
+  evidence:
+    checks: failed

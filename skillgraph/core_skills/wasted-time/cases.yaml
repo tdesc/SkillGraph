@@ -1,0 +1,36 @@
+- id: 1-example
+  input:
+    elapsed: 4
+    budget: 5
+    activated: true
+    baseline: old
+    treatment: old
+    outcome: null
+  expected: no_contrast
+- id: 2-inactive
+  input:
+    elapsed: 4
+    budget: 5
+    activated: false
+    baseline: old
+    treatment: old
+    outcome: null
+  expected: inactive
+- id: 3-stop
+  input:
+    elapsed: 5
+    budget: 5
+    activated: true
+    baseline: old
+    treatment: new
+    outcome: null
+  expected: stop
+- id: 4-assess
+  input:
+    elapsed: 4
+    budget: 5
+    activated: true
+    baseline: old
+    treatment: new
+    outcome: failed
+  expected: assess

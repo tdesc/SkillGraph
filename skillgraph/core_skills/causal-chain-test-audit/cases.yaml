@@ -1,0 +1,36 @@
+- id: 1-example
+  input:
+    episode: a
+    witness_episode: a
+    real_consumer: true
+    baseline: true
+    mutation: true
+    restored: true
+  expected: blind_test
+- id: 2-unlinked
+  input:
+    episode: a
+    witness_episode: b
+    real_consumer: true
+    baseline: true
+    mutation: true
+    restored: true
+  expected: unlinked
+- id: 3-invalid_control
+  input:
+    episode: a
+    witness_episode: a
+    real_consumer: true
+    baseline: true
+    mutation: true
+    restored: false
+  expected: invalid_control
+- id: 4-sensitive
+  input:
+    episode: a
+    witness_episode: a
+    real_consumer: true
+    baseline: true
+    mutation: false
+    restored: true
+  expected: sensitive

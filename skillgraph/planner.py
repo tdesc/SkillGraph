@@ -171,6 +171,23 @@ def extract(md, *, version=2):
             re.I,
         ):
             external.append(i)
+    if version == 3:
+        for i, line in prose:
+            if marker := re.fullmatch(r"Local check: (core/[a-z0-9-]+)", line.strip()):
+                from .engineering import CHECKS
+
+                name = marker[1]
+                if name[5:] not in CHECKS or bindings:
+                    raise ValueError("expected one known Engineering Core check")
+                schema, _ = CHECKS[name[5:]]
+                bindings.append(
+                    dict(
+                        kind=name,
+                        lines=[i],
+                        inputs=list(schema.model_fields),
+                        ops=["engineering"],
+                    )
+                )
     for name, c in CAPABILITIES.items():
         witnesses = [
             next((i for i, line in prose if re.search(expr, line, re.I)), None)
@@ -301,7 +318,7 @@ def check(spec):
     """Also run the v1 strict graph validator against the lowered machine."""
     registry = {op: Operator(events, None) for op, events in EVENTS.items()}
     registry["budget"] = Operator(("next",), None)
-    for op in {*REQUIRES, *REQUIRES.values(), "elapsed"}:
+    for op in {*REQUIRES, *REQUIRES.values(), "elapsed", "engineering"}:
         registry[op] = Operator(("next", "settled"), None)
     view = {k: v for k, v in spec.items() if k not in ("ir", "repairs")}
     view["version"] = 1

@@ -1,0 +1,54 @@
+- id: 1-example
+  input:
+    a:
+      context: control
+      setting: low
+      argument: default
+      effect: slow
+    b:
+      context: control
+      setting: high
+      argument: default
+      effect: slow
+  expected: unwired
+  evidence:
+    boundary: argument
+- id: 2-incomparable
+  input:
+    a:
+      context: control
+      setting: low
+      argument: default
+      effect: slow
+    b:
+      context: control
+      setting: low
+      argument: default
+      effect: slow
+  expected: incomparable
+- id: 3-inconclusive
+  input:
+    a:
+      context: control
+      setting: low
+      argument: default
+      effect: slow
+    b:
+      context: control
+      setting: high
+      argument: fast
+      effect: slow
+  expected: inconclusive
+- id: 4-effect_observed
+  input:
+    a:
+      context: control
+      setting: low
+      argument: default
+      effect: slow
+    b:
+      context: control
+      setting: high
+      argument: fast
+      effect: fast
+  expected: effect_observed

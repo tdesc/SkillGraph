@@ -1,0 +1,39 @@
+- id: 1-example
+  input:
+    events:
+    - approve
+    - dispatch
+    - success
+  expected: unproven_success
+  evidence:
+    index: 2
+- id: 2-after_terminal
+  input:
+    events:
+    - reject
+    - dispatch
+  expected: after_terminal
+- id: 3-invalid_dispatch
+  input:
+    events:
+    - dispatch
+  expected: invalid_dispatch
+- id: 4-terminal
+  input:
+    events:
+    - approve
+    - dispatch
+    - observed
+    - success
+  expected: terminal
+- id: 5-pending
+  input:
+    events:
+    - approve
+  expected: pending
+- id: 6-late-decision
+  input:
+    events: [approve, dispatch, reject]
+  expected: late_decision
+  evidence:
+    index: 2

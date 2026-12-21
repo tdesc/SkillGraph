@@ -1,0 +1,45 @@
+- id: 1-example
+  input:
+    attempts: 2
+    new_hypothesis: false
+    elapsed_min: 4
+    budget_min: 5
+    delivered: false
+    blocker: null
+  expected: stop_repeating
+- id: 2-continue
+  input:
+    attempts: 2
+    new_hypothesis: true
+    elapsed_min: 5
+    budget_min: 5
+    delivered: false
+    blocker: null
+  expected: continue
+- id: 3-timebox
+  input:
+    attempts: 1
+    new_hypothesis: false
+    elapsed_min: 6
+    budget_min: 5
+    delivered: false
+    blocker: null
+  expected: timebox
+- id: 4-blocked
+  input:
+    attempts: 2
+    new_hypothesis: false
+    elapsed_min: 4
+    budget_min: 5
+    delivered: false
+    blocker: missing fixture
+  expected: blocked
+- id: 5-delivered
+  input:
+    attempts: 2
+    new_hypothesis: false
+    elapsed_min: 4
+    budget_min: 5
+    delivered: true
+    blocker: null
+  expected: delivered

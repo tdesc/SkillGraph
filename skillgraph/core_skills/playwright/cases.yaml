@@ -1,0 +1,37 @@
+- id: 1-example
+  input:
+    snapshot_revision: 2
+    page_revision: 3
+    target: Save
+    matches:
+    - Save
+    visible: true
+  expected: refresh_snapshot
+- id: 2-ambiguous
+  input:
+    snapshot_revision: 3
+    page_revision: 3
+    target: Save
+    matches:
+    - Save
+    - Save
+    visible: true
+  expected: ambiguous
+- id: 3-hidden
+  input:
+    snapshot_revision: 3
+    page_revision: 3
+    target: Save
+    matches:
+    - Save
+    visible: false
+  expected: hidden
+- id: 4-located
+  input:
+    snapshot_revision: 3
+    page_revision: 3
+    target: Save
+    matches:
+    - Save
+    visible: true
+  expected: located

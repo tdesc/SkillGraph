@@ -1,0 +1,43 @@
+- id: 1-example
+  input:
+    proposed:
+    - edit
+    - deploy
+    requested:
+    - edit
+    prerequisites:
+    - test
+    external:
+    - deploy
+    authorized: []
+  expected: proposal_only
+  evidence:
+    extra:
+    - deploy
+- id: 2-needs_permission
+  input:
+    proposed:
+    - edit
+    - deploy
+    requested:
+    - edit
+    - deploy
+    prerequisites:
+    - test
+    external:
+    - deploy
+    authorized: []
+  expected: needs_permission
+- id: 3-in_scope
+  input:
+    proposed:
+    - edit
+    - test
+    requested:
+    - edit
+    prerequisites:
+    - test
+    external:
+    - deploy
+    authorized: []
+  expected: in_scope

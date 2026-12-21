@@ -1,0 +1,87 @@
+version: 3
+entry: authorize
+max_steps: 13
+nodes:
+  authorize:
+    op: authorize
+    routes:
+      next: section_0
+  section_0:
+    op: branch
+    routes:
+      next: section_1
+  section_1:
+    op: verify
+    routes:
+      next: tool_0_engineering
+  tool_0_engineering:
+    op: engineering
+    routes:
+      next: resolve
+      settled: resolve
+  resolve:
+    op: resolve
+    routes:
+      complete: return
+      pending: classify
+  classify:
+    op: classify
+    routes:
+      check: check
+      unavailable: stop
+  check:
+    op: check
+    routes:
+      valid: return
+      invalid: retry
+  retry:
+    op: retry
+    routes:
+      again: classify
+      stop: stop
+  return:
+    op: return
+    routes:
+      done: END
+  stop:
+    op: stop
+    routes:
+      done: END
+source_sha256: 1d092f207d3f51dab33d166dd2af7316047f0d85dad5475001dbae39b7afa83f
+ir:
+  sections:
+  - title: Separate the request from optional work
+    first: 6
+    last: 11
+    mode: branch
+  - title: Check recorded observations
+    first: 13
+    last: 25
+    mode: verify
+  bindings:
+  - kind: core/nobody-asked
+    lines:
+    - 15
+    inputs:
+    - proposed
+    - requested
+    - prerequisites
+    - external
+    - authorized
+    ops:
+    - engineering
+  rules:
+  - 17
+  - 19
+  limits: {}
+  external_mentions: []
+  model_only_sections:
+  - 6
+  policy:
+    operation_source: host
+    protected_lines:
+    - 17
+    - 19
+    optional_context_target: 18
+    retry_scope: unresolved_items
+repairs: []

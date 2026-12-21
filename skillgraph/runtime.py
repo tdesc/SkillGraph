@@ -295,9 +295,14 @@ def assemble(md, spec, model=None, *, operation=None):
                         events.append("skipped")
                         continue
                     try:
-                        reason, patch = (
-                            elapsed(x, b) if op == "elapsed" else OPS[op].run(x, w)
-                        )
+                        if op == "engineering":
+                            from .engineering import evaluate
+
+                            reason, patch = evaluate(b["kind"], x)
+                        elif op == "elapsed":
+                            reason, patch = elapsed(x, b)
+                        else:
+                            reason, patch = OPS[op].run(x, w)
                     except (ValueError, TypeError, KeyError, AttributeError) as err:
                         raise ValueError(f"{op}: invalid native input ({err})") from err
                     w.update(patch)
