@@ -8,6 +8,7 @@ import tempfile
 
 from . import build, compile_skill
 from .bench import submit
+from .feedback import feedback
 from .skillsbench import PROFILES, check_outputs, image, manifest, oracle, verify
 from .runtime import endpoint_client, response, unpack
 
@@ -133,6 +134,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
+    p = commands.add_parser(
+        "feedback", help="Compare a reported label with a saved graph state"
+    )
+    p.add_argument("state", type=Path)
+    p.add_argument("answer")
     commands.add_parser("check").add_argument("source", type=Path)
     p = commands.add_parser("compare")
     p.add_argument("source", type=Path)
@@ -152,7 +158,13 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action == "run":
+    if args.action == "feedback":
+        state = json.loads(args.state.read_text())
+        if not isinstance(state, dict) or not isinstance(state.get("facts", {}), dict):
+            parser.error("Expected a JSON graph state")
+        message = feedback(args.answer, state)
+        result = dict(consistent=message is None, feedback=message)
+    elif args.action == "run":
         result = evaluate(args.task, args.out, args.order, args.model, args.endpoint)
     elif args.action == "demo":
         result = {
