@@ -1,0 +1,23 @@
+version: 1
+source_sha256: 8635d485f6da47502f2aee206c7a6f26cc052d9c3d70af9974f239cfa301ca1e
+entry: control
+max_steps: 8
+nodes:
+  control:
+    op: control
+    routes:
+      matched: compare
+      incomparable: report
+  compare:
+    op: compare
+    routes:
+      same: report
+      different: observe
+  observe:
+    op: observe
+    routes:
+      observed: report
+  report:
+    op: report
+    routes:
+      done: END

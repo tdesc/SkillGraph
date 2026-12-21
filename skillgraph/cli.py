@@ -1,0 +1,109 @@
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import yaml
+
+from .compiler import LIMIT, compile_skill, load_spec, load_yaml, read
+from .draft import init
+
+BUILTINS = Path(__file__).with_name("skills")
+
+
+def locate(name):
+    if Path(name).is_dir():
+        return Path(name)
+    if name in {p.name for p in BUILTINS.iterdir() if p.is_dir()}:
+        return BUILTINS / name
+    raise ValueError(f"unknown skill directory {name}")
+
+
+def check(p):
+    cases = load_yaml(read(p / "cases.yaml"))
+    if not isinstance(cases, list) or not cases:
+        raise ValueError("nonempty list of cases required")
+    graph = compile_skill(p)
+    results = []
+    for case in cases:
+        out = graph.invoke({"input": case["input"]})
+        trace = [s["op"] for s in out["trace"]]
+        actual = out["facts"].get("result")
+        ok = (
+            out["status"] == "ok"
+            and actual == case["expected"]
+            and trace == case["trace"]
+        )
+        results.append(dict(id=case["id"], passed=ok, trace=trace, actual=actual))
+    return {"passed": all(r["passed"] for r in results), "cases": results}
+
+
+def execute(args):
+    if args.cmd == "list":
+        return sorted(p.name for p in BUILTINS.iterdir() if p.is_dir())
+    p = locate(args.skill)
+    if args.cmd == "init":
+        return init(p, args.endpoint, args.model)
+    if args.cmd == "explain":
+        return {
+            "spec": load_spec(p),
+            "meaning": "Reviewed YAML is executable. The digest checks source bytes only. Meaning, evidence and authority require human review.",
+        }
+    if args.cmd == "compile":
+        graph = compile_skill(p)
+        return (
+            graph.get_graph().draw_mermaid()
+            if args.mermaid
+            else graph.get_graph().to_json()
+        )
+    if args.cmd == "test":
+        return check(p)
+    if len(args.input) > LIMIT:
+        raise ValueError("input too large")
+    x = json.loads(args.input)
+    if not isinstance(x, dict):
+        raise ValueError("input must be a JSON object")
+    return compile_skill(p).invoke({"input": x})
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(prog="skillgraph")
+    sub = parser.add_subparsers(dest="cmd", required=True)
+    sub.add_parser("list")
+    for cmd in ["init", "compile", "run", "explain", "test"]:
+        p = sub.add_parser(cmd)
+        p.add_argument("skill", help="bundled name or path to a directory")
+        if cmd == "init":
+            p.add_argument(
+                "--endpoint",
+                help="Explicit opt-in: send SKILL.md to this chat completions URL",
+            )
+            p.add_argument("--model")
+        if cmd == "run":
+            p.add_argument("--input", required=True, help="JSON object")
+        if cmd == "compile":
+            p.add_argument("--mermaid", action="store_true")
+    args = parser.parse_args(argv)
+    try:
+        result = execute(args)
+        print(
+            result
+            if isinstance(result, str)
+            else json.dumps(result, indent=2, ensure_ascii=False)
+        )
+        if isinstance(result, dict) and (
+            result.get("passed") is False or result.get("status") == "limit"
+        ):
+            return 1
+        return 0
+    except (
+        ValueError,
+        TypeError,
+        KeyError,
+        IndexError,
+        OSError,
+        RecursionError,
+        yaml.YAMLError,
+    ) as exc:
+        print(f"skillgraph: {exc}", file=sys.stderr)
+        return 2

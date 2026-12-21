@@ -1,0 +1,50 @@
+- id: '1'
+  input:
+    requested: fast
+  expected: insufficient
+  trace:
+  - hypothesize
+  - trace
+  - report
+- id: '2'
+  input:
+    requested: fast
+    delivered: slow
+    applied: slow
+  expected: adapter
+  trace:
+  - hypothesize
+  - trace
+  - report
+- id: '3'
+  input:
+    requested: fast
+    delivered: fast
+    applied: slow
+  expected: consumer
+  trace:
+  - hypothesize
+  - trace
+  - probe
+  - report
+- id: '4'
+  input:
+    requested: fast
+    delivered: fast
+  expected: insufficient
+  trace:
+  - hypothesize
+  - trace
+  - probe
+  - report
+- id: '5'
+  input:
+    requested: fast
+    delivered: fast
+    applied: fast
+  expected: preserved
+  trace:
+  - hypothesize
+  - trace
+  - probe
+  - report

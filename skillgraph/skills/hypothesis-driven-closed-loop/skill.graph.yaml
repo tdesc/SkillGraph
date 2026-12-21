@@ -1,0 +1,23 @@
+version: 1
+source_sha256: 1934df6588b228d44a8d1bf7019152ca7d4292d53f952d0b79c6bb13eb415c84
+entry: hypothesize
+max_steps: 8
+nodes:
+  hypothesize:
+    op: hypothesize
+    routes:
+      framed: trace
+  trace:
+    op: trace
+    routes:
+      lost: report
+      delivered: probe
+      unknown: report
+  probe:
+    op: probe
+    routes:
+      tested: report
+  report:
+    op: report
+    routes:
+      done: END

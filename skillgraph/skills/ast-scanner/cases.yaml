@@ -1,0 +1,46 @@
+- id: '1'
+  input:
+    source: 'def save(): pass'
+    name: save
+  expected: found
+  trace:
+  - parse
+  - scan
+  - report
+- id: '2'
+  input:
+    source: '# def save(): pass
+
+      def save_as(): pass'
+    name: save
+  expected: clear
+  trace:
+  - parse
+  - scan
+  - report
+- id: '3'
+  input:
+    source: "def outer():\n    async def save(): pass"
+    name: save
+  expected: found
+  trace:
+  - parse
+  - scan
+  - report
+- id: '4'
+  input:
+    source: 'def save(:'
+    name: save
+  expected: invalid
+  trace:
+  - parse
+  - report
+- id: '5'
+  input:
+    source: 'x = ''def save(): pass'''
+    name: save
+  expected: clear
+  trace:
+  - parse
+  - scan
+  - report

@@ -1,0 +1,84 @@
+- id: '1'
+  input:
+    allowed:
+    - read
+    required:
+    - test
+    candidates:
+    - action: read
+      evidence:
+      - test
+  expected: accepted
+  trace:
+  - propose
+  - review
+  - report
+- id: '2'
+  input:
+    allowed:
+    - read
+    required:
+    - test
+    candidates:
+    - action: publish
+      evidence:
+      - test
+    - action: read
+      evidence:
+      - test
+  expected: blocked
+  trace:
+  - propose
+  - review
+  - report
+- id: '3'
+  input:
+    allowed:
+    - read
+    required:
+    - test
+    candidates:
+    - action: read
+      evidence: []
+    - action: read
+      evidence:
+      - test
+  expected: accepted
+  trace:
+  - propose
+  - review
+  - propose
+  - review
+  - report
+- id: '4'
+  input:
+    allowed:
+    - read
+    required:
+    - test
+    candidates:
+    - action: read
+      evidence: []
+    - action: read
+      evidence: []
+    - action: read
+      evidence:
+      - test
+  expected: held
+  trace:
+  - propose
+  - review
+  - propose
+  - review
+  - report
+- id: '5'
+  input:
+    allowed:
+    - read
+    required:
+    - test
+    candidates: []
+  expected: held
+  trace:
+  - propose
+  - report

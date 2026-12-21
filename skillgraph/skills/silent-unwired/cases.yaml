@@ -1,0 +1,85 @@
+- id: '1'
+  input:
+    a:
+      context: x
+      setting: a
+      argument: a
+      effect: '1'
+    b:
+      context: x
+      setting: b
+      argument: a
+      effect: '1'
+  expected: unwired
+  trace:
+  - control
+  - compare
+  - report
+- id: '2'
+  input:
+    a:
+      context: x
+      setting: a
+      argument: a
+      effect: '1'
+    b:
+      context: y
+      setting: b
+      argument: b
+      effect: '2'
+  expected: inconclusive
+  trace:
+  - control
+  - report
+- id: '3'
+  input:
+    a:
+      context: x
+      setting: a
+      argument: a
+      effect: '1'
+    b:
+      context: x
+      setting: b
+      argument: b
+      effect: '2'
+  expected: changed
+  trace:
+  - control
+  - compare
+  - observe
+  - report
+- id: '4'
+  input:
+    a:
+      context: x
+      setting: a
+      argument: a
+      effect: '1'
+    b:
+      context: x
+      setting: b
+      argument: b
+      effect: '1'
+  expected: inconclusive
+  trace:
+  - control
+  - compare
+  - observe
+  - report
+- id: '5'
+  input:
+    a:
+      context: x
+      setting: a
+      argument: a
+      effect: '1'
+    b:
+      context: x
+      setting: a
+      argument: a
+      effect: '1'
+  expected: inconclusive
+  trace:
+  - control
+  - report

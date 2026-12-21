@@ -1,0 +1,22 @@
+version: 1
+source_sha256: 38989436b25ed3403b26c90ab70e8593b0bb6d6b4cd0e2e6a04e5e89f0049863
+entry: propose
+max_steps: 8
+nodes:
+  propose:
+    op: propose
+    routes:
+      proposed: review
+      empty: report
+    max_visits: 2
+    on_exhausted: report
+  review:
+    op: review
+    routes:
+      accept: report
+      block: report
+      revise: propose
+  report:
+    op: report
+    routes:
+      done: END

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object", "additionalProperties": false,
+  "required": ["version","source_sha256","entry","max_steps","nodes"],
+  "properties": {
+    "version":{"type":"integer","const":1},
+    "source_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "entry":{"$ref":"#/$defs/id"},
+    "max_steps":{"type":"integer","minimum":1,"maximum":64},
+    "nodes":{
+      "type":"object","minProperties":1,"maxProperties":64,
+      "propertyNames":{"$ref":"#/$defs/id"},
+      "additionalProperties":{
+        "type":"object","additionalProperties":false,
+        "required":["op","routes"],
+        "dependentRequired":{"on_exhausted":["max_visits"],"max_visits":["on_exhausted"]},
+        "properties":{
+          "op":{"$ref":"#/$defs/id"},
+          "routes":{"type":"object","minProperties":1,"propertyNames":{"$ref":"#/$defs/id"},"additionalProperties":{"$ref":"#/$defs/target"}},
+          "max_visits":{"type":"integer","minimum":1,"maximum":64},
+          "on_exhausted":{"$ref":"#/$defs/target"}
+        }
+      }
+    }
+  },
+  "$defs":{
+    "id":{"type":"string","pattern":"^[a-z][a-z0-9_]{0,47}$"},
+    "target":{"anyOf":[{"$ref":"#/$defs/id"},{"const":"END"}]}
+  }
+}
