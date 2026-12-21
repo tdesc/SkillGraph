@@ -1,0 +1,32 @@
+- id: 1-example
+  input:
+    claims:
+    - build
+    - installed
+    observed:
+    - build
+    contradicted: []
+  expected: unverified
+  evidence:
+    missing:
+    - installed
+- id: 2-contradicted
+  input:
+    claims:
+    - build
+    - installed
+    observed:
+    - build
+    contradicted:
+    - build
+  expected: contradicted
+- id: 3-supported
+  input:
+    claims:
+    - build
+    - installed
+    observed:
+    - installed
+    - build
+    contradicted: []
+  expected: supported

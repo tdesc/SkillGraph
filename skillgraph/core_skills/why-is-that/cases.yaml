@@ -1,0 +1,35 @@
+- id: 1-example
+  input:
+    chain:
+    - stored
+    - loaded
+    - used
+    witnessed:
+    - stored
+    - used
+  expected: gap
+  evidence:
+    first_missing: loaded
+    prefix:
+    - stored
+- id: 2-documented
+  input:
+    chain:
+    - stored
+    - loaded
+    - used
+    witnessed:
+    - stored
+    - loaded
+    - used
+  expected: documented
+- id: 3-gap
+  input:
+    chain:
+    - stored
+    - loaded
+    - used
+    witnessed: []
+  expected: gap
+  evidence:
+    first_missing: stored

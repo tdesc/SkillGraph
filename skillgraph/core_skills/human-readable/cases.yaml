@@ -1,0 +1,26 @@
+- id: 1-example
+  input:
+    before: We may ship 12 units.
+    after: We ship 12 units.
+    preserve:
+    - may
+    - 12 units
+  expected: lost_detail
+  evidence:
+    missing:
+    - may
+- id: 2-check_source
+  input:
+    before: We may ship 12 units.
+    after: We ship 12 units.
+    preserve:
+    - 13 units
+  expected: check_source
+- id: 3-literals_retained
+  input:
+    before: We may ship 12 units.
+    after: In June we may ship 12 units.
+    preserve:
+    - may
+    - 12 units
+  expected: literals_retained

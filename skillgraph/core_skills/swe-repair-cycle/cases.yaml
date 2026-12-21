@@ -1,0 +1,36 @@
+- id: 1-example
+  input:
+    reproduced: true
+    focused: true
+    callers: true
+    regression: true
+    live_required: true
+    live_verified: false
+  expected: verify_runtime
+- id: 2-reproduce
+  input:
+    reproduced: false
+    focused: true
+    callers: true
+    regression: true
+    live_required: true
+    live_verified: false
+  expected: reproduce
+- id: 3-inspect_callers
+  input:
+    reproduced: true
+    focused: true
+    callers: false
+    regression: true
+    live_required: true
+    live_verified: false
+  expected: inspect_callers
+- id: 4-verified
+  input:
+    reproduced: true
+    focused: true
+    callers: true
+    regression: true
+    live_required: true
+    live_verified: true
+  expected: verified

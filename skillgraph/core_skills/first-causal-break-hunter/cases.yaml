@@ -1,0 +1,48 @@
+- id: 1-example
+  input:
+    chain:
+    - name: ingest
+      episode: e
+      expected: v2
+      observed: v2
+    - name: apply
+      episode: e
+      expected: v2
+      observed: v1
+  expected: first_divergence
+  evidence:
+    boundary: apply
+- id: 2-gap
+  input:
+    chain:
+    - name: ingest
+      episode: e
+      expected: v2
+      observed: null
+    - name: apply
+      episode: e
+      expected: v2
+      observed: v1
+  expected: gap
+  evidence:
+    boundary: ingest
+- id: 3-gap
+  input:
+    chain:
+    - name: ingest
+      episode: e
+      expected: v2
+      observed: v2
+    - name: apply
+      episode: other
+      expected: v2
+      observed: v1
+  expected: gap
+- id: 4-intact
+  input:
+    chain:
+    - name: ingest
+      episode: e
+      expected: v2
+      observed: v2
+  expected: intact

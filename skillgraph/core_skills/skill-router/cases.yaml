@@ -1,0 +1,53 @@
+- id: 1-example
+  input:
+    available:
+    - silent-unwired
+    - why-is-that
+    explicit: []
+    candidates:
+    - silent-unwired
+    - absent
+  expected: selected
+  evidence:
+    matches:
+    - silent-unwired
+- id: 2-none
+  input:
+    available:
+    - silent-unwired
+    - why-is-that
+    explicit: []
+    candidates: []
+  expected: none
+- id: 3-explicit
+  input:
+    available:
+    - silent-unwired
+    - why-is-that
+    explicit:
+    - why-is-that
+    candidates:
+    - silent-unwired
+    - absent
+  expected: explicit
+- id: 4-missing_requested
+  input:
+    available:
+    - silent-unwired
+    - why-is-that
+    explicit:
+    - absent
+    candidates:
+    - silent-unwired
+    - absent
+  expected: missing_requested
+- id: 5-ambiguous
+  input:
+    available:
+    - silent-unwired
+    - why-is-that
+    explicit: []
+    candidates:
+    - silent-unwired
+    - why-is-that
+  expected: ambiguous

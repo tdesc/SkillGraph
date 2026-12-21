@@ -1,0 +1,89 @@
+version: 3
+entry: authorize
+max_steps: 13
+nodes:
+  authorize:
+    op: authorize
+    routes:
+      next: section_0
+  section_0:
+    op: verify
+    routes:
+      next: section_1
+  section_1:
+    op: verify
+    routes:
+      next: tool_0_engineering
+  tool_0_engineering:
+    op: engineering
+    routes:
+      next: resolve
+      settled: resolve
+  resolve:
+    op: resolve
+    routes:
+      complete: return
+      pending: classify
+  classify:
+    op: classify
+    routes:
+      check: check
+      unavailable: stop
+  check:
+    op: check
+    routes:
+      valid: return
+      invalid: retry
+  retry:
+    op: retry
+    routes:
+      again: classify
+      stop: stop
+  return:
+    op: return
+    routes:
+      done: END
+  stop:
+    op: stop
+    routes:
+      done: END
+source_sha256: 96b97201eae1bc28c4d1e1fe20574ea5a015b15ee90f91aaeb437956735b5c26
+ir:
+  sections:
+  - title: Verify ownership and projection
+    first: 6
+    last: 11
+    mode: verify
+  - title: Check recorded observations
+    first: 13
+    last: 25
+    mode: verify
+  bindings:
+  - kind: core/audit-architecture-conformance
+    lines:
+    - 15
+    inputs:
+    - owner
+    - writer
+    - produced
+    - consumed
+    - revision
+    - read_revision
+    ops:
+    - engineering
+  rules:
+  - 10
+  - 19
+  limits: {}
+  external_mentions:
+  - 9
+  model_only_sections:
+  - 6
+  policy:
+    operation_source: host
+    protected_lines:
+    - 10
+    - 19
+    optional_context_target: 18
+    retry_scope: unresolved_items
+repairs: []

@@ -1,12 +1,25 @@
 # SkillGraph
 
-[Русский README](README.ru.md) · [Каталог навыков](skillgraph/skills/README.md)
+[Русский README](README.ru.md) · [Engineering Core · 23 skills](skillgraph/core_skills/README.md) · [Инженерное ядро](skillgraph/core_skills/README.ru.md)
 
 Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langchain-ai/langgraph) decision workflow. The compiler extracts sections, candidate rules and limits, links supported operations and builds every transition locally. A model can handle unresolved decisions when explicitly connected.
 
 **[Automatic plans](AUTO.md)** · **[v3 preview](V3.md)** · **[Hand-authored YAML](SPEC.md)** · **[Examples](skillgraph/skills)** · **[License](LICENSE)**
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
+
+## Start with the 23 engineering skills
+
+Use Python 3.11+ in a virtual environment. From this checkout run the following.
+
+```sh
+python -m pip install .
+skillgraph list --core
+skillgraph test core
+skillgraph run core/why-is-that --input '{"chain":["saved","read","used"],"witnessed":["saved","used"]}'
+```
+
+The result is `gap`. The missing observation is `read`. Inspect [the catalog](skillgraph/core_skills/README.md) or export procedures to a project with `skillgraph install core --dest .agents/skills`. Each includes agent instructions, a generated v3 graph and tests. The graph checks supplied observations locally. External investigations remain with the agent.
 
 ## Give an agent a graph check
 

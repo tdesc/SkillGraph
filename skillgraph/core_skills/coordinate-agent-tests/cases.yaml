@@ -1,0 +1,26 @@
+- id: 1-example
+  input:
+    request: api-linux
+    revision: c1
+    active:
+      api-linux: c1
+    slots: 2
+  expected: join_existing
+- id: 2-wait
+  input:
+    request: api-linux
+    revision: c2
+    active:
+      api-linux: c1
+    slots: 2
+  expected: wait
+- id: 3-request_slot
+  input:
+    request: api-linux
+    revision: c1
+    active:
+      ui: c1
+    slots: 2
+  expected: request_slot
+  evidence:
+    available: 1

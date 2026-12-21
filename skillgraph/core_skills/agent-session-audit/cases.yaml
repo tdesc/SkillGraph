@@ -1,0 +1,36 @@
+- id: 1-example
+  input:
+    attempts:
+    - id: main
+      parent: null
+      start: 0
+      end: 10
+      verified: false
+    - id: review
+      parent: main
+      start: 3
+      end: 8
+      verified: true
+  expected: summarized
+  evidence:
+    wall: 10
+    work: 15
+    verified: 1
+- id: 2-broken_handoff
+  input:
+    attempts:
+    - id: review
+      parent: main
+      start: 3
+      end: 8
+      verified: true
+  expected: broken_handoff
+- id: 3-cycle
+  input:
+    attempts:
+    - id: main
+      parent: main
+      start: 0
+      end: 10
+      verified: false
+  expected: cycle

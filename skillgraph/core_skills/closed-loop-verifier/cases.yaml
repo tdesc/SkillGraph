@@ -1,0 +1,36 @@
+- id: 1-example
+  input:
+    matched: true
+    baseline: true
+    cut: false
+    sham: true
+    restored: true
+    read_observed: true
+  expected: dependency_supported
+- id: 2-invalid_experiment
+  input:
+    matched: false
+    baseline: true
+    cut: false
+    sham: true
+    restored: true
+    read_observed: true
+  expected: invalid_experiment
+- id: 3-inconclusive
+  input:
+    matched: true
+    baseline: true
+    cut: false
+    sham: false
+    restored: true
+    read_observed: true
+  expected: inconclusive
+- id: 4-no_detected_dependency
+  input:
+    matched: true
+    baseline: true
+    cut: true
+    sham: true
+    restored: true
+    read_observed: true
+  expected: no_detected_dependency

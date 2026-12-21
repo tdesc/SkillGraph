@@ -1,0 +1,36 @@
+- id: 1-example
+  input:
+    owner: ledger
+    writer: ledger
+    produced: paid
+    consumed: open
+    revision: b
+    read_revision: a
+  expected: stale
+- id: 2-wrong_owner
+  input:
+    owner: ledger
+    writer: cache
+    produced: paid
+    consumed: open
+    revision: b
+    read_revision: a
+  expected: wrong_owner
+- id: 3-projection_mismatch
+  input:
+    owner: ledger
+    writer: ledger
+    produced: paid
+    consumed: open
+    revision: b
+    read_revision: b
+  expected: projection_mismatch
+- id: 4-conforms
+  input:
+    owner: ledger
+    writer: ledger
+    produced: paid
+    consumed: paid
+    revision: b
+    read_revision: b
+  expected: conforms

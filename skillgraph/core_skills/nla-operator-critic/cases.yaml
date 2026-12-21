@@ -1,0 +1,59 @@
+- id: 1-example
+  input:
+    action: publish
+    allowed:
+    - read
+    required:
+    - test
+    evidence:
+    - test
+    expected: artifact-2
+    observed: null
+  expected: blocked
+- id: 2-hold
+  input:
+    action: publish
+    allowed:
+    - publish
+    required:
+    - test
+    evidence: []
+    expected: artifact-2
+    observed: null
+  expected: hold
+- id: 3-await_observation
+  input:
+    action: publish
+    allowed:
+    - publish
+    required:
+    - test
+    evidence:
+    - test
+    expected: artifact-2
+    observed: null
+  expected: await_observation
+- id: 4-mismatch
+  input:
+    action: publish
+    allowed:
+    - publish
+    required:
+    - test
+    evidence:
+    - test
+    expected: artifact-2
+    observed: artifact-1
+  expected: mismatch
+- id: 5-confirmed
+  input:
+    action: publish
+    allowed:
+    - publish
+    required:
+    - test
+    evidence:
+    - test
+    expected: artifact-2
+    observed: artifact-2
+  expected: confirmed
