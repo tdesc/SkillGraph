@@ -1,4 +1,6 @@
-# SkillGraph v1
+# Hand-authored SkillGraph v1
+
+For the automatic source compiler see [version 2 plans](AUTO.md).
 
 A skill directory contains UTF-8 `SKILL.md`, `skill.graph.yaml` and optional `cases.yaml`. The [JSON Schema](skillgraph/schema.json) checks field shape. The [compiler](skillgraph/compiler.py) also checks reachability, event coverage, allowed operators and source identity.
 
@@ -42,7 +44,9 @@ To test this example, save the following as `my-skill/cases.yaml` and run `skill
   trace: [parse, scan, report]
 ```
 
-## From prose
+## Legacy draft from prose
+
+Select this interface with `skillgraph init DIR --legacy --endpoint URL --model NAME`.
 
 The optional model importer restricts its catalog to registered operator names found as words in the Markdown body. To set the catalog explicitly, pass a list such as `--ops parse scan report`. The loader checks the generated operations against the same list. Explicit fences can use the entire registry unless restricted with `--ops`. Mentioning an operation in a prohibition can still include its name in the catalog. Its output follows the same shape as the fenced block. The importer sets version 1 if omitted, rejects unrecognized keys, and writes a new draft only on a structurally valid result. No calls to the endpoint are made by compile, run, test or explain. Model output may silently discard meaning. Compare every source condition to a route, an operator check or a documented limitation. Decline the draft if a hard constraint has no equivalent.
 

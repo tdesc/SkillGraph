@@ -1,8 +1,25 @@
 # SkillGraph
 
-Turn a written procedure into an inspectable, bounded [LangGraph](https://github.com/langchain-ai/langgraph) workflow. Keep the original `SKILL.md`, review the routing rules in YAML and test the exact tool sequence against examples. Built-in operations run locally without API keys.
+Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langchain-ai/langgraph) decision workflow. The compiler extracts sections, candidate rules and limits, links supported operations and builds every transition locally. A model can handle unresolved decisions when explicitly connected.
 
-**[Paired experiment](benchmarks/RESULTS.md)** · **[Specification](SPEC.md)** · **[Four examples](skillgraph/skills)** · **[License](LICENSE)**
+**[Automatic plans](AUTO.md)** · **[Hand-authored YAML](SPEC.md)** · **[Examples](skillgraph/skills)** · **[License](LICENSE)**
+
+## Compile prose with no editing
+
+Use Python 3.11+ in a virtual environment. From a checkout run the following.
+
+```sh
+python -m pip install '.[test]'
+mkdir my-review
+printf '%s\n' '# Lead time' 'Measure elapsed time from queued to ready.' > my-review/SKILL.md
+skillgraph compile ./my-review --auto --mermaid
+skillgraph run ./my-review --input '{"queued":"09:20","ready":"10:05"}'
+skillgraph explain ./my-review
+```
+
+This example produces 45 minutes. The generated `skill.graph.yaml` contains source line references and the derived machine. Keep it with the original Markdown. The loader re-derives the plan and rejects changes to either file. Use a fresh directory to rebuild after a source edit.
+
+**The distinction between building and executing matters.** A procedure can compile while still requiring a model for every decision. Check `status`, `facts.evidence` and `facts.coverage` before using a result. Only a small set of checks has local implementations. An ordinary language instruction cannot grant an external capability.
 
 ## Run the first skill
 
@@ -22,7 +39,7 @@ python -m pytest -q
 
 The scanner returns `found` with the location of the async function. Inspect `trace` to see which tools ran. The CLI accepts either a bundled name or a directory. A local directory takes precedence.
 
-## Text vs graph
+## Original comparison · four manually specified workflows
 
 We ran 20 paired engineering cases with Qwen2.5-7B-Instruct-4bit. The model chose each tool in the text arm. LangGraph chose tools in the graph arm. Both asked the same model for a final answer using their own observations.
 
@@ -60,19 +77,11 @@ See the [instructions](skillgraph/skills/operator-critic/SKILL.md), [executable 
 | [silent-unwired](skillgraph/skills/silent-unwired) | Two captured runs | Check a setting at the argument and observed effect boundaries |
 | [hypothesis-driven-closed-loop](skillgraph/skills/hypothesis-driven-closed-loop) | Requested, delivered and applied values | Locate the first mismatch or report missing evidence |
 
-## Bring your own instructions
+## Choose a format
 
-Start with a directory containing `SKILL.md`. Use a [fenced graph](SPEC.md#offline-example) for deterministic import. For unstructured prose you can explicitly opt in to an OpenAI-compatible chat completions endpoint. This sends the whole Markdown file to that endpoint. Choose one you trust.
-
-```sh
-skillgraph init ./my-skill --endpoint http://localhost:7339/v1/chat/completions --model mlx-community/Qwen2.5-7B-Instruct-4bit
-```
-
-For prose, the importer offers only registered operator names mentioned in the body. Supply `--ops parse scan report` to choose an explicit vocabulary for a Python scanner. See [the import rules](SPEC.md#from-prose).
-
-Inspect `skill.graph.draft.yaml` against the original. Check each restriction, event, retry and stop. If satisfied, rename it to `skill.graph.yaml` and add a `cases.yaml`. Run `skillgraph test ./my-skill`. The loader ignores draft files.
-
-Version 1 targets procedures that can be expressed with registered Python operations. A model can omit a requirement or invent a route. Validation checks structure and source drift. Semantic review remains necessary. The four bundled specifications were authored by hand.
+- Use `skillgraph compile DIR --auto` for plain Markdown. Network access is unnecessary during compilation. See [runtime setup and limitations](AUTO.md).
+- For precise event contracts, use a [version 1 fenced graph](SPEC.md#offline-example). The importer writes a draft for manual review.
+- Use `init --legacy` with an explicit chat endpoint and model only to reproduce the earlier generative YAML importer. It sends the entire Markdown file and can generate invalid transitions.
 
 ## Python API
 

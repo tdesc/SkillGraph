@@ -114,9 +114,14 @@ def validate(spec, registry):
 
 def load_spec(folder, registry=None):
     p = Path(folder)
-    spec = validate(
-        load_yaml(read(p / "skill.graph.yaml")), OPS if registry is None else registry
-    )
+    raw = load_yaml(read(p / "skill.graph.yaml"))
+    if isinstance(raw, dict) and raw.get("version") == 2:
+        if registry is not None:
+            raise ValueError("automatic plans have a closed registry")
+        from .planner import load_auto
+
+        return load_auto(read(p / "SKILL.md"), raw)
+    spec = validate(raw, OPS if registry is None else registry)
     if spec["source_sha256"] != source_hash(read(p / "SKILL.md")):
         raise ValueError("SKILL.md changed: review the graph and refresh source_sha256")
     return spec
@@ -135,9 +140,16 @@ class State(Input, total=False):
     status: str
 
 
-def compile_skill(folder, registry=None):
-    registry = dict(OPS if registry is None else registry)
+def compile_skill(folder, registry=None, *, model=None):
     spec = load_spec(folder, registry)
+    if spec["version"] == 2:
+        from .runtime import assemble
+
+        md = read(Path(folder) / "SKILL.md")
+        if source_hash(md) != spec["source_sha256"]:
+            raise ValueError("source changed during compile")
+        return assemble(md, spec, model)
+    registry = dict(OPS if registry is None else registry)
     builder = StateGraph(State, input_schema=Input)
 
     def step(name, n):

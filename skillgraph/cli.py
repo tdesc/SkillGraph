@@ -7,6 +7,8 @@ import yaml
 
 from .compiler import LIMIT, compile_skill, load_spec, load_yaml, read
 from .draft import init
+from .planner import build
+from .runtime import endpoint_client
 
 BUILTINS = Path(__file__).with_name("skills")
 
@@ -43,13 +45,24 @@ def execute(args):
         return sorted(p.name for p in BUILTINS.iterdir() if p.is_dir())
     p = locate(args.skill)
     if args.cmd == "init":
-        return init(p, args.endpoint, args.model, args.ops)
+        if args.legacy or args.ops or "```skillgraph" in read(p / "SKILL.md"):
+            return init(p, args.endpoint, args.model, args.ops)
+        spec = build(p)
+        return {
+            "artifact": str(p / "skill.graph.yaml"),
+            "version": 2,
+            "sections": len(spec["ir"]["sections"]),
+            "repairs": spec["repairs"],
+        }
+
     if args.cmd == "explain":
         return {
             "spec": load_spec(p),
             "meaning": "Reviewed YAML is executable. The digest checks source bytes only. Meaning, evidence and authority require human review.",
         }
     if args.cmd == "compile":
+        if args.auto:
+            build(p)
         graph = compile_skill(p)
         return (
             graph.get_graph().draw_mermaid()
@@ -63,7 +76,10 @@ def execute(args):
     x = json.loads(args.input)
     if not isinstance(x, dict):
         raise ValueError("input must be a JSON object")
-    return compile_skill(p).invoke({"input": x})
+    if bool(args.endpoint) != bool(args.model):
+        raise ValueError("use --endpoint together with --model")
+    model = endpoint_client(args.endpoint, args.model) if args.endpoint else None
+    return compile_skill(p, model=model).invoke({"input": x})
 
 
 def main(argv=None):
@@ -75,6 +91,11 @@ def main(argv=None):
         p.add_argument("skill", help="bundled name or path to a directory")
         if cmd == "init":
             p.add_argument(
+                "--legacy",
+                action="store_true",
+                help="Use the original generative YAML importer",
+            )
+            p.add_argument(
                 "--endpoint",
                 help="Explicit opt-in: send SKILL.md to this chat completions URL",
             )
@@ -85,8 +106,18 @@ def main(argv=None):
                 help="Limit draft operations to these registered names",
             )
         if cmd == "run":
+            p.add_argument(
+                "--endpoint",
+                help="Send selected instructions and input to this chat endpoint if needed",
+            )
+            p.add_argument("--model")
             p.add_argument("--input", required=True, help="JSON object")
         if cmd == "compile":
+            p.add_argument(
+                "--auto",
+                action="store_true",
+                help="Derive and persist a closed plan from Markdown",
+            )
             p.add_argument("--mermaid", action="store_true")
     args = parser.parse_args(argv)
     try:
@@ -97,7 +128,9 @@ def main(argv=None):
             else json.dumps(result, indent=2, ensure_ascii=False)
         )
         if isinstance(result, dict) and (
-            result.get("passed") is False or result.get("status") == "limit"
+            result.get("passed") is False
+            or result.get("status", "ok")
+            in {"limit", "model_required", "invalid_response"}
         ):
             return 1
         return 0
