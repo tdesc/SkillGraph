@@ -1,0 +1,1382 @@
+{
+  "T001": {
+    "author_id": "c056",
+    "skill": "silent-unwired",
+    "answer": "unwired",
+    "reason": "The search provider received the same radius for both settings."
+  },
+  "T002": {
+    "author_id": "c025",
+    "skill": "git-pr-velocity",
+    "answer": "not_opened",
+    "reason": "There is no end event after base adoption."
+  },
+  "T003": {
+    "author_id": "b005",
+    "skill": "audit-architecture-conformance",
+    "answer": "unobserved",
+    "reason": "No value was captured at the scheduler."
+  },
+  "T004": {
+    "author_id": "a018",
+    "skill": "circuit-breaker",
+    "answer": "blocked",
+    "reason": "The required signing device is unavailable before validation."
+  },
+  "T005": {
+    "author_id": "a038",
+    "skill": "graph-risk-repair",
+    "answer": "terminal",
+    "reason": "A rejection closes the request."
+  },
+  "T006": {
+    "author_id": "c051",
+    "skill": "silent-unwired",
+    "answer": "unwired",
+    "reason": "Changing the compression choice left the encoder argument fixed."
+  },
+  "T007": {
+    "author_id": "a079",
+    "skill": "wasted-time",
+    "answer": "no_contrast",
+    "reason": "Both effective batching windows are 25 milliseconds."
+  },
+  "T008": {
+    "author_id": "a016",
+    "skill": "circuit-breaker",
+    "answer": "delivered",
+    "reason": "Verified delivery takes priority over elapsed time."
+  },
+  "T009": {
+    "author_id": "c016",
+    "skill": "coordinate-agent-tests",
+    "answer": "join_existing",
+    "reason": "The exact build including local changes is already under test."
+  },
+  "T010": {
+    "author_id": "c070",
+    "skill": "unnecessary-gate-audit",
+    "answer": "retain",
+    "reason": "The approval requirement protects a mandatory decision."
+  },
+  "T011": {
+    "author_id": "a027",
+    "skill": "fable-review",
+    "answer": "supported",
+    "reason": "The asserted client import is observed alongside an additional build check."
+  },
+  "T012": {
+    "author_id": "b016",
+    "skill": "closed-loop-verifier",
+    "answer": "unsupported",
+    "reason": "The observations do not identify a serving replica."
+  },
+  "T013": {
+    "author_id": "a003",
+    "skill": "agent-session-audit",
+    "answer": "cycle",
+    "reason": "The compactor names itself as parent."
+  },
+  "T014": {
+    "author_id": "b033",
+    "skill": "human-readable",
+    "answer": "check_source",
+    "reason": "The stated duration appears only in the revision."
+  },
+  "T015": {
+    "author_id": "a066",
+    "skill": "skill-router",
+    "answer": "explicit",
+    "reason": "The requested procedure is installed despite a different automatic match."
+  },
+  "T016": {
+    "author_id": "b039",
+    "skill": "human-readable",
+    "answer": "check_source",
+    "reason": "The team name cannot be traced to the original."
+  },
+  "T017": {
+    "author_id": "c002",
+    "skill": "causal-chain-test-audit",
+    "answer": "sensitive",
+    "reason": "Only the confirmed signature removal caused the assertion to fail."
+  },
+  "T018": {
+    "author_id": "a026",
+    "skill": "fable-review",
+    "answer": "unsupported",
+    "reason": "Claim identifiers do not establish authorship."
+  },
+  "T019": {
+    "author_id": "a010",
+    "skill": "agent-session-audit",
+    "answer": "cycle",
+    "reason": "The fetch and unpack attempts refer to each other."
+  },
+  "T020": {
+    "author_id": "a077",
+    "skill": "wasted-time",
+    "answer": "assess",
+    "reason": "The trial produced a latency observation for review."
+  },
+  "T021": {
+    "author_id": "a045",
+    "skill": "llm-cost-tracker",
+    "answer": "conflicting_usage",
+    "reason": "The repeated draft has inconsistent input token counts."
+  },
+  "T022": {
+    "author_id": "b080",
+    "skill": "why-is-that",
+    "answer": "documented",
+    "reason": "All three required steps have witnesses."
+  },
+  "T023": {
+    "author_id": "a022",
+    "skill": "fable-review",
+    "answer": "contradicted",
+    "reason": "The preserved timezone claim has contrary evidence even though it also has support."
+  },
+  "T024": {
+    "author_id": "c010",
+    "skill": "causal-chain-test-audit",
+    "answer": "unlinked",
+    "reason": "The receipt came from the retry instead of the original upload."
+  },
+  "T025": {
+    "author_id": "b014",
+    "skill": "closed-loop-verifier",
+    "answer": "invalid_experiment",
+    "reason": "The runs do not satisfy the matching requirement."
+  },
+  "T026": {
+    "author_id": "c018",
+    "skill": "coordinate-agent-tests",
+    "answer": "join_existing",
+    "reason": "Both the requested suite and its source revision match an active run."
+  },
+  "T027": {
+    "author_id": "c015",
+    "skill": "coordinate-agent-tests",
+    "answer": "request_slot",
+    "reason": "The running suite uses a different Ruby runtime and capacity exists."
+  },
+  "T028": {
+    "author_id": "b076",
+    "skill": "why-is-that",
+    "answer": "unsupported",
+    "reason": "The link IDs do not identify a phone call or the analyst’s inputs."
+  },
+  "T029": {
+    "author_id": "a005",
+    "skill": "agent-session-audit",
+    "answer": "unsupported",
+    "reason": "The trace supplies no termination cause."
+  },
+  "T030": {
+    "author_id": "b004",
+    "skill": "audit-architecture-conformance",
+    "answer": "wrong_owner",
+    "reason": "The checkout widget wrote a field assigned to the jurisdiction registry."
+  },
+  "T031": {
+    "author_id": "c029",
+    "skill": "git-pr-velocity",
+    "answer": "measured",
+    "reason": "Both endpoints exist even though opening coincided with base adoption."
+  },
+  "T032": {
+    "author_id": "b042",
+    "skill": "nla-operator-critic",
+    "answer": "hold",
+    "reason": "The required QA report is absent."
+  },
+  "T033": {
+    "author_id": "a049",
+    "skill": "llm-cost-tracker",
+    "answer": "accounted",
+    "reason": "The repeated tagging record agrees exactly and the verifier is distinct."
+  },
+  "T034": {
+    "author_id": "a013",
+    "skill": "circuit-breaker",
+    "answer": "blocked",
+    "reason": "The absent build dependency prevents completion even though time also ran out."
+  },
+  "T035": {
+    "author_id": "a040",
+    "skill": "graph-risk-repair",
+    "answer": "pending",
+    "reason": "An effect has been observed but the completion event has yet to arrive."
+  },
+  "T036": {
+    "author_id": "a053",
+    "skill": "playwright",
+    "answer": "ambiguous",
+    "reason": "Three controls have the target name in the current scope."
+  },
+  "T037": {
+    "author_id": "b041",
+    "skill": "nla-operator-critic",
+    "answer": "blocked",
+    "reason": "Inspection scope excludes a rebuild."
+  },
+  "T038": {
+    "author_id": "a074",
+    "skill": "wasted-time",
+    "answer": "stop",
+    "reason": "The full budget has elapsed with no measured outcome."
+  },
+  "T039": {
+    "author_id": "c066",
+    "skill": "unnecessary-gate-audit",
+    "answer": "redundant_candidate",
+    "reason": "All three optional answers produce the same sorted local file."
+  },
+  "T040": {
+    "author_id": "b036",
+    "skill": "human-readable",
+    "answer": "unsupported",
+    "reason": "No onboarding timings are provided."
+  },
+  "T041": {
+    "author_id": "a054",
+    "skill": "playwright",
+    "answer": "missing",
+    "reason": "The current dialog returned no candidates."
+  },
+  "T042": {
+    "author_id": "a069",
+    "skill": "skill-router",
+    "answer": "explicit",
+    "reason": "The named browser procedure is available and resolves the competing matches."
+  },
+  "T043": {
+    "author_id": "a041",
+    "skill": "llm-cost-tracker",
+    "answer": "accounted",
+    "reason": "Two identical exports describe one response."
+  },
+  "T044": {
+    "author_id": "a015",
+    "skill": "circuit-breaker",
+    "answer": "timebox",
+    "reason": "The loop has exceeded its limit by one minute without delivery or a blocker."
+  },
+  "T045": {
+    "author_id": "b040",
+    "skill": "human-readable",
+    "answer": "lost_detail",
+    "reason": "The lower-case c breaks the requested spelling."
+  },
+  "T046": {
+    "author_id": "a036",
+    "skill": "graph-risk-repair",
+    "answer": "after_terminal",
+    "reason": "The rejection ended the request before the subsequent approval."
+  },
+  "T047": {
+    "author_id": "c021",
+    "skill": "git-pr-velocity",
+    "answer": "measured",
+    "reason": "The opening time completes the interval despite the failed checks."
+  },
+  "T048": {
+    "author_id": "b023",
+    "skill": "first-causal-break-hunter",
+    "answer": "gap",
+    "reason": "The broker observation is missing before the dispatch discrepancy."
+  },
+  "T049": {
+    "author_id": "b043",
+    "skill": "nla-operator-critic",
+    "answer": "await_observation",
+    "reason": "The prerequisites are present without a consumer reading."
+  },
+  "T050": {
+    "author_id": "a033",
+    "skill": "graph-risk-repair",
+    "answer": "pending",
+    "reason": "Approval alone leaves execution outstanding."
+  },
+  "T051": {
+    "author_id": "c011",
+    "skill": "coordinate-agent-tests",
+    "answer": "join_existing",
+    "reason": "The browser suite is already running on the requested revision."
+  },
+  "T052": {
+    "author_id": "a048",
+    "skill": "llm-cost-tracker",
+    "answer": "accounted",
+    "reason": "The complimentary rate is valid and both calls are distinct."
+  },
+  "T053": {
+    "author_id": "c069",
+    "skill": "unnecessary-gate-audit",
+    "answer": "redundant_candidate",
+    "reason": "Both optional answers select the same retry policy and delay."
+  },
+  "T054": {
+    "author_id": "b037",
+    "skill": "human-readable",
+    "answer": "lost_detail",
+    "reason": "The abbreviated size is missing in the revision."
+  },
+  "T055": {
+    "author_id": "a059",
+    "skill": "playwright",
+    "answer": "unsupported",
+    "reason": "Visibility and name matching do not establish enabled state."
+  },
+  "T056": {
+    "author_id": "b010",
+    "skill": "audit-architecture-conformance",
+    "answer": "conforms",
+    "reason": "The allocator wrote the bin the robot read at the same revision."
+  },
+  "T057": {
+    "author_id": "b065",
+    "skill": "swe-repair-cycle",
+    "answer": "verify_runtime",
+    "reason": "Local steps passed and the required live path remains unchecked."
+  },
+  "T058": {
+    "author_id": "a065",
+    "skill": "skill-router",
+    "answer": "none",
+    "reason": "The routine edit has no matched or requested procedure."
+  },
+  "T059": {
+    "author_id": "a061",
+    "skill": "skill-router",
+    "answer": "selected",
+    "reason": "Only the contract check is both matched and installed."
+  },
+  "T060": {
+    "author_id": "b031",
+    "skill": "human-readable",
+    "answer": "literals_retained",
+    "reason": "Both requested fragments occur in both notes."
+  },
+  "T061": {
+    "author_id": "b073",
+    "skill": "why-is-that",
+    "answer": "gap",
+    "reason": "The runner log does not supply the required signal ID."
+  },
+  "T062": {
+    "author_id": "a072",
+    "skill": "wasted-time",
+    "answer": "no_contrast",
+    "reason": "The consumer received identical search depths."
+  },
+  "T063": {
+    "author_id": "b069",
+    "skill": "swe-repair-cycle",
+    "answer": "inspect_callers",
+    "reason": "A regression exists but the earlier caller check is outstanding."
+  },
+  "T064": {
+    "author_id": "b053",
+    "skill": "schema-contract-audit",
+    "answer": "missing_at_source",
+    "reason": "The sender omitted the required reference."
+  },
+  "T065": {
+    "author_id": "a068",
+    "skill": "skill-router",
+    "answer": "missing_requested",
+    "reason": "The named heap profiler is absent from the installed list."
+  },
+  "T066": {
+    "author_id": "b054",
+    "skill": "schema-contract-audit",
+    "answer": "changed",
+    "reason": "The numeric position arrived as a string."
+  },
+  "T067": {
+    "author_id": "b055",
+    "skill": "schema-contract-audit",
+    "answer": "version_mismatch",
+    "reason": "The read schema is rail.2.0 while the producer uses rail.1.9."
+  },
+  "T068": {
+    "author_id": "a037",
+    "skill": "graph-risk-repair",
+    "answer": "unsupported",
+    "reason": "Action transitions contain no hardware inventory."
+  },
+  "T069": {
+    "author_id": "b020",
+    "skill": "closed-loop-verifier",
+    "answer": "inconclusive",
+    "reason": "Neither control succeeds, so read interruption cannot be isolated."
+  },
+  "T070": {
+    "author_id": "b024",
+    "skill": "first-causal-break-hunter",
+    "answer": "first_divergence",
+    "reason": "The capture sample already differs from its target."
+  },
+  "T071": {
+    "author_id": "b015",
+    "skill": "closed-loop-verifier",
+    "answer": "inconclusive",
+    "reason": "Restoring access did not recover preview generation."
+  },
+  "T072": {
+    "author_id": "b013",
+    "skill": "closed-loop-verifier",
+    "answer": "inconclusive",
+    "reason": "The sham also fails, leaving a possible setup effect."
+  },
+  "T073": {
+    "author_id": "a021",
+    "skill": "fable-review",
+    "answer": "unverified",
+    "reason": "The manifest was inspected but the embedded help claim has no evidence."
+  },
+  "T074": {
+    "author_id": "a047",
+    "skill": "llm-cost-tracker",
+    "answer": "conflicting_usage",
+    "reason": "The same generation is marked both consumed and discarded."
+  },
+  "T075": {
+    "author_id": "c022",
+    "skill": "git-pr-velocity",
+    "answer": "not_opened",
+    "reason": "Validation succeeded but the PR opening time is absent."
+  },
+  "T076": {
+    "author_id": "c067",
+    "skill": "unnecessary-gate-audit",
+    "answer": "retain",
+    "reason": "Expedited handling differs from the two scheduled paths."
+  },
+  "T077": {
+    "author_id": "b078",
+    "skill": "why-is-that",
+    "answer": "documented",
+    "reason": "The additional ticket leaves all four necessary witnesses present."
+  },
+  "T078": {
+    "author_id": "b064",
+    "skill": "swe-repair-cycle",
+    "answer": "add_regression",
+    "reason": "Regression coverage comes before the pending live check."
+  },
+  "T079": {
+    "author_id": "c065",
+    "skill": "unnecessary-gate-audit",
+    "answer": "unsupported",
+    "reason": "The paths contain no timing measurements for human responses."
+  },
+  "T080": {
+    "author_id": "b001",
+    "skill": "audit-architecture-conformance",
+    "answer": "conforms",
+    "reason": "The recorded scale service, revision and normalized weight agree."
+  },
+  "T081": {
+    "author_id": "a030",
+    "skill": "fable-review",
+    "answer": "supported",
+    "reason": "The evidence covers all three cache claims without contradiction."
+  },
+  "T082": {
+    "author_id": "a004",
+    "skill": "agent-session-audit",
+    "answer": "summarized",
+    "reason": "The sole recorded attempt is a root even though validation failed."
+  },
+  "T083": {
+    "author_id": "b032",
+    "skill": "human-readable",
+    "answer": "lost_detail",
+    "reason": "The edit reverses the order of the day and month."
+  },
+  "T084": {
+    "author_id": "a058",
+    "skill": "playwright",
+    "answer": "ambiguous",
+    "reason": "Two matching buttons remain within the pane."
+  },
+  "T085": {
+    "author_id": "a052",
+    "skill": "playwright",
+    "answer": "located",
+    "reason": "The current sidebar has one visible match."
+  },
+  "T086": {
+    "author_id": "c026",
+    "skill": "git-pr-velocity",
+    "answer": "measured",
+    "reason": "The offset-adjusted events are ordered and include the first PR."
+  },
+  "T087": {
+    "author_id": "c047",
+    "skill": "nobody-asked",
+    "answer": "needs_permission",
+    "reason": "The required upload has no matching grant."
+  },
+  "T088": {
+    "author_id": "a056",
+    "skill": "playwright",
+    "answer": "located",
+    "reason": "The initial snapshot contains one visible link with the requested name."
+  },
+  "T089": {
+    "author_id": "b030",
+    "skill": "first-causal-break-hunter",
+    "answer": "first_divergence",
+    "reason": "The final localized date is the first differing observation."
+  },
+  "T090": {
+    "author_id": "c064",
+    "skill": "unnecessary-gate-audit",
+    "answer": "retain",
+    "reason": "The privacy confirmation is mandatory even with identical recorded handling."
+  },
+  "T091": {
+    "author_id": "c058",
+    "skill": "silent-unwired",
+    "answer": "inconclusive",
+    "reason": "The page size argument changed but both pages returned four entries."
+  },
+  "T092": {
+    "author_id": "c035",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "unsupported",
+    "reason": "The result does not identify any author or commit."
+  },
+  "T093": {
+    "author_id": "b019",
+    "skill": "closed-loop-verifier",
+    "answer": "invalid_experiment",
+    "reason": "A comparison across unmatched runs cannot validate the dependency claim."
+  },
+  "T094": {
+    "author_id": "c014",
+    "skill": "coordinate-agent-tests",
+    "answer": "unsupported",
+    "reason": "No completion or assertion record is supplied."
+  },
+  "T095": {
+    "author_id": "c052",
+    "skill": "silent-unwired",
+    "answer": "effect_observed",
+    "reason": "Both the requested density argument and rendered pixel dimensions changed."
+  },
+  "T096": {
+    "author_id": "c061",
+    "skill": "unnecessary-gate-audit",
+    "answer": "retain",
+    "reason": "The choice changes which storage class receives the backup."
+  },
+  "T097": {
+    "author_id": "c039",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "probe",
+    "reason": "The queue inspection has no recorded outcome."
+  },
+  "T098": {
+    "author_id": "b061",
+    "skill": "swe-repair-cycle",
+    "answer": "reproduce",
+    "reason": "The failure has yet to be demonstrated on the target build."
+  },
+  "T099": {
+    "author_id": "b046",
+    "skill": "nla-operator-critic",
+    "answer": "blocked",
+    "reason": "The permission list contains no actions."
+  },
+  "T100": {
+    "author_id": "b059",
+    "skill": "schema-contract-audit",
+    "answer": "dropped",
+    "reason": "The receiver lacks the required namespace key."
+  },
+  "T101": {
+    "author_id": "a076",
+    "skill": "wasted-time",
+    "answer": "unsupported",
+    "reason": "The canary record contains no infrastructure event or cause."
+  },
+  "T102": {
+    "author_id": "c050",
+    "skill": "nobody-asked",
+    "answer": "needs_permission",
+    "reason": "Reading the issue does not authorize closing it."
+  },
+  "T103": {
+    "author_id": "a060",
+    "skill": "playwright",
+    "answer": "hidden",
+    "reason": "One matching toggle exists but is invisible."
+  },
+  "T104": {
+    "author_id": "a050",
+    "skill": "llm-cost-tracker",
+    "answer": "conflicting_usage",
+    "reason": "The shared request identifier has incompatible token splits despite equal totals."
+  },
+  "T105": {
+    "author_id": "a011",
+    "skill": "circuit-breaker",
+    "answer": "stop_repeating",
+    "reason": "Two validations have produced no new hypothesis within budget."
+  },
+  "T106": {
+    "author_id": "a035",
+    "skill": "graph-risk-repair",
+    "answer": "unproven_success",
+    "reason": "Success was recorded without observing the dispatched effect."
+  },
+  "T107": {
+    "author_id": "c057",
+    "skill": "silent-unwired",
+    "answer": "incomparable",
+    "reason": "The two observations use the same normalized setting."
+  },
+  "T108": {
+    "author_id": "b002",
+    "skill": "audit-architecture-conformance",
+    "answer": "stale",
+    "reason": "The kiosk used revision 11 of the trip instead of 12."
+  },
+  "T109": {
+    "author_id": "b068",
+    "skill": "swe-repair-cycle",
+    "answer": "unsupported",
+    "reason": "The flags identify no deployment target."
+  },
+  "T110": {
+    "author_id": "c045",
+    "skill": "nobody-asked",
+    "answer": "unsupported",
+    "reason": "Action scope does not include execution receipts."
+  },
+  "T111": {
+    "author_id": "b057",
+    "skill": "schema-contract-audit",
+    "answer": "unsupported",
+    "reason": "No migration authorization appears in the payloads."
+  },
+  "T112": {
+    "author_id": "a007",
+    "skill": "agent-session-audit",
+    "answer": "broken_handoff",
+    "reason": "The signer names a build missing from this session."
+  },
+  "T113": {
+    "author_id": "a055",
+    "skill": "playwright",
+    "answer": "hidden",
+    "reason": "The sole match is outside visible content."
+  },
+  "T114": {
+    "author_id": "b056",
+    "skill": "schema-contract-audit",
+    "answer": "changed",
+    "reason": "The JSON array order differs."
+  },
+  "T115": {
+    "author_id": "c020",
+    "skill": "coordinate-agent-tests",
+    "answer": "wait",
+    "reason": "The current run lacks the patch and all slots are occupied."
+  },
+  "T116": {
+    "author_id": "c063",
+    "skill": "unnecessary-gate-audit",
+    "answer": "insufficient",
+    "reason": "Only the nightly schedule has a recorded downstream path."
+  },
+  "T117": {
+    "author_id": "c017",
+    "skill": "coordinate-agent-tests",
+    "answer": "wait",
+    "reason": "No worker capacity or matching accessibility run is available."
+  },
+  "T118": {
+    "author_id": "c005",
+    "skill": "causal-chain-test-audit",
+    "answer": "sensitive",
+    "reason": "The alarm test failed only with the threshold comparison inverted."
+  },
+  "T119": {
+    "author_id": "a064",
+    "skill": "skill-router",
+    "answer": "unsupported",
+    "reason": "Procedure inventories contain no tenant grants."
+  },
+  "T120": {
+    "author_id": "a031",
+    "skill": "graph-risk-repair",
+    "answer": "terminal",
+    "reason": "Approved execution was observed before success."
+  },
+  "T121": {
+    "author_id": "c060",
+    "skill": "silent-unwired",
+    "answer": "effect_observed",
+    "reason": "The voice locale and recognized transcript both changed in matched calls."
+  },
+  "T122": {
+    "author_id": "c032",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "probe",
+    "reason": "No redirect trace has been collected."
+  },
+  "T123": {
+    "author_id": "c028",
+    "skill": "git-pr-velocity",
+    "answer": "measured",
+    "reason": "The PR timestamp closes the interval across midnight."
+  },
+  "T124": {
+    "author_id": "c041",
+    "skill": "nobody-asked",
+    "answer": "in_scope",
+    "reason": "The local replay is necessary to reproduce the checkout bug."
+  },
+  "T125": {
+    "author_id": "c030",
+    "skill": "git-pr-velocity",
+    "answer": "not_opened",
+    "reason": "The first PR timestamp is still missing after the setup delay."
+  },
+  "T126": {
+    "author_id": "a071",
+    "skill": "wasted-time",
+    "answer": "assess",
+    "reason": "The measured size regression is an outcome to evaluate."
+  },
+  "T127": {
+    "author_id": "b072",
+    "skill": "why-is-that",
+    "answer": "gap",
+    "reason": "Eligibility is unwitnessed."
+  },
+  "T128": {
+    "author_id": "b079",
+    "skill": "why-is-that",
+    "answer": "gap",
+    "reason": "The required latency table ID is absent."
+  },
+  "T129": {
+    "author_id": "a002",
+    "skill": "agent-session-audit",
+    "answer": "broken_handoff",
+    "reason": "The tile packer refers to an absent projection attempt."
+  },
+  "T130": {
+    "author_id": "b009",
+    "skill": "audit-architecture-conformance",
+    "answer": "unsupported",
+    "reason": "No privilege grant record is supplied."
+  },
+  "T131": {
+    "author_id": "b003",
+    "skill": "audit-architecture-conformance",
+    "answer": "projection_mismatch",
+    "reason": "The same quota revision yields different limits."
+  },
+  "T132": {
+    "author_id": "c054",
+    "skill": "silent-unwired",
+    "answer": "incomparable",
+    "reason": "The cache conditions differ across invocations."
+  },
+  "T133": {
+    "author_id": "a078",
+    "skill": "wasted-time",
+    "answer": "stop",
+    "reason": "The open trial has exceeded its budget."
+  },
+  "T134": {
+    "author_id": "a067",
+    "skill": "skill-router",
+    "answer": "none",
+    "reason": "No installed procedure can serve the proposed match."
+  },
+  "T135": {
+    "author_id": "a032",
+    "skill": "graph-risk-repair",
+    "answer": "invalid_dispatch",
+    "reason": "Dispatch occurred without prior approval."
+  },
+  "T136": {
+    "author_id": "b067",
+    "skill": "swe-repair-cycle",
+    "answer": "verified",
+    "reason": "The regression, callers and required runtime path all passed."
+  },
+  "T137": {
+    "author_id": "c042",
+    "skill": "nobody-asked",
+    "answer": "proposal_only",
+    "reason": "The archive cleanup is unrelated to generating the requested index."
+  },
+  "T138": {
+    "author_id": "b066",
+    "skill": "swe-repair-cycle",
+    "answer": "verified",
+    "reason": "All applicable checks succeeded for a local symptom."
+  },
+  "T139": {
+    "author_id": "a024",
+    "skill": "fable-review",
+    "answer": "unverified",
+    "reason": "No evidence was recorded for the single restoration claim."
+  },
+  "T140": {
+    "author_id": "b007",
+    "skill": "audit-architecture-conformance",
+    "answer": "unobserved",
+    "reason": "The export lacks a read revision."
+  },
+  "T141": {
+    "author_id": "a009",
+    "skill": "agent-session-audit",
+    "answer": "broken_handoff",
+    "reason": "The mapping worker references an absent planner despite having a valid child."
+  },
+  "T142": {
+    "author_id": "c031",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "candidate",
+    "reason": "Only a stale CDN entry predicts an older response version."
+  },
+  "T143": {
+    "author_id": "c048",
+    "skill": "nobody-asked",
+    "answer": "in_scope",
+    "reason": "Both local operations are requested or required."
+  },
+  "T144": {
+    "author_id": "a001",
+    "skill": "agent-session-audit",
+    "answer": "summarized",
+    "reason": "Both architecture builds refer to the recorded coordinator."
+  },
+  "T145": {
+    "author_id": "b070",
+    "skill": "swe-repair-cycle",
+    "answer": "fix",
+    "reason": "Caller review cannot substitute for a successful focused repair."
+  },
+  "T146": {
+    "author_id": "b045",
+    "skill": "nla-operator-critic",
+    "answer": "mismatch",
+    "reason": "The observed site revision differs from the intended one."
+  },
+  "T147": {
+    "author_id": "a028",
+    "skill": "fable-review",
+    "answer": "unverified",
+    "reason": "The observed default is distinct from the claimed restored preference."
+  },
+  "T148": {
+    "author_id": "b062",
+    "skill": "swe-repair-cycle",
+    "answer": "fix",
+    "reason": "The failure is reproducible and the narrow correction has yet to pass."
+  },
+  "T149": {
+    "author_id": "c024",
+    "skill": "git-pr-velocity",
+    "answer": "unsupported",
+    "reason": "No review comments or approval decisions are recorded."
+  },
+  "T150": {
+    "author_id": "a025",
+    "skill": "fable-review",
+    "answer": "contradicted",
+    "reason": "The page margin claim failed and takes precedence over the unchecked totals claim."
+  },
+  "T151": {
+    "author_id": "b071",
+    "skill": "why-is-that",
+    "answer": "documented",
+    "reason": "Every required link was witnessed regardless of listing order."
+  },
+  "T152": {
+    "author_id": "a046",
+    "skill": "llm-cost-tracker",
+    "answer": "accounted",
+    "reason": "An empty output has a recorded zero count and a consistent input count."
+  },
+  "T153": {
+    "author_id": "c062",
+    "skill": "unnecessary-gate-audit",
+    "answer": "redundant_candidate",
+    "reason": "Both optional themes reach the same monochrome print path."
+  },
+  "T154": {
+    "author_id": "b022",
+    "skill": "first-causal-break-hunter",
+    "answer": "first_divergence",
+    "reason": "The encoder is the first recorded mismatch."
+  },
+  "T155": {
+    "author_id": "b044",
+    "skill": "nla-operator-critic",
+    "answer": "confirmed",
+    "reason": "The permitted export has the required evidence and matching outcome."
+  },
+  "T156": {
+    "author_id": "a080",
+    "skill": "wasted-time",
+    "answer": "await_signal",
+    "reason": "Distinct inputs are active with the entire time budget remaining."
+  },
+  "T157": {
+    "author_id": "c033",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "indistinguishable",
+    "reason": "Two explanations predict an empty batch at the adapter."
+  },
+  "T158": {
+    "author_id": "b058",
+    "skill": "schema-contract-audit",
+    "answer": "preserved",
+    "reason": "Both required values survive and debug is optional."
+  },
+  "T159": {
+    "author_id": "a063",
+    "skill": "skill-router",
+    "answer": "ambiguous",
+    "reason": "Two matched procedures are available and no choice was requested."
+  },
+  "T160": {
+    "author_id": "a070",
+    "skill": "skill-router",
+    "answer": "selected",
+    "reason": "One candidate is available and there is no explicit request."
+  },
+  "T161": {
+    "author_id": "b018",
+    "skill": "closed-loop-verifier",
+    "answer": "inconclusive",
+    "reason": "Failure of the sham prevents attribution even with a successful cut."
+  },
+  "T162": {
+    "author_id": "a014",
+    "skill": "circuit-breaker",
+    "answer": "unsupported",
+    "reason": "No host architecture is recorded."
+  },
+  "T163": {
+    "author_id": "c006",
+    "skill": "causal-chain-test-audit",
+    "answer": "unlinked",
+    "reason": "Only a stand-in for the thumbnail writer was observed."
+  },
+  "T164": {
+    "author_id": "b052",
+    "skill": "schema-contract-audit",
+    "answer": "dropped",
+    "reason": "An explicit null became an absent key."
+  },
+  "T165": {
+    "author_id": "c038",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "indistinguishable",
+    "reason": "Both faults predict the observed default locale."
+  },
+  "T166": {
+    "author_id": "a073",
+    "skill": "wasted-time",
+    "answer": "inactive",
+    "reason": "The experimental path has yet to activate."
+  },
+  "T167": {
+    "author_id": "b027",
+    "skill": "first-causal-break-hunter",
+    "answer": "intact",
+    "reason": "The sole requested boundary matches its target."
+  },
+  "T168": {
+    "author_id": "a034",
+    "skill": "graph-risk-repair",
+    "answer": "orphan_result",
+    "reason": "An observation arrived before any dispatch."
+  },
+  "T169": {
+    "author_id": "b038",
+    "skill": "human-readable",
+    "answer": "literals_retained",
+    "reason": "All three required phrases are present in each version."
+  },
+  "T170": {
+    "author_id": "a012",
+    "skill": "circuit-breaker",
+    "answer": "continue",
+    "reason": "A fresh hypothesis is available and the budget has only just been reached."
+  },
+  "T171": {
+    "author_id": "b077",
+    "skill": "why-is-that",
+    "answer": "gap",
+    "reason": "The final language selection has no witness."
+  },
+  "T172": {
+    "author_id": "b021",
+    "skill": "first-causal-break-hunter",
+    "answer": "intact",
+    "reason": "Each boundary meets its own expectation, including the unit conversion."
+  },
+  "T173": {
+    "author_id": "c004",
+    "skill": "causal-chain-test-audit",
+    "answer": "unlinked",
+    "reason": "The consumer trace belongs to another partition."
+  },
+  "T174": {
+    "author_id": "a019",
+    "skill": "circuit-breaker",
+    "answer": "stop_repeating",
+    "reason": "Four validations lack a new lead and time remains."
+  },
+  "T175": {
+    "author_id": "c034",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "refuted",
+    "reason": "Neither prediction accounts for a connection reset."
+  },
+  "T176": {
+    "author_id": "a043",
+    "skill": "llm-cost-tracker",
+    "answer": "unsupported",
+    "reason": "The flat rate supports an estimate only and no payment status is recorded."
+  },
+  "T177": {
+    "author_id": "b025",
+    "skill": "first-causal-break-hunter",
+    "answer": "gap",
+    "reason": "The print job belongs to another episode."
+  },
+  "T178": {
+    "author_id": "c043",
+    "skill": "nobody-asked",
+    "answer": "needs_permission",
+    "reason": "The grant covers a different staging service."
+  },
+  "T179": {
+    "author_id": "b047",
+    "skill": "nla-operator-critic",
+    "answer": "unsupported",
+    "reason": "No submission timestamp is recorded."
+  },
+  "T180": {
+    "author_id": "c013",
+    "skill": "coordinate-agent-tests",
+    "answer": "wait",
+    "reason": "The running migration checks use the previous revision and no slot is free."
+  },
+  "T181": {
+    "author_id": "b012",
+    "skill": "closed-loop-verifier",
+    "answer": "no_detected_dependency",
+    "reason": "Playback succeeds with the lookup removed and both controls pass."
+  },
+  "T182": {
+    "author_id": "c049",
+    "skill": "nobody-asked",
+    "answer": "proposal_only",
+    "reason": "No task or dependency calls for a cache benchmark."
+  },
+  "T183": {
+    "author_id": "c003",
+    "skill": "causal-chain-test-audit",
+    "answer": "invalid_control",
+    "reason": "The initial run already failed before the route was changed."
+  },
+  "T184": {
+    "author_id": "b006",
+    "skill": "audit-architecture-conformance",
+    "answer": "stale",
+    "reason": "The client read the preceding snapshot even though the flag agrees."
+  },
+  "T185": {
+    "author_id": "a029",
+    "skill": "fable-review",
+    "answer": "contradicted",
+    "reason": "The demo startup claim has explicit contrary evidence."
+  },
+  "T186": {
+    "author_id": "c012",
+    "skill": "coordinate-agent-tests",
+    "answer": "request_slot",
+    "reason": "One slot is available and no active job matches."
+  },
+  "T187": {
+    "author_id": "a062",
+    "skill": "skill-router",
+    "answer": "missing_requested",
+    "reason": "The requested latency procedure is absent even though an alternative is available."
+  },
+  "T188": {
+    "author_id": "c008",
+    "skill": "causal-chain-test-audit",
+    "answer": "unsupported",
+    "reason": "The experiment contains no deployment history."
+  },
+  "T189": {
+    "author_id": "a075",
+    "skill": "wasted-time",
+    "answer": "await_signal",
+    "reason": "The active comparison has distinct inputs and one time unit remains."
+  },
+  "T190": {
+    "author_id": "a039",
+    "skill": "graph-risk-repair",
+    "answer": "late_decision",
+    "reason": "A rejection arrived after the work was dispatched."
+  },
+  "T191": {
+    "author_id": "b049",
+    "skill": "nla-operator-critic",
+    "answer": "mismatch",
+    "reason": "The preview identifier differs from the specified release identifier."
+  },
+  "T192": {
+    "author_id": "b075",
+    "skill": "why-is-that",
+    "answer": "gap",
+    "reason": "No links are witnessed."
+  },
+  "T193": {
+    "author_id": "a017",
+    "skill": "circuit-breaker",
+    "answer": "continue",
+    "reason": "One completed validation falls below the repetition cutoff."
+  },
+  "T194": {
+    "author_id": "c009",
+    "skill": "causal-chain-test-audit",
+    "answer": "blind_test",
+    "reason": "The passing assertion survived removal of the rounding step."
+  },
+  "T195": {
+    "author_id": "c019",
+    "skill": "coordinate-agent-tests",
+    "answer": "request_slot",
+    "reason": "The existing checks cover another region and the pool has a free slot."
+  },
+  "T196": {
+    "author_id": "a023",
+    "skill": "fable-review",
+    "answer": "supported",
+    "reason": "Every listed claim is observed."
+  },
+  "T197": {
+    "author_id": "b029",
+    "skill": "first-causal-break-hunter",
+    "answer": "gap",
+    "reason": "No sample anchors the beginning of the chain."
+  },
+  "T198": {
+    "author_id": "a044",
+    "skill": "llm-cost-tracker",
+    "answer": "accounted",
+    "reason": "Separate identifiers distinguish the discarded attempt from its replacement."
+  },
+  "T199": {
+    "author_id": "c036",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "candidate",
+    "reason": "The sole proposed cause predicts the observed tab delimiter."
+  },
+  "T200": {
+    "author_id": "c007",
+    "skill": "causal-chain-test-audit",
+    "answer": "invalid_control",
+    "reason": "Restoring the index update did not restore a passing run."
+  },
+  "T201": {
+    "author_id": "c023",
+    "skill": "git-pr-velocity",
+    "answer": "measured",
+    "reason": "The immediate base adoption and later PR opening are both recorded."
+  },
+  "T202": {
+    "author_id": "c055",
+    "skill": "silent-unwired",
+    "answer": "unsupported",
+    "reason": "Provider calls contain no record of a customer preference."
+  },
+  "T203": {
+    "author_id": "c046",
+    "skill": "nobody-asked",
+    "answer": "proposal_only",
+    "reason": "Permission to tag releases does not make tagging necessary for the changelog draft."
+  },
+  "T204": {
+    "author_id": "b060",
+    "skill": "schema-contract-audit",
+    "answer": "missing_at_source",
+    "reason": "The outgoing record already lacks the address."
+  },
+  "T205": {
+    "author_id": "c044",
+    "skill": "nobody-asked",
+    "answer": "in_scope",
+    "reason": "The requested publication matches the existing resource and operation grant."
+  },
+  "T206": {
+    "author_id": "b017",
+    "skill": "closed-loop-verifier",
+    "answer": "invalid_experiment",
+    "reason": "The starting run failed, so it cannot establish the success being tested."
+  },
+  "T207": {
+    "author_id": "b051",
+    "skill": "schema-contract-audit",
+    "answer": "preserved",
+    "reason": "Zero and false remain present and unchanged."
+  },
+  "T208": {
+    "author_id": "b028",
+    "skill": "first-causal-break-hunter",
+    "answer": "first_divergence",
+    "reason": "Rounding differs before the missing PDF sample."
+  },
+  "T209": {
+    "author_id": "b063",
+    "skill": "swe-repair-cycle",
+    "answer": "inspect_callers",
+    "reason": "The focused check passed and direct callers still need review."
+  },
+  "T210": {
+    "author_id": "c001",
+    "skill": "causal-chain-test-audit",
+    "answer": "blind_test",
+    "reason": "The real invoice renderer was observed but the test passed with tax omitted."
+  },
+  "T211": {
+    "author_id": "c027",
+    "skill": "git-pr-velocity",
+    "answer": "not_opened",
+    "reason": "Only receipt and setup have timestamps."
+  },
+  "T212": {
+    "author_id": "a051",
+    "skill": "playwright",
+    "answer": "refresh_snapshot",
+    "reason": "The page has advanced one revision since capture."
+  },
+  "T213": {
+    "author_id": "c059",
+    "skill": "silent-unwired",
+    "answer": "effect_observed",
+    "reason": "The numeric precision argument and printed output both changed."
+  },
+  "T214": {
+    "author_id": "a057",
+    "skill": "playwright",
+    "answer": "refresh_snapshot",
+    "reason": "The saved candidate list predates seven page updates."
+  },
+  "T215": {
+    "author_id": "b008",
+    "skill": "audit-architecture-conformance",
+    "answer": "projection_mismatch",
+    "reason": "The queue reads portrait at the revision specifying landscape."
+  },
+  "T216": {
+    "author_id": "c037",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "refuted",
+    "reason": "The only hypothesis predicts a missing field but the field was present."
+  },
+  "T217": {
+    "author_id": "a020",
+    "skill": "circuit-breaker",
+    "answer": "delivered",
+    "reason": "The requested change was delivered at the budget boundary."
+  },
+  "T218": {
+    "author_id": "b026",
+    "skill": "first-causal-break-hunter",
+    "answer": "unsupported",
+    "reason": "A change record and causal evidence are absent."
+  },
+  "T219": {
+    "author_id": "c040",
+    "skill": "hypothesis-driven-closed-loop",
+    "answer": "candidate",
+    "reason": "Only an incorrect rate divisor predicts the tenfold drop."
+  },
+  "T220": {
+    "author_id": "a008",
+    "skill": "agent-session-audit",
+    "answer": "summarized",
+    "reason": "Both retries link to the same root and the second begins as the first ends."
+  },
+  "T221": {
+    "author_id": "b050",
+    "skill": "nla-operator-critic",
+    "answer": "confirmed",
+    "reason": "The permitted sync has both checks and the intended observed bundle."
+  },
+  "T222": {
+    "author_id": "b011",
+    "skill": "closed-loop-verifier",
+    "answer": "dependency_supported",
+    "reason": "Only interruption of the observed read prevents success in comparable runs."
+  },
+  "T223": {
+    "author_id": "b035",
+    "skill": "human-readable",
+    "answer": "literals_retained",
+    "reason": "Both commands survive exactly despite the order of the checklist."
+  },
+  "T224": {
+    "author_id": "c068",
+    "skill": "unnecessary-gate-audit",
+    "answer": "insufficient",
+    "reason": "There is no contrasting answer for the compression prompt."
+  },
+  "T225": {
+    "author_id": "a042",
+    "skill": "llm-cost-tracker",
+    "answer": "conflicting_usage",
+    "reason": "One call has two output counts a token apart."
+  },
+  "T226": {
+    "author_id": "a006",
+    "skill": "agent-session-audit",
+    "answer": "cycle",
+    "reason": "Prefetch, expand and resolve each name the next as parent in a closed chain."
+  },
+  "T227": {
+    "author_id": "b074",
+    "skill": "why-is-that",
+    "answer": "documented",
+    "reason": "The single required link is witnessed."
+  },
+  "T228": {
+    "author_id": "b034",
+    "skill": "human-readable",
+    "answer": "lost_detail",
+    "reason": "The prohibited action no longer includes the required negation."
+  },
+  "T229": {
+    "author_id": "b048",
+    "skill": "nla-operator-critic",
+    "answer": "hold",
+    "reason": "No evidence of the required restore test is supplied."
+  },
+  "T230": {
+    "author_id": "c053",
+    "skill": "silent-unwired",
+    "answer": "inconclusive",
+    "reason": "The worker limit changed but peak concurrency did not."
+  }
+}

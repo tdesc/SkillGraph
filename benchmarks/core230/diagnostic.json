@@ -1,0 +1,14 @@
+{
+  "unique_input_shape": 230,
+  "shape_hits": 206,
+  "shape_unsupported_hits": 0,
+  "reference_route_hits": 206,
+  "disagreements": [
+    {
+      "id": "T195",
+      "skill": "coordinate-agent-tests",
+      "author": "request_slot",
+      "graph": "wait"
+    }
+  ]
+}

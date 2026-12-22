@@ -1,0 +1,503 @@
+{
+  "items": 230,
+  "decisions": 1610,
+  "unseen_inputs": 219,
+  "uniform_expected_hits": 49.845,
+  "arms": {
+    "A": {
+      "correct": 29,
+      "percent": 12.61,
+      "supported": 6,
+      "unsupported": 23,
+      "unseen_inputs": 28,
+      "missing": 0,
+      "calls": 230,
+      "input_tokens": 30368,
+      "output_tokens": 460,
+      "seconds": 91.801,
+      "answer_letters": {
+        "C": 62,
+        "B": 63,
+        "A": 37,
+        "E": 24,
+        "F": 12,
+        "D": 30,
+        "H": 1,
+        "G": 1
+      }
+    },
+    "B": {
+      "correct": 37,
+      "percent": 16.09,
+      "supported": 19,
+      "unsupported": 18,
+      "unseen_inputs": 37,
+      "missing": 0,
+      "calls": 460,
+      "input_tokens": 212782,
+      "output_tokens": 920,
+      "seconds": 407.243,
+      "answer_letters": {
+        "C": 62,
+        "B": 71,
+        "A": 53,
+        "E": 15,
+        "D": 18,
+        "G": 2,
+        "F": 8,
+        "H": 1
+      },
+      "exact_route": 25,
+      "routed_supported": 25,
+      "abstained_unsupported": 0,
+      "route_counts": {
+        "unnecessary-gate-audit": 61,
+        "nla-operator-critic": 32,
+        "causal-chain-test-audit": 7,
+        "agent-session-audit": 26,
+        "playwright": 28,
+        "schema-contract-audit": 47,
+        "silent-unwired": 1,
+        "audit-architecture-conformance": 4,
+        "why-is-that": 14,
+        "first-causal-break-hunter": 3,
+        "hypothesis-driven-closed-loop": 3,
+        "swe-repair-cycle": 1,
+        "coordinate-agent-tests": 1,
+        "invalid": 1,
+        "no-tool": 1
+      }
+    },
+    "C": {
+      "correct": 36,
+      "percent": 15.65,
+      "supported": 16,
+      "unsupported": 20,
+      "unseen_inputs": 35,
+      "missing": 0,
+      "calls": 460,
+      "input_tokens": 138531,
+      "output_tokens": 920,
+      "seconds": 302.757,
+      "answer_letters": {
+        "C": 60,
+        "B": 70,
+        "E": 20,
+        "F": 14,
+        "A": 37,
+        "D": 26,
+        "G": 2,
+        "H": 1
+      },
+      "exact_route": 25,
+      "routed_supported": 25,
+      "abstained_unsupported": 0,
+      "route_counts": {
+        "unnecessary-gate-audit": 60,
+        "nla-operator-critic": 33,
+        "causal-chain-test-audit": 7,
+        "agent-session-audit": 25,
+        "playwright": 29,
+        "schema-contract-audit": 48,
+        "silent-unwired": 1,
+        "audit-architecture-conformance": 4,
+        "why-is-that": 14,
+        "hypothesis-driven-closed-loop": 3,
+        "first-causal-break-hunter": 2,
+        "swe-repair-cycle": 1,
+        "coordinate-agent-tests": 1,
+        "invalid": 1,
+        "no-tool": 1
+      },
+      "completed": 27,
+      "correct_observation": 25,
+      "lost_in_reporting": 16,
+      "invalid_input": 201
+    },
+    "D": {
+      "correct": 32,
+      "percent": 13.91,
+      "supported": 11,
+      "unsupported": 21,
+      "unseen_inputs": 32,
+      "missing": 0,
+      "calls": 460,
+      "input_tokens": 166666,
+      "output_tokens": 920,
+      "seconds": 345.89,
+      "answer_letters": {
+        "C": 63,
+        "B": 77,
+        "A": 43,
+        "F": 7,
+        "E": 16,
+        "D": 23,
+        "G": 1
+      },
+      "exact_route": 24,
+      "routed_supported": 24,
+      "abstained_unsupported": 0,
+      "route_counts": {
+        "causal-chain-test-audit": 48,
+        "unnecessary-gate-audit": 39,
+        "audit-architecture-conformance": 22,
+        "nla-operator-critic": 72,
+        "silent-unwired": 3,
+        "agent-session-audit": 13,
+        "playwright": 2,
+        "why-is-that": 14,
+        "schema-contract-audit": 5,
+        "wasted-time": 1,
+        "first-causal-break-hunter": 5,
+        "hypothesis-driven-closed-loop": 3,
+        "nobody-asked": 3
+      },
+      "completed": 24,
+      "correct_observation": 24,
+      "lost_in_reporting": 17,
+      "invalid_input": 206
+    },
+    "E": {
+      "correct": 47,
+      "percent": 20.43,
+      "supported": 26,
+      "unsupported": 21,
+      "unseen_inputs": 46,
+      "missing": 0,
+      "calls": 683,
+      "input_tokens": 221944,
+      "output_tokens": 1366,
+      "seconds": 476.503,
+      "answer_letters": {
+        "C": 63,
+        "B": 77,
+        "A": 43,
+        "F": 7,
+        "E": 16,
+        "D": 23,
+        "G": 1
+      },
+      "exact_route": 24,
+      "routed_supported": 24,
+      "abstained_unsupported": 0,
+      "route_counts": {
+        "causal-chain-test-audit": 50,
+        "unnecessary-gate-audit": 38,
+        "audit-architecture-conformance": 22,
+        "nla-operator-critic": 72,
+        "silent-unwired": 3,
+        "agent-session-audit": 13,
+        "playwright": 2,
+        "why-is-that": 14,
+        "schema-contract-audit": 5,
+        "wasted-time": 1,
+        "first-causal-break-hunter": 4,
+        "hypothesis-driven-closed-loop": 3,
+        "nobody-asked": 3
+      },
+      "completed": 24,
+      "correct_observation": 24,
+      "lost_in_reporting": 10,
+      "invalid_input": 206,
+      "revisions": 223,
+      "fixed": 16,
+      "regressed": 1
+    },
+    "F": {
+      "correct": 24,
+      "percent": 10.43,
+      "supported": 24,
+      "unsupported": 0,
+      "unseen_inputs": 24,
+      "missing": 206,
+      "calls": 230,
+      "input_tokens": 117598,
+      "output_tokens": 460,
+      "seconds": 223.619,
+      "answer_letters": {},
+      "exact_route": 24,
+      "routed_supported": 24,
+      "abstained_unsupported": 0,
+      "route_counts": {
+        "causal-chain-test-audit": 50,
+        "unnecessary-gate-audit": 39,
+        "audit-architecture-conformance": 22,
+        "nla-operator-critic": 71,
+        "silent-unwired": 3,
+        "agent-session-audit": 13,
+        "playwright": 2,
+        "why-is-that": 14,
+        "schema-contract-audit": 5,
+        "wasted-time": 1,
+        "first-causal-break-hunter": 4,
+        "hypothesis-driven-closed-loop": 3,
+        "nobody-asked": 3
+      },
+      "completed": 24,
+      "correct_observation": 24,
+      "lost_in_reporting": 0,
+      "invalid_input": 206
+    },
+    "S": {
+      "correct": 60,
+      "percent": 26.09,
+      "supported": 37,
+      "unsupported": 23,
+      "unseen_inputs": 60,
+      "missing": 0,
+      "calls": 230,
+      "input_tokens": 30368,
+      "output_tokens": 230,
+      "seconds": 432.801,
+      "answer_letters": {
+        "C": 60,
+        "B": 53,
+        "D": 49,
+        "A": 36,
+        "E": 19,
+        "G": 2,
+        "F": 10,
+        "H": 1
+      }
+    }
+  },
+  "primary": {
+    "delta_pp": -3.478,
+    "items": {
+      "wins": 17,
+      "ties": 188,
+      "losses": 25
+    },
+    "skills": {
+      "wins": 4,
+      "ties": 2,
+      "losses": 17
+    },
+    "sign_p": 0.007197380065917969,
+    "interval95_pp": [
+      -9.565,
+      3.478
+    ],
+    "route_agreement": 228,
+    "matched_routes": {
+      "wins": 17,
+      "ties": 186,
+      "losses": 25
+    },
+    "same_successful_tool": 24,
+    "same_successful_tool_results": {
+      "wins": 17,
+      "ties": 7,
+      "losses": 0
+    }
+  },
+  "skills": {
+    "agent-session-audit": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 4,
+      "F": 0,
+      "S": 1
+    },
+    "audit-architecture-conformance": {
+      "A": 2,
+      "B": 3,
+      "C": 2,
+      "D": 2,
+      "E": 6,
+      "F": 6,
+      "S": 3
+    },
+    "causal-chain-test-audit": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 3,
+      "E": 5,
+      "F": 6,
+      "S": 1
+    },
+    "circuit-breaker": {
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 2,
+      "F": 0,
+      "S": 5
+    },
+    "closed-loop-verifier": {
+      "A": 2,
+      "B": 1,
+      "C": 2,
+      "D": 1,
+      "E": 2,
+      "F": 0,
+      "S": 1
+    },
+    "coordinate-agent-tests": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 3
+    },
+    "fable-review": {
+      "A": 1,
+      "B": 0,
+      "C": 2,
+      "D": 1,
+      "E": 2,
+      "F": 0,
+      "S": 4
+    },
+    "first-causal-break-hunter": {
+      "A": 1,
+      "B": 3,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 1
+    },
+    "git-pr-velocity": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 2
+    },
+    "graph-risk-repair": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 1
+    },
+    "human-readable": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 2
+    },
+    "hypothesis-driven-closed-loop": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 2
+    },
+    "llm-cost-tracker": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 1
+    },
+    "nla-operator-critic": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 2,
+      "E": 2,
+      "F": 5,
+      "S": 6
+    },
+    "nobody-asked": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 4
+    },
+    "playwright": {
+      "A": 1,
+      "B": 1,
+      "C": 2,
+      "D": 2,
+      "E": 3,
+      "F": 1,
+      "S": 2
+    },
+    "schema-contract-audit": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 1,
+      "E": 1,
+      "F": 1,
+      "S": 2
+    },
+    "silent-unwired": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 2,
+      "E": 2,
+      "F": 1,
+      "S": 4
+    },
+    "skill-router": {
+      "A": 1,
+      "B": 1,
+      "C": 1,
+      "D": 1,
+      "E": 1,
+      "F": 0,
+      "S": 4
+    },
+    "swe-repair-cycle": {
+      "A": 1,
+      "B": 1,
+      "C": 2,
+      "D": 0,
+      "E": 1,
+      "F": 0,
+      "S": 2
+    },
+    "unnecessary-gate-audit": {
+      "A": 1,
+      "B": 1,
+      "C": 0,
+      "D": 2,
+      "E": 4,
+      "F": 4,
+      "S": 2
+    },
+    "wasted-time": {
+      "A": 2,
+      "B": 1,
+      "C": 1,
+      "D": 2,
+      "E": 2,
+      "F": 0,
+      "S": 3
+    },
+    "why-is-that": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 3,
+      "E": 2,
+      "F": 0,
+      "S": 4
+    }
+  }
+}

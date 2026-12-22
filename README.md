@@ -21,6 +21,8 @@ skillgraph run core/why-is-that --input '{"chain":["saved","read","used"],"witne
 
 The result is `gap`. The missing observation is `read`. Inspect [the catalog](skillgraph/core_skills/README.md) or export procedures to a project with `skillgraph install core --dest .agents/skills`. Each includes agent instructions, a generated v3 graph and tests. The graph checks supplied observations locally. External investigations remain with the agent.
 
+[Core 230](benchmarks/core230/README.md) compares six pipelines on ten new questions per public skill. Direct delivery preserved all 24 successful graph decisions, but the small model selected an incompatible graph on the other 206 questions. Check both the input schema and the question before trusting a result.
+
 ## Give an agent a graph check
 
 [Install use-skillgraph](skills/README.md) · [Русская инструкция](skills/README.ru.md) · [Six-arm comparison](benchmarks/agents/README.md)

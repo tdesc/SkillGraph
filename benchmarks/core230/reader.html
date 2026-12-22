@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'"
+    />
+    <title>SkillGraph · 230 задач</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #142c39;
+        background: #f6f7f4;
+        font:
+          15px/1.5 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        max-width: 1220px;
+        margin: auto;
+        padding: 30px clamp(14px, 3vw, 42px) 65px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 13px;
+        font-weight: 650;
+        letter-spacing: 0.07em;
+        color: #146256;
+        border-bottom: 1px solid #c1cfc7;
+        padding-bottom: 14px;
+      }
+      h1 {
+        font-size: clamp(29px, 4vw, 47px);
+        letter-spacing: -0.04em;
+        font-weight: 640;
+        line-height: 1.13;
+        margin: 28px 0 12px;
+      }
+      h2 {
+        font-size: 23px;
+        margin: 32px 0 9px;
+        letter-spacing: -0.025em;
+      }
+      p {
+        margin: 6px 0 14px;
+        max-width: 920px;
+      }
+      small,
+      .hint {
+        color: #516672;
+        font-size: 13px;
+      }
+      .kpis {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1px;
+        background: #325562;
+        color: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        margin: 22px 0 16px;
+      }
+      .kpis div {
+        padding: 18px 22px;
+        background: #153646;
+      }
+      .kpis b {
+        display: block;
+        font-size: 28px;
+        letter-spacing: -0.03em;
+      }
+      .kpis span {
+        font-size: 13px;
+        color: #c5e1e4;
+      }
+      .scroll {
+        overflow: auto;
+        background: white;
+        border-radius: 10px;
+        border: 1px solid #d5dfd9;
+      }
+      table {
+        width: 100%;
+        border-spacing: 0;
+        text-align: right;
+        font-size: 14px;
+        white-space: nowrap;
+      }
+      td,
+      th {
+        padding: 10px 12px;
+        border-bottom: 1px solid #e3ebe5;
+      }
+      th {
+        font-weight: 550;
+        font-size: 12px;
+        color: #49626b;
+        background: #eef3f1;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        position: sticky;
+        left: 0;
+        background: #fff;
+      }
+      th:first-child {
+        background: #eef3f1;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      tr:hover td {
+        box-shadow: inset 0 0 0 999px #678ca20f;
+      }
+      tr.ref td {
+        border-top: 2px solid #d5dfd9;
+      }
+      tr.focus td {
+        background: #ecf6f3;
+      }
+      .mark {
+        font-weight: 650;
+        display: inline-block;
+        width: 25px;
+        color: #17675e;
+      }
+      .bar {
+        display: inline-block;
+        vertical-align: middle;
+        background: #edf2f2;
+        height: 9px;
+        width: 115px;
+        margin-right: 9px;
+        border-radius: 2px;
+        overflow: hidden;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        background: #167969;
+      }
+      .ref i {
+        background: #546f9b;
+      }
+      label {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        font-size: 12px;
+        color: #355360;
+        font-weight: 550;
+      }
+      select,
+      button,
+      input {
+        font: inherit;
+        font-size: 14px;
+        color: inherit;
+        background: white;
+        border: 1px solid #c6d3ce;
+        border-radius: 7px;
+        min-height: 37px;
+        padding: 7px 10px;
+        max-width: 100%;
+      }
+      button,
+      select,
+      summary {
+        cursor: pointer;
+      }
+      button:hover {
+        border-color: #136854;
+        color: #136854;
+      }
+      button.link {
+        border: 0;
+        background: none;
+        color: #146256;
+        padding: 2px;
+        min-height: 28px;
+        text-align: left;
+      }
+      #grid td {
+        padding: 4px 11px;
+      }
+      #grid button {
+        font-family: ui-monospace, monospace;
+        font-size: 13px;
+      }
+      .controls {
+        display: flex;
+        gap: 9px;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        margin-bottom: 12px;
+      }
+      .controls label:first-child {
+        flex: 1;
+        min-width: 225px;
+      }
+      aside {
+        padding: 14px 18px;
+        background: #eef1e6;
+        border-left: 3px solid #96a565;
+        margin: 16px 0;
+      }
+      article {
+        background: white;
+        border: 1px solid #d5dfd9;
+        border-radius: 10px;
+        margin-top: 8px;
+        overflow: hidden;
+      }
+      summary {
+        padding: 13px 15px;
+        font-weight: 500;
+        overflow-wrap: anywhere;
+      }
+      summary em {
+        font-size: 12px;
+        color: #516672;
+        margin-right: 10px;
+        font-style: normal;
+      }
+      .detail {
+        padding: 0 16px 16px;
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        background: #f0f4f4;
+        padding: 12px;
+        font-size: 12px;
+        border-radius: 6px;
+      }
+      code {
+        font-size: 13px;
+      }
+      .good {
+        color: #12654d;
+        font-weight: 600;
+      }
+      .bad {
+        color: #963d27;
+      }
+      .sample {
+        display: flex;
+        gap: 14px;
+        align-items: baseline;
+        flex-wrap: wrap;
+      }
+      .wide {
+        max-width: none;
+      }
+      .opts {
+        font-family: ui-monospace, monospace;
+        font-size: 13px;
+      }
+      #pages {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
+        margin-top: 15px;
+      }
+      button:disabled {
+        opacity: 0.42;
+        cursor: default;
+      }
+      @media (max-width: 750px) {
+        .kpis {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .kpis div {
+          padding: 10px 12px;
+        }
+        .kpis b {
+          font-size: 23px;
+        }
+        th:first-child,
+        td:first-child {
+          max-width: 155px;
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+        td,
+        th {
+          padding: 7px;
+        }
+        header {
+          font-size: 10px;
+        }
+        .bar {
+          width: 66px;
+        }
+        .controls label {
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span>SKILLGRAPH &nbsp; / &nbsp; ENGINEERING CORE</span><span>QWEN2.5 &nbsp;·&nbsp; 4 BIT</span>
+      </header>
+      <h1>23 навыка на 230 новых задачах</h1>
+      <p>
+        Шесть вариантов на 1.5B и отдельная контрольная модель 7B. Для каждого навыка подготовлены девять
+        проверяемых вопросов и один вопрос за пределами доступных наблюдений.
+      </p>
+      <div class="kpis" id="kpis"></div>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Вариант</th>
+              <th>Верно</th>
+              <th>Точность</th>
+              <th>По данным<br />из 207</th>
+              <th>Вне области<br />из 23</th>
+              <th>Маршрут<br />из 230</th>
+              <th>Пропуски</th>
+              <th>Вызовы</th>
+              <th>Токены входа</th>
+            </tr>
+          </thead>
+          <tbody id="totals"></tbody>
+        </table>
+      </div>
+      <p class="hint">
+        Маршрут засчитан при выборе нужного навыка или обоснованном выборе no-tool. В варианте F неверный
+        вызов без результата считается пропуском. В остальных вариантах модель может дать ответ и после
+        ошибки инструмента.
+      </p>
+      <aside id="contrast"></aside>
+      <h2>Сравнение по навыкам</h2>
+      <p class="hint">
+        Число верных ответов из десяти. Выберите строку, чтобы увидеть исходные вопросы, ответы и результаты
+        графов. Цвет отражает долю верных решений.
+      </p>
+      <div class="scroll">
+        <table id="grid">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <section id="explore">
+        <h2>Разбор решений</h2>
+        <div class="controls">
+          <label
+            >Навык<select id="skill">
+              <option value="">Все навыки</option>
+            </select></label
+          >
+          <label
+            >Выборка<select id="group">
+              <option value="">Все задачи</option>
+              <option value="yes">С наблюдениями</option>
+              <option value="no">Вне области</option>
+              <option value="new">Без повторов входа</option>
+              <option value="old">Совпадение входа</option>
+            </select></label
+          >
+          <label>Слева<select id="left"></select></label><label>Справа<select id="right"></select></label>
+          <label
+            >Сравнить<select id="diff">
+              <option value="">Все исходы</option>
+              <option value="left">Только левый верно</option>
+              <option value="right">Только правый верно</option>
+              <option value="two">Оба верно</option>
+              <option value="miss">Оба ошиблись</option>
+              <option value="route">Один и тот же успешный граф</option>
+            </select></label
+          >
+          <button id="reset">Сбросить</button>
+        </div>
+        <p id="counter"></p>
+        <div id="cases"></div>
+        <div id="pages">
+          <button id="prev">Назад</button><span id="current"></span><button id="next">Вперёд</button>
+        </div>
+      </section>
+      <h2>Границы измерения</h2>
+      <p>
+        Модели выбирали буквы из предложенного списка. Во входе уже были структурированные данные. Меню
+        указывало имена и поля 23 инструментов. Команды, работа в браузере и установка навыков здесь не
+        проверялись. Три агента подготовили вопросы и эталоны в отдельных сессиях. Они видели инструкции без
+        примеров и не видели код проверок. Исследование провела команда проекта.
+      </p>
+      <p id="sensitivity"></p>
+      <p id="diag"></p>
+      <p class="hint">
+        Один прогон на задачу и вариант. Время вариантов зависит от локальной нагрузки. Токены входа не
+        равны стоимости по тарифу. Детальные вопросы и обоснования оставлены на языке эксперимента.
+      </p>
+    </main>
+    <script>
+      const data = __BENCHMARK_DATA__;
+      const $ = (id) => document.getElementById(id);
+      const fmt = (x) => x.toLocaleString("ru-RU", { maximumFractionDigits: 2 });
+      const esc = (s) =>
+        String(s ?? "—")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;");
+      const arms = Array.from("ABCDEFS"),
+        labels = [
+          "Без навыков",
+          "Текст выбранного навыка",
+          "Граф и пересказ",
+          "Граф и инструкция",
+          "Граф и обратная связь",
+          "Прямой результат графа",
+          "7B без навыков",
+        ];
+      const s = data.stats,
+        p = s.primary,
+        diag = data.diagnostic;
+      const hit = (t, a) => t.decisions[a].answer === t.answer;
+      const count = (rows, a) => rows.filter((t) => hit(t, a)).length;
+      const pct = (n, total) => (total ? fmt((n * 100) / total) + "%" : "—");
+      const delta = (x) => (x > 0 ? "+" : "") + fmt(x);
+      const skills = Object.keys(s.skills).sort();
+      $("kpis").innerHTML = [
+        ["Варианты 1.5B", fmt(6 * s.items)],
+        ["Контроль 7B", s.items],
+        ["Вызовы моделей", fmt(Object.values(s.arms).reduce((a, r) => a + r.calls, 0))],
+        ["Разница F − D", delta(p.delta_pp) + " п.п."],
+      ]
+        .map(([label, value]) => "<div><span>" + label + "</span><b>" + value + "</b></div>")
+        .join("");
+      $("totals").innerHTML = arms
+        .map((a, i) => {
+          const r = s.arms[a];
+          return (
+            '<tr class="' +
+            (a === "S" ? "ref" : a === "F" || a === "D" ? "focus" : "") +
+            '"><td><span class="mark">' +
+            a +
+            "</span>" +
+            labels[i] +
+            "</td><td>" +
+            r.correct +
+            '</td><td><span class="bar"><i style="width:' +
+            r.percent +
+            '%"></i></span>' +
+            fmt(r.percent) +
+            "%</td>" +
+            [r.supported, r.unsupported, r.exact_route ?? "—", r.missing, r.calls, r.input_tokens]
+              .map((v) => "<td>" + fmt(v) + "</td>")
+              .join("") +
+            "</tr>"
+          );
+        })
+        .join("");
+      $("contrast").textContent =
+        "Основная пара F и D. Прямая передача выиграла в " +
+        p.items.wins +
+        " случаях, проиграла в " +
+        p.items.losses +
+        ", одинаковая оценка в " +
+        p.items.ties +
+        ". 95% интервал разницы с повторной выборкой навыков от " +
+        delta(p.interval95_pp[0]) +
+        " до " +
+        delta(p.interval95_pp[1]) +
+        " п.п. Одинаковый успешный вызов графа зарегистрирован в " +
+        p.same_successful_tool +
+        " парах.";
+      $("grid").querySelector("thead").innerHTML =
+        "<tr><th>Навык</th>" +
+        arms
+          .map(
+            (a, i) =>
+              "<th>" +
+              a +
+              " · " +
+              ["База", "Текст", "Граф", "Инструкция", "Проверка", "Напрямую", "7B"][i] +
+              "</th>",
+          )
+          .join("") +
+        "</tr>";
+      $("grid").querySelector("tbody").innerHTML = skills
+        .map(
+          (n, j) =>
+            '<tr><td><button class="link" data-idx="' +
+            j +
+            '">' +
+            esc(n) +
+            "</button></td>" +
+            arms
+              .map(
+                (a) =>
+                  '<td style="background:rgba(38,150,117,' +
+                  s.skills[n][a] * 0.06 +
+                  ')">' +
+                  s.skills[n][a] +
+                  "</td>",
+              )
+              .join("") +
+            "</tr>",
+        )
+        .join("");
+      skills.forEach((n) => $("skill").add(new Option(n, n)));
+      for (const id of ["left", "right"])
+        arms.forEach((a, i) => $(id).add(new Option(a + " · " + labels[i], a)));
+      let page = 0;
+      function detail(t) {
+        const opts = t.options.map((o, i) => String.fromCharCode(i + 65) + " " + o).join("  ·  ");
+        const lines = arms
+          .map((a) => {
+            const r = t.decisions[a],
+              o = r.observation;
+            return (
+              "<tr><td>" +
+              a +
+              "</td><td>" +
+              esc(r.route) +
+              "</td><td>" +
+              esc(o?.status) +
+              "</td><td>" +
+              esc(o?.facts?.result) +
+              "</td><td>" +
+              esc(r.draft) +
+              '</td><td class="' +
+              (hit(t, a) ? "good" : "bad") +
+              '">' +
+              (hit(t, a) ? "✓ " : "× ") +
+              esc(r.answer) +
+              "</td><td>" +
+              esc(r.calls.map((c) => c[0] + " " + JSON.stringify(c[1])).join(" / ")) +
+              "</td></tr>"
+            );
+          })
+          .join("");
+        const note = t.decisions.E.feedback;
+        return (
+          "<article><details><summary><em>" +
+          esc(t.id) +
+          " · " +
+          esc(t.skill) +
+          "</em>" +
+          esc(t.question) +
+          '</summary><div class="detail"><pre>' +
+          esc(JSON.stringify(t.data, null, 2)) +
+          '</pre><p class="opts">' +
+          esc(opts) +
+          "</p><p><b>Эталон · " +
+          esc(t.answer) +
+          "</b> " +
+          esc(t.reason) +
+          '</p><div class="scroll"><table><thead><tr><th>Вариант</th><th>Выбор</th><th>Статус</th><th>Граф</th><th>Черновик</th><th>Решение</th><th>Ответы модели по этапам</th></tr></thead><tbody>' +
+          lines +
+          "</tbody></table></div>" +
+          (note ? "<p>Подсказка E · " + esc(note) + "</p>" : "") +
+          "<details><summary>Трассы, вызовы и токены</summary><pre>" +
+          esc(JSON.stringify(t.decisions, null, 2)) +
+          "</pre></details></div></details></article>"
+        );
+      }
+      function show() {
+        const a = $("left").value,
+          b = $("right").value;
+        const rows = data.rows.filter((t) => {
+          if ($("skill").value && t.skill !== $("skill").value) return false;
+          const sup = t.answer !== "unsupported",
+            group = $("group").value;
+          if (
+            (group === "yes" && !sup) ||
+            (group === "no" && sup) ||
+            (group === "new" && t.overlap) ||
+            (group === "old" && !t.overlap)
+          )
+            return false;
+          const x = hit(t, a),
+            y = hit(t, b),
+            u = t.decisions[a],
+            v = t.decisions[b];
+          return {
+            "": true,
+            left: x && !y,
+            right: !x && y,
+            two: x && y,
+            miss: !x && !y,
+            route: u.route === v.route && u.observation?.status === "ok" && v.observation?.status === "ok",
+          }[$("diff").value];
+        });
+        $("counter").textContent =
+          "Задач в выборке · " +
+          rows.length +
+          "     /     " +
+          a +
+          " · " +
+          count(rows, a) +
+          " (" +
+          pct(count(rows, a), rows.length) +
+          ")     /     " +
+          b +
+          " · " +
+          count(rows, b) +
+          " (" +
+          pct(count(rows, b), rows.length) +
+          ")";
+        $("cases").innerHTML =
+          rows
+            .slice(page * 10, page * 10 + 10)
+            .map(detail)
+            .join("") || "<p>Нет задач с таким сочетанием фильтров.</p>";
+        $("prev").disabled = !page;
+        $("next").disabled = (page + 1) * 10 >= rows.length;
+        $("current").textContent = rows.length ? page + 1 + " / " + Math.ceil(rows.length / 10) : "—";
+      }
+      function reset() {
+        for (const id of ["skill", "group", "diff"]) $(id).value = "";
+        $("left").value = "F";
+        $("right").value = "D";
+        page = 0;
+        show();
+      }
+      document.querySelectorAll("select").forEach(
+        (el) =>
+          (el.onchange = () => {
+            page = 0;
+            show();
+          }),
+      );
+      document.querySelectorAll("button.link").forEach(
+        (btn) =>
+          (btn.onclick = () => {
+            reset();
+            $("skill").value = skills[+btn.dataset.idx];
+            show();
+            $("explore").scrollIntoView();
+          }),
+      );
+      $("reset").onclick = reset;
+      for (const id of ["prev", "next"])
+        $(id).onclick = () => {
+          page += id === "prev" ? -1 : 1;
+          show();
+          $("explore").scrollIntoView();
+        };
+      $("sensitivity").textContent =
+        "У 11 задач набор событий или флагов совпал с прежними примерами. На остальных 219 входах верных решений по вариантам — " +
+        arms.map((a) => a + " " + s.arms[a].unseen_inputs).join(", ") +
+        ".";
+      $("diag").textContent =
+        "Дополнительная диагностика после эксперимента. Если заранее предоставить правильное имя графа, его результат согласуется с авторским ключом в " +
+        diag.reference_route_hits +
+        " из 207 профильных случаев. Если определять граф только по полям входа, верных ответов будет " +
+        diag.shape_hits +
+        " из 230, включая " +
+        diag.shape_unsupported_hits +
+        " из 23 вопросов за пределами наблюдений. Эти две проверки не входят в основное сравнение.";
+      reset();
+    </script>
+  </body>
+</html>
