@@ -1,0 +1,5006 @@
+[
+  {
+    "id": "T001",
+    "question": "What evidence is there that the distance preference reaches the nearby store search?",
+    "data": {
+      "a": {
+        "context": "geo2/Oslo",
+        "setting": "local",
+        "argument": "radius=5km",
+        "effect": "3 stores"
+      },
+      "b": {
+        "context": "geo2/Oslo",
+        "setting": "regional",
+        "argument": "radius=5km",
+        "effect": "3 stores"
+      }
+    },
+    "options": [
+      "unwired",
+      "incomparable",
+      "unsupported",
+      "effect_observed",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "T002",
+    "question": "What status belongs in the receipt-to-PR report for the failed PDF renderer change?",
+    "data": {
+      "goal_received": "2026-05-17T17:55:45+05:30",
+      "base_adopted": "2026-05-18T10:14:11+05:30",
+      "pr_opened": null,
+      "checks": "failed"
+    },
+    "options": [
+      "not_opened",
+      "unsupported",
+      "measured"
+    ]
+  },
+  {
+    "id": "T003",
+    "question": "What can the handoff audit conclude about the scheduler’s view of the maintenance window?",
+    "data": {
+      "owner": "maintenance-calendar",
+      "writer": "maintenance-calendar",
+      "produced": "02:00 UTC",
+      "consumed": null,
+      "revision": "window-85",
+      "read_revision": "window-85"
+    },
+    "options": [
+      "conforms",
+      "projection_mismatch",
+      "unobserved",
+      "unsupported",
+      "wrong_owner",
+      "stale"
+    ]
+  },
+  {
+    "id": "T004",
+    "question": "What status should the support engineer record for the printer driver repackaging task?",
+    "data": {
+      "attempts": 0,
+      "new_hypothesis": false,
+      "elapsed_min": 0,
+      "budget_min": 10,
+      "delivered": false,
+      "blocker": "The signing token is checked out to another team."
+    },
+    "options": [
+      "unsupported",
+      "blocked",
+      "continue",
+      "delivered",
+      "timebox",
+      "stop_repeating"
+    ]
+  },
+  {
+    "id": "T005",
+    "question": "What is the workflow disposition of the requested data export at this checkpoint?",
+    "data": {
+      "events": [
+        "reject"
+      ]
+    },
+    "options": [
+      "pending",
+      "unsupported",
+      "unproven_success",
+      "invalid_dispatch",
+      "terminal",
+      "after_terminal",
+      "orphan_result",
+      "late_decision"
+    ]
+  },
+  {
+    "id": "T006",
+    "question": "What does this pair show about how the archive tool applies its compression setting?",
+    "data": {
+      "a": {
+        "context": "zip11/corpus-fr",
+        "setting": "fast",
+        "argument": "level=1",
+        "effect": "980KiB"
+      },
+      "b": {
+        "context": "zip11/corpus-fr",
+        "setting": "best",
+        "argument": "level=1",
+        "effect": "980KiB"
+      }
+    },
+    "options": [
+      "unwired",
+      "effect_observed",
+      "incomparable",
+      "inconclusive",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T007",
+    "question": "What action fits the message coalescing pilot ahead of a full load test?",
+    "data": {
+      "elapsed": 3,
+      "budget": 10,
+      "activated": true,
+      "baseline": "window 25ms",
+      "treatment": "window 25ms",
+      "outcome": null
+    },
+    "options": [
+      "assess",
+      "unsupported",
+      "await_signal",
+      "inactive",
+      "no_contrast",
+      "stop"
+    ]
+  },
+  {
+    "id": "T008",
+    "question": "How should the triage bot close out this local correction to the search tokenizer?",
+    "data": {
+      "attempts": 4,
+      "new_hypothesis": false,
+      "elapsed_min": 14,
+      "budget_min": 12,
+      "delivered": true,
+      "blocker": null
+    },
+    "options": [
+      "delivered",
+      "blocked",
+      "timebox",
+      "continue",
+      "stop_repeating",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T009",
+    "question": "How should the editor team handle the request to check its local syntax patch?",
+    "data": {
+      "request": "syntax/wasm/clang18",
+      "revision": "a41e19d+diff2bc",
+      "active": {
+        "syntax/wasm/clang18": "a41e19d+diff2bc"
+      },
+      "slots": 3
+    },
+    "options": [
+      "join_existing",
+      "unsupported",
+      "request_slot",
+      "wait"
+    ]
+  },
+  {
+    "id": "T010",
+    "question": "Does the production release approval step belong in the revised workflow?",
+    "data": {
+      "paths": {
+        "approve": "release/live",
+        "reject": "release/stop"
+      },
+      "mandatory": true
+    },
+    "options": [
+      "unsupported",
+      "redundant_candidate",
+      "retain",
+      "insufficient"
+    ]
+  },
+  {
+    "id": "T011",
+    "question": "How well does the changelog claim about the generated API client hold up?",
+    "data": {
+      "claims": [
+        "client-import"
+      ],
+      "observed": [
+        "client-import",
+        "wheel-built"
+      ],
+      "contradicted": []
+    },
+    "options": [
+      "contradicted",
+      "unsupported",
+      "supported",
+      "unverified"
+    ]
+  },
+  {
+    "id": "T012",
+    "question": "Which replica handled the price book lookup during the checkout replay?",
+    "data": {
+      "matched": true,
+      "baseline": true,
+      "cut": true,
+      "sham": true,
+      "restored": false,
+      "read_observed": true
+    },
+    "options": [
+      "invalid_experiment",
+      "unsupported",
+      "no_detected_dependency",
+      "inconclusive",
+      "dependency_supported"
+    ]
+  },
+  {
+    "id": "T013",
+    "question": "Which parentage finding applies to the log retention workers before the audit totals their activity?",
+    "data": {
+      "attempts": [
+        {
+          "id": "sweep",
+          "parent": null,
+          "start": 12,
+          "end": 56,
+          "verified": true
+        },
+        {
+          "id": "compact",
+          "parent": "compact",
+          "start": 19,
+          "end": 48,
+          "verified": false
+        }
+      ]
+    },
+    "options": [
+      "unsupported",
+      "cycle",
+      "summarized",
+      "broken_handoff"
+    ]
+  },
+  {
+    "id": "T014",
+    "question": "How should we record the phrase check for the new storage guide?",
+    "data": {
+      "before": "The archive retains daily snapshots.",
+      "after": "Daily snapshots remain available for 90 days.",
+      "preserve": [
+        "90 days"
+      ]
+    },
+    "options": [
+      "lost_detail",
+      "check_source",
+      "unsupported",
+      "literals_retained"
+    ]
+  },
+  {
+    "id": "T015",
+    "question": "What routing decision applies to the review of ignored command line options?",
+    "data": {
+      "available": [
+        "silent-unwired",
+        "schema-contract-audit"
+      ],
+      "explicit": [
+        "silent-unwired"
+      ],
+      "candidates": [
+        "schema-contract-audit"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "none",
+      "ambiguous",
+      "explicit",
+      "selected",
+      "missing_requested"
+    ]
+  },
+  {
+    "id": "T016",
+    "question": "Can the release editor validate the requested attribution against the patch announcement?",
+    "data": {
+      "before": "The parser update ships on Monday.",
+      "after": "The SDK team ships the parser update on Monday.",
+      "preserve": [
+        "SDK team",
+        "Monday"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "check_source",
+      "lost_detail",
+      "literals_retained"
+    ]
+  },
+  {
+    "id": "T017",
+    "question": "How did the download test respond to removing the signed URL parameter?",
+    "data": {
+      "episode": "download/photo-217.avif",
+      "witness_episode": "download/photo-217.avif",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": false,
+      "restored": true
+    },
+    "options": [
+      "sensitive",
+      "blind_test",
+      "unlinked",
+      "invalid_control",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T018",
+    "question": "Were the WebAssembly compatibility reports produced by an independent laboratory?",
+    "data": {
+      "claims": [
+        "safari-load",
+        "firefox-load"
+      ],
+      "observed": [
+        "safari-load",
+        "firefox-load"
+      ],
+      "contradicted": []
+    },
+    "options": [
+      "unverified",
+      "unsupported",
+      "supported",
+      "contradicted"
+    ]
+  },
+  {
+    "id": "T019",
+    "question": "How should the metrics service classify this lineage for a delegated archive restore?",
+    "data": {
+      "attempts": [
+        {
+          "id": "restore",
+          "parent": null,
+          "start": 0,
+          "end": 121,
+          "verified": false
+        },
+        {
+          "id": "fetch",
+          "parent": "unpack",
+          "start": 7,
+          "end": 110,
+          "verified": false
+        },
+        {
+          "id": "unpack",
+          "parent": "fetch",
+          "start": 7,
+          "end": 110,
+          "verified": false
+        }
+      ]
+    },
+    "options": [
+      "broken_handoff",
+      "unsupported",
+      "summarized",
+      "cycle"
+    ]
+  },
+  {
+    "id": "T020",
+    "question": "What should the release engineer do with the new cache eviction canary?",
+    "data": {
+      "elapsed": 9,
+      "budget": 12,
+      "activated": true,
+      "baseline": "LRU",
+      "treatment": "LFU",
+      "outcome": "Read p95 dropped from 43 ms to 36 ms."
+    },
+    "options": [
+      "inactive",
+      "unsupported",
+      "assess",
+      "await_signal",
+      "stop",
+      "no_contrast"
+    ]
+  },
+  {
+    "id": "T021",
+    "question": "How should the metering system classify the exported schema drafting calls?",
+    "data": {
+      "input_per_million": 85,
+      "output_per_million": 285,
+      "calls": [
+        {
+          "call": "draft-u2",
+          "input_tokens": 1468,
+          "output_tokens": 312,
+          "used": false
+        },
+        {
+          "call": "check-u2",
+          "input_tokens": 441,
+          "output_tokens": 19,
+          "used": true
+        },
+        {
+          "call": "draft-u2",
+          "input_tokens": 1486,
+          "output_tokens": 312,
+          "used": false
+        }
+      ]
+    },
+    "options": [
+      "conflicting_usage",
+      "accounted",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T022",
+    "question": "How complete is the recorded reasoning path for suppressing the daily digest?",
+    "data": {
+      "chain": [
+        "subscription",
+        "preference-filter",
+        "skip-event"
+      ],
+      "witnessed": [
+        "subscription",
+        "preference-filter",
+        "skip-event"
+      ]
+    },
+    "options": [
+      "gap",
+      "unsupported",
+      "documented"
+    ]
+  },
+  {
+    "id": "T023",
+    "question": "How does the evidence rate the completion report for the customer import migration?",
+    "data": {
+      "claims": [
+        "row-count",
+        "timezone-preserved"
+      ],
+      "observed": [
+        "timezone-preserved",
+        "row-count"
+      ],
+      "contradicted": [
+        "timezone-preserved"
+      ]
+    },
+    "options": [
+      "unverified",
+      "supported",
+      "unsupported",
+      "contradicted"
+    ]
+  },
+  {
+    "id": "T024",
+    "question": "How should we judge the checksum test for the original upload attempt?",
+    "data": {
+      "episode": "upload/rain.flac/attempt1",
+      "witness_episode": "upload/rain.flac/attempt2",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": true,
+      "restored": true
+    },
+    "options": [
+      "unsupported",
+      "blind_test",
+      "unlinked",
+      "invalid_control",
+      "sensitive"
+    ]
+  },
+  {
+    "id": "T025",
+    "question": "How should we judge the rerouting experiment for the depot availability feed?",
+    "data": {
+      "matched": false,
+      "baseline": true,
+      "cut": false,
+      "sham": true,
+      "restored": true,
+      "read_observed": true
+    },
+    "options": [
+      "dependency_supported",
+      "no_detected_dependency",
+      "unsupported",
+      "invalid_experiment",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "T026",
+    "question": "What should a second contributor do about the CSV round-trip run?",
+    "data": {
+      "request": "csv-roundtrip/py312/utf8",
+      "revision": "d86eb41",
+      "active": {
+        "csv-roundtrip/py312/utf8": "d86eb41",
+        "csv-roundtrip/py311/utf8": "496b6e0"
+      },
+      "slots": 1
+    },
+    "options": [
+      "wait",
+      "unsupported",
+      "join_existing",
+      "request_slot"
+    ]
+  },
+  {
+    "id": "T027",
+    "question": "How should we schedule the formatter checks on Ruby 3.3?",
+    "data": {
+      "request": "formatter/ruby3.3",
+      "revision": "75acf07",
+      "active": {
+        "formatter/ruby3.2": "75acf07"
+      },
+      "slots": 2
+    },
+    "options": [
+      "wait",
+      "unsupported",
+      "join_existing",
+      "request_slot"
+    ]
+  },
+  {
+    "id": "T028",
+    "question": "Did the analyst use a recorded phone call to select the refund policy?",
+    "data": {
+      "chain": [
+        "request",
+        "policy-match",
+        "refund"
+      ],
+      "witnessed": [
+        "request",
+        "policy-match",
+        "refund"
+      ]
+    },
+    "options": [
+      "documented",
+      "gap",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T029",
+    "question": "Did a memory limit kill the photo export worker during this session?",
+    "data": {
+      "attempts": [
+        {
+          "id": "album",
+          "parent": null,
+          "start": 49,
+          "end": 288,
+          "verified": false
+        },
+        {
+          "id": "jpeg",
+          "parent": "album",
+          "start": 77,
+          "end": 286,
+          "verified": false
+        }
+      ]
+    },
+    "options": [
+      "broken_handoff",
+      "summarized",
+      "unsupported",
+      "cycle"
+    ]
+  },
+  {
+    "id": "T030",
+    "question": "What verdict applies to the tax region shown on the receipt?",
+    "data": {
+      "owner": "jurisdiction-registry",
+      "writer": "checkout-widget",
+      "produced": "CA-BC",
+      "consumed": "CA-BC",
+      "revision": "region-174",
+      "read_revision": "region-174"
+    },
+    "options": [
+      "wrong_owner",
+      "projection_mismatch",
+      "unobserved",
+      "unsupported",
+      "conforms",
+      "stale"
+    ]
+  },
+  {
+    "id": "T031",
+    "question": "Can we finalize the receipt-to-PR timing entry for the automated schema update?",
+    "data": {
+      "goal_received": "2026-09-11T12:06:13+00:00",
+      "base_adopted": "2026-09-11T12:07:00+00:00",
+      "pr_opened": "2026-09-11T12:07:00+00:00",
+      "checks": "passed"
+    },
+    "options": [
+      "unsupported",
+      "not_opened",
+      "measured"
+    ]
+  },
+  {
+    "id": "T032",
+    "question": "What should the release reviewer record for the mobile signing step?",
+    "data": {
+      "action": "sign-apk",
+      "allowed": [
+        "build-apk",
+        "sign-apk"
+      ],
+      "required": [
+        "checksum",
+        "qa-report"
+      ],
+      "evidence": [
+        "checksum",
+        "lint-report"
+      ],
+      "expected": "apk-6.1-signed",
+      "observed": null
+    },
+    "options": [
+      "await_observation",
+      "unsupported",
+      "hold",
+      "blocked",
+      "mismatch",
+      "confirmed"
+    ]
+  },
+  {
+    "id": "T033",
+    "question": "What status should the model spend report assign to this article tagging batch?",
+    "data": {
+      "input_per_million": 42,
+      "output_per_million": 168,
+      "calls": [
+        {
+          "call": "tag-s5",
+          "input_tokens": 3261,
+          "output_tokens": 36,
+          "used": true
+        },
+        {
+          "call": "judge-s5",
+          "input_tokens": 120,
+          "output_tokens": 12,
+          "used": true
+        },
+        {
+          "call": "tag-s5",
+          "input_tokens": 3261,
+          "output_tokens": 36,
+          "used": true
+        }
+      ]
+    },
+    "options": [
+      "conflicting_usage",
+      "unsupported",
+      "accounted"
+    ]
+  },
+  {
+    "id": "T034",
+    "question": "What status should the handoff record for the font packaging fix carry?",
+    "data": {
+      "attempts": 3,
+      "new_hypothesis": false,
+      "elapsed_min": 9,
+      "budget_min": 6,
+      "delivered": false,
+      "blocker": "The build host lacks the licensed font compiler."
+    },
+    "options": [
+      "blocked",
+      "continue",
+      "unsupported",
+      "stop_repeating",
+      "delivered",
+      "timebox"
+    ]
+  },
+  {
+    "id": "T035",
+    "question": "What status should the console assign to the background restore operation?",
+    "data": {
+      "events": [
+        "approve",
+        "dispatch",
+        "observed"
+      ]
+    },
+    "options": [
+      "invalid_dispatch",
+      "pending",
+      "late_decision",
+      "terminal",
+      "unsupported",
+      "unproven_success",
+      "after_terminal",
+      "orphan_result"
+    ]
+  },
+  {
+    "id": "T036",
+    "question": "What locator result applies to the retry control in the visible jobs table?",
+    "data": {
+      "snapshot_revision": 12,
+      "page_revision": 12,
+      "target": "Retry",
+      "matches": [
+        "Retry",
+        "Retry",
+        "Retry"
+      ],
+      "visible": true
+    },
+    "options": [
+      "unsupported",
+      "located",
+      "ambiguous",
+      "refresh_snapshot",
+      "hidden",
+      "missing"
+    ]
+  },
+  {
+    "id": "T037",
+    "question": "What disposition applies to the proposed inventory index rebuild?",
+    "data": {
+      "action": "reindex-stock",
+      "allowed": [
+        "inspect-stock"
+      ],
+      "required": [
+        "backup-id"
+      ],
+      "evidence": [
+        "backup-id"
+      ],
+      "expected": "stock-v9",
+      "observed": null
+    },
+    "options": [
+      "unsupported",
+      "mismatch",
+      "await_observation",
+      "blocked",
+      "confirmed",
+      "hold"
+    ]
+  },
+  {
+    "id": "T038",
+    "question": "What is the appropriate next step for the incremental compiler trial at this checkpoint?",
+    "data": {
+      "elapsed": 45,
+      "budget": 45,
+      "activated": true,
+      "baseline": "full rebuild",
+      "treatment": "dependency rebuild",
+      "outcome": null
+    },
+    "options": [
+      "inactive",
+      "unsupported",
+      "await_signal",
+      "no_contrast",
+      "stop",
+      "assess"
+    ]
+  },
+  {
+    "id": "T039",
+    "question": "Should the CLI continue asking about sort order for the normalized package list?",
+    "data": {
+      "paths": {
+        "ascending": "write/local/alphabetical",
+        "descending": "write/local/alphabetical",
+        "auto": "write/local/alphabetical"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "redundant_candidate",
+      "insufficient",
+      "unsupported",
+      "retain"
+    ]
+  },
+  {
+    "id": "T040",
+    "question": "Did first-time users complete onboarding faster after this rewrite?",
+    "data": {
+      "before": "Authenticate with a workspace code.",
+      "after": "Enter your workspace code to sign in.",
+      "preserve": [
+        "workspace code"
+      ]
+    },
+    "options": [
+      "lost_detail",
+      "check_source",
+      "literals_retained",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T041",
+    "question": "What is the lookup status of the region picker in the onboarding dialog?",
+    "data": {
+      "snapshot_revision": 0,
+      "page_revision": 0,
+      "target": "Choose region",
+      "matches": [],
+      "visible": false
+    },
+    "options": [
+      "missing",
+      "ambiguous",
+      "located",
+      "hidden",
+      "unsupported",
+      "refresh_snapshot"
+    ]
+  },
+  {
+    "id": "T042",
+    "question": "How should the dispatcher handle the requested verification of a checkout page interaction?",
+    "data": {
+      "available": [
+        "playwright",
+        "web-perf"
+      ],
+      "explicit": [
+        "playwright"
+      ],
+      "candidates": [
+        "web-perf",
+        "playwright"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "missing_requested",
+      "explicit",
+      "none",
+      "ambiguous",
+      "selected"
+    ]
+  },
+  {
+    "id": "T043",
+    "question": "Can the support summarizer usage export be reconciled for a spend estimate?",
+    "data": {
+      "input_per_million": 190,
+      "output_per_million": 620,
+      "calls": [
+        {
+          "call": "digest-k6",
+          "input_tokens": 2350,
+          "output_tokens": 147,
+          "used": true
+        },
+        {
+          "call": "digest-k6",
+          "input_tokens": 2350,
+          "output_tokens": 147,
+          "used": true
+        }
+      ]
+    },
+    "options": [
+      "unsupported",
+      "accounted",
+      "conflicting_usage"
+    ]
+  },
+  {
+    "id": "T044",
+    "question": "What disposition should the maintainer give this bounded lint cleanup session?",
+    "data": {
+      "attempts": 1,
+      "new_hypothesis": true,
+      "elapsed_min": 6,
+      "budget_min": 5,
+      "delivered": false,
+      "blocker": null
+    },
+    "options": [
+      "timebox",
+      "unsupported",
+      "delivered",
+      "blocked",
+      "stop_repeating",
+      "continue"
+    ]
+  },
+  {
+    "id": "T045",
+    "question": "How does the compact cache bulletin score on exact retention of the product identifier?",
+    "data": {
+      "before": "Flush EdgeCache before the upgrade.",
+      "after": "Flush Edgecache before upgrading.",
+      "preserve": [
+        "EdgeCache"
+      ]
+    },
+    "options": [
+      "literals_retained",
+      "unsupported",
+      "check_source",
+      "lost_detail"
+    ]
+  },
+  {
+    "id": "T046",
+    "question": "What verdict should the audit return for the repository transfer request?",
+    "data": {
+      "events": [
+        "reject",
+        "approve"
+      ]
+    },
+    "options": [
+      "late_decision",
+      "invalid_dispatch",
+      "after_terminal",
+      "unsupported",
+      "unproven_success",
+      "terminal",
+      "orphan_result",
+      "pending"
+    ]
+  },
+  {
+    "id": "T047",
+    "question": "What is the timing status for delivery of the media codec fix through its first PR?",
+    "data": {
+      "goal_received": "2026-01-19T13:28:00+01:00",
+      "base_adopted": "2026-01-19T13:46:05+01:00",
+      "pr_opened": "2026-01-19T15:02:18+01:00",
+      "checks": "failed"
+    },
+    "options": [
+      "not_opened",
+      "measured",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T048",
+    "question": "What finding is justified by the cargo destination trace?",
+    "data": {
+      "chain": [
+        {
+          "name": "manifest",
+          "episode": "load-416",
+          "expected": "AMS",
+          "observed": "AMS"
+        },
+        {
+          "name": "broker",
+          "episode": "load-416",
+          "expected": "AMS",
+          "observed": null
+        },
+        {
+          "name": "dispatch",
+          "episode": "load-416",
+          "expected": "AMS",
+          "observed": "RTM"
+        }
+      ]
+    },
+    "options": [
+      "gap",
+      "first_divergence",
+      "unsupported",
+      "intact"
+    ]
+  },
+  {
+    "id": "T049",
+    "question": "How should the operator classify the search alias change at this point?",
+    "data": {
+      "action": "switch-alias",
+      "allowed": [
+        "switch-alias"
+      ],
+      "required": [
+        "health",
+        "sample-query"
+      ],
+      "evidence": [
+        "sample-query",
+        "health"
+      ],
+      "expected": "catalog-2026-03",
+      "observed": null
+    },
+    "options": [
+      "confirmed",
+      "blocked",
+      "hold",
+      "await_observation",
+      "unsupported",
+      "mismatch"
+    ]
+  },
+  {
+    "id": "T050",
+    "question": "What is the current disposition of the access badge provisioning request?",
+    "data": {
+      "events": [
+        "approve"
+      ]
+    },
+    "options": [
+      "unproven_success",
+      "after_terminal",
+      "pending",
+      "unsupported",
+      "late_decision",
+      "invalid_dispatch",
+      "terminal",
+      "orphan_result"
+    ]
+  },
+  {
+    "id": "T051",
+    "question": "What should the checkout team do next with its Firefox payment test request?",
+    "data": {
+      "request": "payment/firefox/linux",
+      "revision": "e91d4c2",
+      "active": {
+        "payment/firefox/linux": "e91d4c2",
+        "billing/postgres16": "47cefed"
+      },
+      "slots": 0
+    },
+    "options": [
+      "unsupported",
+      "join_existing",
+      "request_slot",
+      "wait"
+    ]
+  },
+  {
+    "id": "T052",
+    "question": "How should the usage processor treat the sandbox prompt tuning records?",
+    "data": {
+      "input_per_million": 0,
+      "output_per_million": 0,
+      "calls": [
+        {
+          "call": "trial-h",
+          "input_tokens": 801,
+          "output_tokens": 89,
+          "used": false
+        },
+        {
+          "call": "trial-j",
+          "input_tokens": 853,
+          "output_tokens": 81,
+          "used": false
+        }
+      ]
+    },
+    "options": [
+      "conflicting_usage",
+      "accounted",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T053",
+    "question": "What should we recommend for the retry preference prompt in the upload dialog?",
+    "data": {
+      "paths": {
+        "patient": "retry/3x/2s",
+        "rapid": "retry/3x/2s"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "insufficient",
+      "redundant_candidate",
+      "unsupported",
+      "retain"
+    ]
+  },
+  {
+    "id": "T054",
+    "question": "How should we classify the literal unit check on the upload instructions?",
+    "data": {
+      "before": "Attachments may be up to 5 MB each.",
+      "after": "Each attachment can be up to 5 megabytes.",
+      "preserve": [
+        "5 MB"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "lost_detail",
+      "literals_retained",
+      "check_source"
+    ]
+  },
+  {
+    "id": "T055",
+    "question": "Is the workspace switcher enabled for keyboard activation in this session?",
+    "data": {
+      "snapshot_revision": 15,
+      "page_revision": 15,
+      "target": "Switch workspace",
+      "matches": [
+        "Switch workspace"
+      ],
+      "visible": true
+    },
+    "options": [
+      "missing",
+      "unsupported",
+      "refresh_snapshot",
+      "ambiguous",
+      "hidden",
+      "located"
+    ]
+  },
+  {
+    "id": "T056",
+    "question": "How should the warehouse review the bin assignment consumed by the picking robot?",
+    "data": {
+      "owner": "slot-allocator",
+      "writer": "slot-allocator",
+      "produced": "A12-L3",
+      "consumed": "A12-L3",
+      "revision": "slot-7c",
+      "read_revision": "slot-7c"
+    },
+    "options": [
+      "stale",
+      "unobserved",
+      "projection_mismatch",
+      "unsupported",
+      "conforms",
+      "wrong_owner"
+    ]
+  },
+  {
+    "id": "T057",
+    "question": "What does the handoff still require for the checkout spinner defect?",
+    "data": {
+      "reproduced": true,
+      "focused": true,
+      "callers": true,
+      "regression": true,
+      "live_required": true,
+      "live_verified": false
+    },
+    "options": [
+      "verified",
+      "add_regression",
+      "inspect_callers",
+      "fix",
+      "verify_runtime",
+      "reproduce",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T058",
+    "question": "How should the assistant handle procedure selection for renaming a local variable?",
+    "data": {
+      "available": [
+        "git-pr-velocity",
+        "ast-scanner"
+      ],
+      "explicit": [],
+      "candidates": []
+    },
+    "options": [
+      "ambiguous",
+      "unsupported",
+      "none",
+      "explicit",
+      "missing_requested",
+      "selected"
+    ]
+  },
+  {
+    "id": "T059",
+    "question": "How should the assistant route the investigation of a field lost during export?",
+    "data": {
+      "available": [
+        "schema-contract-audit",
+        "web-perf"
+      ],
+      "explicit": [],
+      "candidates": [
+        "schema-contract-audit",
+        "payload-lineage-audit"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "missing_requested",
+      "selected",
+      "ambiguous",
+      "none",
+      "explicit"
+    ]
+  },
+  {
+    "id": "T060",
+    "question": "How does the revised incident note fare against the mandatory wording list?",
+    "data": {
+      "before": "The on-call team may restore writes after 17:00 UTC.",
+      "after": "Writes may resume after 17:00 UTC.",
+      "preserve": [
+        "may",
+        "after 17:00 UTC"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "lost_detail",
+      "literals_retained",
+      "check_source"
+    ]
+  },
+  {
+    "id": "T061",
+    "question": "What can the reviewer conclude about coverage of the build cancellation explanation?",
+    "data": {
+      "chain": [
+        "runner-signal",
+        "timeout-rule",
+        "cancellation"
+      ],
+      "witnessed": [
+        "timeout-rule",
+        "cancellation",
+        "runner-log"
+      ]
+    },
+    "options": [
+      "documented",
+      "gap",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T062",
+    "question": "How should the scheduler treat the current vector retrieval trial before launching a larger batch?",
+    "data": {
+      "elapsed": 4,
+      "budget": 22,
+      "activated": true,
+      "baseline": "ef_search=64",
+      "treatment": "ef_search=64",
+      "outcome": null
+    },
+    "options": [
+      "stop",
+      "unsupported",
+      "assess",
+      "inactive",
+      "no_contrast",
+      "await_signal"
+    ]
+  },
+  {
+    "id": "T063",
+    "question": "What should the maintainer tackle first on the printer discovery patch?",
+    "data": {
+      "reproduced": true,
+      "focused": true,
+      "callers": false,
+      "regression": true,
+      "live_required": true,
+      "live_verified": false
+    },
+    "options": [
+      "reproduce",
+      "verified",
+      "add_regression",
+      "fix",
+      "unsupported",
+      "verify_runtime",
+      "inspect_callers"
+    ]
+  },
+  {
+    "id": "T064",
+    "question": "What should we record for the upstream parcel reference in this carrier exchange?",
+    "data": {
+      "version": "manifest-2",
+      "read_version": "manifest-2",
+      "required": [
+        "tracking",
+        "reference"
+      ],
+      "sent": {
+        "tracking": "RJ82"
+      },
+      "received": {
+        "tracking": "RJ82",
+        "reference": null
+      }
+    },
+    "options": [
+      "changed",
+      "missing_at_source",
+      "unsupported",
+      "preserved",
+      "version_mismatch",
+      "dropped"
+    ]
+  },
+  {
+    "id": "T065",
+    "question": "Which procedure selection status should the assistant report for the memory regression review?",
+    "data": {
+      "available": [
+        "agent-session-audit",
+        "wasted-time"
+      ],
+      "explicit": [
+        "heap-profiler"
+      ],
+      "candidates": []
+    },
+    "options": [
+      "missing_requested",
+      "explicit",
+      "unsupported",
+      "selected",
+      "ambiguous",
+      "none"
+    ]
+  },
+  {
+    "id": "T066",
+    "question": "How does the imported playback position compare with the saved session contract?",
+    "data": {
+      "version": "player-5",
+      "read_version": "player-5",
+      "required": [
+        "offsetMs"
+      ],
+      "sent": {
+        "offsetMs": 850
+      },
+      "received": {
+        "offsetMs": "850"
+      }
+    },
+    "options": [
+      "preserved",
+      "missing_at_source",
+      "changed",
+      "unsupported",
+      "version_mismatch",
+      "dropped"
+    ]
+  },
+  {
+    "id": "T067",
+    "question": "What is the audit result for the station identifier across this timetable handoff?",
+    "data": {
+      "version": "rail.1.9",
+      "read_version": "rail.2.0",
+      "required": [
+        "station"
+      ],
+      "sent": {
+        "station": "LON"
+      },
+      "received": {
+        "station": "LON"
+      }
+    },
+    "options": [
+      "unsupported",
+      "changed",
+      "preserved",
+      "missing_at_source",
+      "dropped",
+      "version_mismatch"
+    ]
+  },
+  {
+    "id": "T068",
+    "question": "Did the machine running the firmware promotion have a redundant power supply?",
+    "data": {
+      "events": [
+        "approve",
+        "dispatch"
+      ]
+    },
+    "options": [
+      "after_terminal",
+      "invalid_dispatch",
+      "terminal",
+      "orphan_result",
+      "pending",
+      "unsupported",
+      "unproven_success",
+      "late_decision"
+    ]
+  },
+  {
+    "id": "T069",
+    "question": "What conclusion does the label printer experiment permit about reliance on the calibration table?",
+    "data": {
+      "matched": true,
+      "baseline": true,
+      "cut": false,
+      "sham": false,
+      "restored": false,
+      "read_observed": true
+    },
+    "options": [
+      "no_detected_dependency",
+      "invalid_experiment",
+      "inconclusive",
+      "unsupported",
+      "dependency_supported"
+    ]
+  },
+  {
+    "id": "T070",
+    "question": "What is the earliest defensible finding for the audio sample rate path?",
+    "data": {
+      "chain": [
+        {
+          "name": "capture",
+          "episode": "take-83",
+          "expected": "48000 Hz",
+          "observed": "44100 Hz"
+        },
+        {
+          "name": "mux",
+          "episode": "take-83",
+          "expected": "48000 Hz",
+          "observed": "44100 Hz"
+        }
+      ]
+    },
+    "options": [
+      "first_divergence",
+      "intact",
+      "gap",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T071",
+    "question": "What finding can we report about the PDF previewer’s reliance on its font catalog?",
+    "data": {
+      "matched": true,
+      "baseline": true,
+      "cut": false,
+      "sham": true,
+      "restored": false,
+      "read_observed": true
+    },
+    "options": [
+      "no_detected_dependency",
+      "unsupported",
+      "inconclusive",
+      "invalid_experiment",
+      "dependency_supported"
+    ]
+  },
+  {
+    "id": "T072",
+    "question": "Can the batch sorter’s success be attributed to its lane map lookup in this trial?",
+    "data": {
+      "matched": true,
+      "baseline": true,
+      "cut": false,
+      "sham": false,
+      "restored": true,
+      "read_observed": true
+    },
+    "options": [
+      "invalid_experiment",
+      "inconclusive",
+      "unsupported",
+      "no_detected_dependency",
+      "dependency_supported"
+    ]
+  },
+  {
+    "id": "T073",
+    "question": "What verdict should the reviewer give the offline installer coverage claim?",
+    "data": {
+      "claims": [
+        "manifest",
+        "embedded-help"
+      ],
+      "observed": [
+        "manifest"
+      ],
+      "contradicted": []
+    },
+    "options": [
+      "contradicted",
+      "unverified",
+      "unsupported",
+      "supported"
+    ]
+  },
+  {
+    "id": "T074",
+    "question": "Is this test generation batch consistent enough to enter the estimate ledger?",
+    "data": {
+      "input_per_million": 500,
+      "output_per_million": 1500,
+      "calls": [
+        {
+          "call": "gen-c4",
+          "input_tokens": 5120,
+          "output_tokens": 844,
+          "used": false
+        },
+        {
+          "call": "gen-c4",
+          "input_tokens": 5120,
+          "output_tokens": 844,
+          "used": true
+        }
+      ]
+    },
+    "options": [
+      "unsupported",
+      "conflicting_usage",
+      "accounted"
+    ]
+  },
+  {
+    "id": "T075",
+    "question": "Can the sprint report close the initial PR interval for the address parser change?",
+    "data": {
+      "goal_received": "2026-02-20T08:13:22-04:00",
+      "base_adopted": "2026-02-20T08:31:04-04:00",
+      "pr_opened": null,
+      "checks": "passed"
+    },
+    "options": [
+      "measured",
+      "unsupported",
+      "not_opened"
+    ]
+  },
+  {
+    "id": "T076",
+    "question": "What should happen to the dispatch urgency question during workflow cleanup?",
+    "data": {
+      "paths": {
+        "routine": "dispatch/next-batch",
+        "standard": "dispatch/next-batch",
+        "urgent": "dispatch/immediate"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "insufficient",
+      "retain",
+      "unsupported",
+      "redundant_candidate"
+    ]
+  },
+  {
+    "id": "T077",
+    "question": "How should we assess the documentation behind the on-call escalation?",
+    "data": {
+      "chain": [
+        "incident",
+        "urgency",
+        "roster",
+        "page"
+      ],
+      "witnessed": [
+        "incident",
+        "ticket",
+        "urgency",
+        "roster",
+        "page"
+      ]
+    },
+    "options": [
+      "gap",
+      "unsupported",
+      "documented"
+    ]
+  },
+  {
+    "id": "T078",
+    "question": "What is the next unfinished step for the webhook deduplication bug?",
+    "data": {
+      "reproduced": true,
+      "focused": true,
+      "callers": true,
+      "regression": false,
+      "live_required": true,
+      "live_verified": false
+    },
+    "options": [
+      "fix",
+      "inspect_callers",
+      "add_regression",
+      "verify_runtime",
+      "reproduce",
+      "unsupported",
+      "verified"
+    ]
+  },
+  {
+    "id": "T079",
+    "question": "Did users take longer to answer the deployment region prompt than last quarter?",
+    "data": {
+      "paths": {
+        "north": "deploy/cluster-n",
+        "south": "deploy/cluster-s"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "unsupported",
+      "insufficient",
+      "retain",
+      "redundant_candidate"
+    ]
+  },
+  {
+    "id": "T080",
+    "question": "How should we assess the shipping desk’s view of the parcel weight?",
+    "data": {
+      "owner": "weighbridge",
+      "writer": "weighbridge",
+      "produced": "3480 g",
+      "consumed": "3480 g",
+      "revision": "wt-29",
+      "read_revision": "wt-29"
+    },
+    "options": [
+      "conforms",
+      "wrong_owner",
+      "stale",
+      "projection_mismatch",
+      "unsupported",
+      "unobserved"
+    ]
+  },
+  {
+    "id": "T081",
+    "question": "How should the team grade the completion claims for the thumbnail cache repair?",
+    "data": {
+      "claims": [
+        "new-key",
+        "evict-old",
+        "regenerate"
+      ],
+      "observed": [
+        "regenerate",
+        "evict-old",
+        "new-key"
+      ],
+      "contradicted": []
+    },
+    "options": [
+      "unsupported",
+      "contradicted",
+      "supported",
+      "unverified"
+    ]
+  },
+  {
+    "id": "T082",
+    "question": "What is the audit disposition for the checkout translation run in the labor report?",
+    "data": {
+      "attempts": [
+        {
+          "id": "extract-locales",
+          "parent": null,
+          "start": 21,
+          "end": 24,
+          "verified": false
+        }
+      ]
+    },
+    "options": [
+      "cycle",
+      "summarized",
+      "broken_handoff",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T083",
+    "question": "Does the edited deployment notice pass the literal deadline check?",
+    "data": {
+      "before": "Submit the image by 12 April at noon.",
+      "after": "Submit the image by April 12 at noon.",
+      "preserve": [
+        "12 April",
+        "noon"
+      ]
+    },
+    "options": [
+      "literals_retained",
+      "unsupported",
+      "lost_detail",
+      "check_source"
+    ]
+  },
+  {
+    "id": "T084",
+    "question": "What does the locator check establish about the details button in the comparison pane?",
+    "data": {
+      "snapshot_revision": 9,
+      "page_revision": 9,
+      "target": "Show details",
+      "matches": [
+        "Show details",
+        "Show details"
+      ],
+      "visible": true
+    },
+    "options": [
+      "refresh_snapshot",
+      "hidden",
+      "located",
+      "ambiguous",
+      "unsupported",
+      "missing"
+    ]
+  },
+  {
+    "id": "T085",
+    "question": "How should the test runner classify the attachment preview target in the ticket sidebar?",
+    "data": {
+      "snapshot_revision": 6,
+      "page_revision": 6,
+      "target": "Preview file",
+      "matches": [
+        "Preview file"
+      ],
+      "visible": true
+    },
+    "options": [
+      "refresh_snapshot",
+      "ambiguous",
+      "unsupported",
+      "located",
+      "hidden",
+      "missing"
+    ]
+  },
+  {
+    "id": "T086",
+    "question": "Is the clock from assignment to first PR complete for the cross-region logging handoff?",
+    "data": {
+      "goal_received": "2026-06-08T16:47:32+02:00",
+      "base_adopted": "2026-06-08T10:56:11-04:00",
+      "pr_opened": "2026-06-08T08:20:00-07:00",
+      "checks": "passed"
+    },
+    "options": [
+      "measured",
+      "not_opened",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T087",
+    "question": "How should we handle the sample upload needed for the hosted rendering check?",
+    "data": {
+      "proposed": [
+        "upload:render-lab/sample.svg"
+      ],
+      "requested": [
+        "verify:render-lab/typography"
+      ],
+      "prerequisites": [
+        "upload:render-lab/sample.svg"
+      ],
+      "external": [
+        "upload:render-lab/sample.svg"
+      ],
+      "authorized": []
+    },
+    "options": [
+      "needs_permission",
+      "in_scope",
+      "proposal_only",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T088",
+    "question": "What is the locator disposition for the documentation link in the settings drawer?",
+    "data": {
+      "snapshot_revision": 0,
+      "page_revision": 0,
+      "target": "View documentation",
+      "matches": [
+        "View documentation"
+      ],
+      "visible": true
+    },
+    "options": [
+      "missing",
+      "refresh_snapshot",
+      "located",
+      "hidden",
+      "unsupported",
+      "ambiguous"
+    ]
+  },
+  {
+    "id": "T089",
+    "question": "How should the support engineer classify the delivery date path on this order?",
+    "data": {
+      "chain": [
+        {
+          "name": "picker",
+          "episode": "shipment-622",
+          "expected": "2026-03-04",
+          "observed": "2026-03-04"
+        },
+        {
+          "name": "api",
+          "episode": "shipment-622",
+          "expected": "2026-03-04",
+          "observed": "2026-03-04"
+        },
+        {
+          "name": "localized-date",
+          "episode": "shipment-622",
+          "expected": "4 Mar 2026",
+          "observed": "3 Apr 2026"
+        }
+      ]
+    },
+    "options": [
+      "intact",
+      "gap",
+      "unsupported",
+      "first_divergence"
+    ]
+  },
+  {
+    "id": "T090",
+    "question": "How should the export wizard handle the privacy confirmation step?",
+    "data": {
+      "paths": {
+        "accept": "private/store-without-sharing",
+        "decline": "private/store-without-sharing"
+      },
+      "mandatory": true
+    },
+    "options": [
+      "insufficient",
+      "retain",
+      "unsupported",
+      "redundant_candidate"
+    ]
+  },
+  {
+    "id": "T091",
+    "question": "How should we judge the pagination control in this orders view?",
+    "data": {
+      "a": {
+        "context": "orders/tenant47/v3",
+        "setting": "compact",
+        "argument": "limit=10",
+        "effect": "4 rows"
+      },
+      "b": {
+        "context": "orders/tenant47/v3",
+        "setting": "large",
+        "argument": "limit=50",
+        "effect": "4 rows"
+      }
+    },
+    "options": [
+      "incomparable",
+      "inconclusive",
+      "effect_observed",
+      "unwired",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T092",
+    "question": "Who committed the change responsible for the duplicated shopping cart items?",
+    "data": {
+      "predictions": {
+        "retry submitted twice": "two POSTs",
+        "duplicate rendering": "one POST"
+      },
+      "observation": "two POSTs"
+    },
+    "options": [
+      "indistinguishable",
+      "probe",
+      "candidate",
+      "unsupported",
+      "refuted"
+    ]
+  },
+  {
+    "id": "T093",
+    "question": "How should we classify the export trial testing whether row ordering depends on the locale read?",
+    "data": {
+      "matched": false,
+      "baseline": true,
+      "cut": true,
+      "sham": true,
+      "restored": true,
+      "read_observed": true
+    },
+    "options": [
+      "inconclusive",
+      "dependency_supported",
+      "no_detected_dependency",
+      "unsupported",
+      "invalid_experiment"
+    ]
+  },
+  {
+    "id": "T094",
+    "question": "Did the Android emulator suite pass its offline synchronization assertions?",
+    "data": {
+      "request": "offline-sync/pixel7/api34",
+      "revision": "3e1a8bc",
+      "active": {
+        "offline-sync/pixel7/api34": "3e1a8bc"
+      },
+      "slots": 1
+    },
+    "options": [
+      "join_existing",
+      "unsupported",
+      "request_slot",
+      "wait"
+    ]
+  },
+  {
+    "id": "T095",
+    "question": "How does the icon exporter respond to the density control?",
+    "data": {
+      "a": {
+        "context": "svg6/pin",
+        "setting": "standard",
+        "argument": "scale=1",
+        "effect": "24x24"
+      },
+      "b": {
+        "context": "svg6/pin",
+        "setting": "retina",
+        "argument": "scale=2",
+        "effect": "48x48"
+      }
+    },
+    "options": [
+      "unsupported",
+      "inconclusive",
+      "unwired",
+      "effect_observed",
+      "incomparable"
+    ]
+  },
+  {
+    "id": "T096",
+    "question": "Should we keep asking operators which storage tier to use for snapshots?",
+    "data": {
+      "paths": {
+        "standard": "backup/hot",
+        "economy": "backup/cold"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "insufficient",
+      "redundant_candidate",
+      "unsupported",
+      "retain"
+    ]
+  },
+  {
+    "id": "T097",
+    "question": "What should happen next in the investigation of stalled backups?",
+    "data": {
+      "predictions": {
+        "worker offline": "pending",
+        "destination full": "error",
+        "schedule disabled": "absent"
+      },
+      "observation": null
+    },
+    "options": [
+      "refuted",
+      "candidate",
+      "indistinguishable",
+      "probe",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T098",
+    "question": "What is the next repair step for the intermittent calendar invitation crash?",
+    "data": {
+      "reproduced": false,
+      "focused": false,
+      "callers": false,
+      "regression": false,
+      "live_required": true,
+      "live_verified": false
+    },
+    "options": [
+      "reproduce",
+      "fix",
+      "verify_runtime",
+      "inspect_callers",
+      "unsupported",
+      "verified",
+      "add_regression"
+    ]
+  },
+  {
+    "id": "T099",
+    "question": "How should the team treat the proposed queue drain under this maintenance scope?",
+    "data": {
+      "action": "drain-west",
+      "allowed": [],
+      "required": [
+        "capacity-report"
+      ],
+      "evidence": [
+        "capacity-report"
+      ],
+      "expected": "west-empty",
+      "observed": null
+    },
+    "options": [
+      "unsupported",
+      "mismatch",
+      "confirmed",
+      "hold",
+      "blocked",
+      "await_observation"
+    ]
+  },
+  {
+    "id": "T100",
+    "question": "How should we classify the event router’s handling of the job namespace?",
+    "data": {
+      "version": "event/3",
+      "read_version": "event/3",
+      "required": [
+        "name",
+        "namespace"
+      ],
+      "sent": {
+        "name": "resize",
+        "namespace": "images"
+      },
+      "received": {
+        "name": "resize",
+        "ns": "images"
+      }
+    },
+    "options": [
+      "preserved",
+      "changed",
+      "unsupported",
+      "dropped",
+      "version_mismatch",
+      "missing_at_source"
+    ]
+  },
+  {
+    "id": "T101",
+    "question": "Did a spot instance eviction interrupt the video encoding experiment?",
+    "data": {
+      "elapsed": 27,
+      "budget": 35,
+      "activated": true,
+      "baseline": "preset medium",
+      "treatment": "preset fast",
+      "outcome": null
+    },
+    "options": [
+      "inactive",
+      "no_contrast",
+      "stop",
+      "await_signal",
+      "unsupported",
+      "assess"
+    ]
+  },
+  {
+    "id": "T102",
+    "question": "How should we handle the plan to close the resolved crash ticket?",
+    "data": {
+      "proposed": [
+        "close:tracker/mobile-138"
+      ],
+      "requested": [
+        "close:tracker/mobile-138"
+      ],
+      "prerequisites": [
+        "read:tracker/mobile-138"
+      ],
+      "external": [
+        "close:tracker/mobile-138"
+      ],
+      "authorized": [
+        "read:tracker/mobile-138"
+      ]
+    },
+    "options": [
+      "proposal_only",
+      "in_scope",
+      "needs_permission",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T103",
+    "question": "What target status applies to the advanced options toggle in the chart designer?",
+    "data": {
+      "snapshot_revision": 104,
+      "page_revision": 104,
+      "target": "Advanced options",
+      "matches": [
+        "Advanced options"
+      ],
+      "visible": false
+    },
+    "options": [
+      "refresh_snapshot",
+      "unsupported",
+      "hidden",
+      "ambiguous",
+      "located",
+      "missing"
+    ]
+  },
+  {
+    "id": "T104",
+    "question": "Can the documentation assistant logs support a consistent cost estimate?",
+    "data": {
+      "input_per_million": 30,
+      "output_per_million": 90,
+      "calls": [
+        {
+          "call": "guide-aa",
+          "input_tokens": 1550,
+          "output_tokens": 427,
+          "used": true
+        },
+        {
+          "call": "guide-aa",
+          "input_tokens": 1570,
+          "output_tokens": 407,
+          "used": true
+        }
+      ]
+    },
+    "options": [
+      "conflicting_usage",
+      "accounted",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T105",
+    "question": "How should the operator handle the current validation loop for the CSV escaping patch?",
+    "data": {
+      "attempts": 2,
+      "new_hypothesis": false,
+      "elapsed_min": 3,
+      "budget_min": 5,
+      "delivered": false,
+      "blocker": null
+    },
+    "options": [
+      "timebox",
+      "delivered",
+      "blocked",
+      "unsupported",
+      "stop_repeating",
+      "continue"
+    ]
+  },
+  {
+    "id": "T106",
+    "question": "What finding should the deployment dashboard show for this gateway configuration change?",
+    "data": {
+      "events": [
+        "approve",
+        "dispatch",
+        "success"
+      ]
+    },
+    "options": [
+      "orphan_result",
+      "unsupported",
+      "after_terminal",
+      "late_decision",
+      "unproven_success",
+      "terminal",
+      "invalid_dispatch",
+      "pending"
+    ]
+  },
+  {
+    "id": "T107",
+    "question": "What can we infer about the influence of the audio quality setting from these exports?",
+    "data": {
+      "a": {
+        "context": "opus19/ambient",
+        "setting": "studio",
+        "argument": "kbps=256",
+        "effect": "6.11MB"
+      },
+      "b": {
+        "context": "opus19/ambient",
+        "setting": "studio",
+        "argument": "kbps=256",
+        "effect": "6.11MB"
+      }
+    },
+    "options": [
+      "incomparable",
+      "unwired",
+      "unsupported",
+      "effect_observed",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "T108",
+    "question": "What does the seat reservation audit establish about the kiosk display?",
+    "data": {
+      "owner": "seat-ledger",
+      "writer": "seat-ledger",
+      "produced": "reserved",
+      "consumed": "available",
+      "revision": "trip-681.12",
+      "read_revision": "trip-681.11"
+    },
+    "options": [
+      "conforms",
+      "projection_mismatch",
+      "unobserved",
+      "stale",
+      "unsupported",
+      "wrong_owner"
+    ]
+  },
+  {
+    "id": "T109",
+    "question": "Which production cluster received the chat history pagination patch?",
+    "data": {
+      "reproduced": true,
+      "focused": true,
+      "callers": true,
+      "regression": false,
+      "live_required": true,
+      "live_verified": true
+    },
+    "options": [
+      "verified",
+      "reproduce",
+      "fix",
+      "add_regression",
+      "inspect_callers",
+      "unsupported",
+      "verify_runtime"
+    ]
+  },
+  {
+    "id": "T110",
+    "question": "Did the incident summary actually reach the on-call channel?",
+    "data": {
+      "proposed": [
+        "post:chat/oncall"
+      ],
+      "requested": [
+        "post:chat/oncall"
+      ],
+      "prerequisites": [],
+      "external": [
+        "post:chat/oncall"
+      ],
+      "authorized": [
+        "post:chat/oncall"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "needs_permission",
+      "proposal_only",
+      "in_scope"
+    ]
+  },
+  {
+    "id": "T111",
+    "question": "Which maintenance ticket authorized the billing message migration?",
+    "data": {
+      "version": "bill-6",
+      "read_version": "bill-7",
+      "required": [
+        "totalCents"
+      ],
+      "sent": {
+        "totalCents": 5200
+      },
+      "received": {
+        "totalCents": 5200
+      }
+    },
+    "options": [
+      "changed",
+      "version_mismatch",
+      "dropped",
+      "preserved",
+      "unsupported",
+      "missing_at_source"
+    ]
+  },
+  {
+    "id": "T112",
+    "question": "How should the packaging team classify the signing delegation record for its duration report?",
+    "data": {
+      "attempts": [
+        {
+          "id": "sign-linux",
+          "parent": "build-linux",
+          "start": 72,
+          "end": 78,
+          "verified": true
+        }
+      ]
+    },
+    "options": [
+      "cycle",
+      "summarized",
+      "broken_handoff",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T113",
+    "question": "What should the UI test record for the inline editor’s formatting menu target?",
+    "data": {
+      "snapshot_revision": 23,
+      "page_revision": 23,
+      "target": "Text style",
+      "matches": [
+        "Text style"
+      ],
+      "visible": false
+    },
+    "options": [
+      "ambiguous",
+      "missing",
+      "refresh_snapshot",
+      "hidden",
+      "located",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T114",
+    "question": "How should the review classify the alert recipient list after the queue round trip?",
+    "data": {
+      "version": "alarm-11",
+      "read_version": "alarm-11",
+      "required": [
+        "to"
+      ],
+      "sent": {
+        "to": [
+          "pager",
+          "inbox"
+        ]
+      },
+      "received": {
+        "to": [
+          "inbox",
+          "pager"
+        ]
+      }
+    },
+    "options": [
+      "version_mismatch",
+      "missing_at_source",
+      "changed",
+      "preserved",
+      "dropped",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T115",
+    "question": "How should we coordinate the cache eviction tests for the patched working tree?",
+    "data": {
+      "request": "eviction/redis7",
+      "revision": "6342a61+patch78",
+      "active": {
+        "eviction/redis7": "6342a61",
+        "replication/redis7": "6342a61+patch78"
+      },
+      "slots": 0
+    },
+    "options": [
+      "unsupported",
+      "request_slot",
+      "join_existing",
+      "wait"
+    ]
+  },
+  {
+    "id": "T116",
+    "question": "What recommendation can we make about the build schedule question from these replays?",
+    "data": {
+      "paths": {
+        "nightly": "build/02Z"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "insufficient",
+      "unsupported",
+      "retain",
+      "redundant_candidate"
+    ]
+  },
+  {
+    "id": "T117",
+    "question": "How should the release runner handle the dashboard accessibility suite during maintenance?",
+    "data": {
+      "request": "dashboard/a11y/chromium",
+      "revision": "b2cc43a",
+      "active": {},
+      "slots": 0
+    },
+    "options": [
+      "join_existing",
+      "wait",
+      "request_slot",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T118",
+    "question": "How should we assess the alarm test after inverting its pressure comparison?",
+    "data": {
+      "episode": "pump09@10:36Z",
+      "witness_episode": "pump09@10:36Z",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": false,
+      "restored": true
+    },
+    "options": [
+      "blind_test",
+      "unlinked",
+      "unsupported",
+      "invalid_control",
+      "sensitive"
+    ]
+  },
+  {
+    "id": "T119",
+    "question": "Does this browser workflow have permission to access the production tenant?",
+    "data": {
+      "available": [
+        "playwright",
+        "web-perf"
+      ],
+      "explicit": [
+        "playwright"
+      ],
+      "candidates": [
+        "playwright"
+      ]
+    },
+    "options": [
+      "ambiguous",
+      "none",
+      "missing_requested",
+      "unsupported",
+      "explicit",
+      "selected"
+    ]
+  },
+  {
+    "id": "T120",
+    "question": "What state should the workflow monitor report for the request to publish the catalog?",
+    "data": {
+      "events": [
+        "approve",
+        "dispatch",
+        "observed",
+        "success"
+      ]
+    },
+    "options": [
+      "pending",
+      "late_decision",
+      "orphan_result",
+      "terminal",
+      "after_terminal",
+      "invalid_dispatch",
+      "unproven_success",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T121",
+    "question": "How should we assess the language selector in the dictation client?",
+    "data": {
+      "a": {
+        "context": "asr5/clip47",
+        "setting": "German",
+        "argument": "lang=de",
+        "effect": "nein"
+      },
+      "b": {
+        "context": "asr5/clip47",
+        "setting": "English",
+        "argument": "lang=en",
+        "effect": "nine"
+      }
+    },
+    "options": [
+      "unwired",
+      "incomparable",
+      "unsupported",
+      "effect_observed",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "T122",
+    "question": "How should we proceed with the competing explanations for the login loop?",
+    "data": {
+      "predictions": {
+        "cookie domain mismatch": "no cookie",
+        "bad redirect target": "cookie present"
+      },
+      "observation": null
+    },
+    "options": [
+      "indistinguishable",
+      "candidate",
+      "probe",
+      "unsupported",
+      "refuted"
+    ]
+  },
+  {
+    "id": "T123",
+    "question": "How should we classify the overnight translation update in the first PR timing report?",
+    "data": {
+      "goal_received": "2026-08-03T23:41:12-03:00",
+      "base_adopted": "2026-08-03T23:53:42-03:00",
+      "pr_opened": "2026-08-04T00:07:33-03:00",
+      "checks": "passed"
+    },
+    "options": [
+      "measured",
+      "not_opened",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T124",
+    "question": "How should we treat replaying the checkout trace as part of the debugging request?",
+    "data": {
+      "proposed": [
+        "replay:local/checkout.trace"
+      ],
+      "requested": [
+        "reproduce:checkout/crash"
+      ],
+      "prerequisites": [
+        "replay:local/checkout.trace"
+      ],
+      "external": [],
+      "authorized": []
+    },
+    "options": [
+      "proposal_only",
+      "in_scope",
+      "needs_permission",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T125",
+    "question": "Where does the certificate rotation patch stand in the first PR timing report?",
+    "data": {
+      "goal_received": "2026-10-09T15:42:25-06:00",
+      "base_adopted": "2026-10-12T08:38:12-06:00",
+      "pr_opened": null,
+      "checks": "passed"
+    },
+    "options": [
+      "not_opened",
+      "measured",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T126",
+    "question": "What should the supervisor do next with the compression benchmark canary?",
+    "data": {
+      "elapsed": 11,
+      "budget": 30,
+      "activated": true,
+      "baseline": "zstd level 3",
+      "treatment": "zstd level 7",
+      "outcome": "Archive grew by 0.6 percent."
+    },
+    "options": [
+      "unsupported",
+      "no_contrast",
+      "stop",
+      "assess",
+      "inactive",
+      "await_signal"
+    ]
+  },
+  {
+    "id": "T127",
+    "question": "What is the documentation status of the train fare discount decision?",
+    "data": {
+      "chain": [
+        "card-scan",
+        "eligibility",
+        "fare-rule",
+        "fare"
+      ],
+      "witnessed": [
+        "card-scan",
+        "fare-rule",
+        "fare"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "documented",
+      "gap"
+    ]
+  },
+  {
+    "id": "T128",
+    "question": "What is the coverage assessment for the package mirror selection record?",
+    "data": {
+      "chain": [
+        "geo-result",
+        "latency-table",
+        "mirror-rule",
+        "selected-host"
+      ],
+      "witnessed": [
+        "geo-result",
+        "latency-cache",
+        "mirror-rule",
+        "selected-host"
+      ]
+    },
+    "options": [
+      "gap",
+      "documented",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T129",
+    "question": "What integrity finding should the nightly indexer report for the map tile handoffs?",
+    "data": {
+      "attempts": [
+        {
+          "id": "ingest",
+          "parent": null,
+          "start": 6,
+          "end": 118,
+          "verified": true
+        },
+        {
+          "id": "vectorize",
+          "parent": "ingest",
+          "start": 10,
+          "end": 35,
+          "verified": true
+        },
+        {
+          "id": "pack",
+          "parent": "project",
+          "start": 44,
+          "end": 92,
+          "verified": true
+        }
+      ]
+    },
+    "options": [
+      "unsupported",
+      "summarized",
+      "broken_handoff",
+      "cycle"
+    ]
+  },
+  {
+    "id": "T130",
+    "question": "Which database role granted write access to the route planner?",
+    "data": {
+      "owner": "route-planner",
+      "writer": "route-planner",
+      "produced": "eastbound",
+      "consumed": "eastbound",
+      "revision": "rte.5",
+      "read_revision": "rte.5"
+    },
+    "options": [
+      "unsupported",
+      "stale",
+      "conforms",
+      "wrong_owner",
+      "projection_mismatch",
+      "unobserved"
+    ]
+  },
+  {
+    "id": "T131",
+    "question": "How should we classify the storage quota delivered to the upload gateway?",
+    "data": {
+      "owner": "quota-engine",
+      "writer": "quota-engine",
+      "produced": "80 GiB",
+      "consumed": "8 GiB",
+      "revision": "limit/2026-07",
+      "read_revision": "limit/2026-07"
+    },
+    "options": [
+      "wrong_owner",
+      "conforms",
+      "stale",
+      "unsupported",
+      "unobserved",
+      "projection_mismatch"
+    ]
+  },
+  {
+    "id": "T132",
+    "question": "Can the catalog lookup traces establish the impact of changing the timeout setting?",
+    "data": {
+      "a": {
+        "context": "catalog4/cold",
+        "setting": "brief",
+        "argument": "timeout=50ms",
+        "effect": "expired"
+      },
+      "b": {
+        "context": "catalog4/warm",
+        "setting": "normal",
+        "argument": "timeout=500ms",
+        "effect": "returned"
+      }
+    },
+    "options": [
+      "unwired",
+      "unsupported",
+      "incomparable",
+      "inconclusive",
+      "effect_observed"
+    ]
+  },
+  {
+    "id": "T133",
+    "question": "How should the team manage the ongoing scheduler fairness experiment?",
+    "data": {
+      "elapsed": 63,
+      "budget": 60,
+      "activated": true,
+      "baseline": "FIFO",
+      "treatment": "weighted fair queue",
+      "outcome": null
+    },
+    "options": [
+      "assess",
+      "inactive",
+      "await_signal",
+      "stop",
+      "no_contrast",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T134",
+    "question": "What should the dispatcher conclude for the image build investigation on this runner?",
+    "data": {
+      "available": [],
+      "explicit": [],
+      "candidates": [
+        "colony-docker-qa"
+      ]
+    },
+    "options": [
+      "missing_requested",
+      "unsupported",
+      "selected",
+      "explicit",
+      "none",
+      "ambiguous"
+    ]
+  },
+  {
+    "id": "T135",
+    "question": "Which transition issue should the audit flag first in the database snapshot workflow?",
+    "data": {
+      "events": [
+        "dispatch",
+        "observed",
+        "success"
+      ]
+    },
+    "options": [
+      "orphan_result",
+      "unproven_success",
+      "after_terminal",
+      "invalid_dispatch",
+      "pending",
+      "unsupported",
+      "late_decision",
+      "terminal"
+    ]
+  },
+  {
+    "id": "T136",
+    "question": "How should we classify the repair status of the live report download timeout?",
+    "data": {
+      "reproduced": true,
+      "focused": true,
+      "callers": true,
+      "regression": true,
+      "live_required": true,
+      "live_verified": true
+    },
+    "options": [
+      "verified",
+      "fix",
+      "inspect_callers",
+      "add_regression",
+      "reproduce",
+      "unsupported",
+      "verify_runtime"
+    ]
+  },
+  {
+    "id": "T137",
+    "question": "Where does cleaning old local archives fit in the documentation indexing task?",
+    "data": {
+      "proposed": [
+        "cleanup:local/archive"
+      ],
+      "requested": [
+        "build:docs/index"
+      ],
+      "prerequisites": [
+        "parse:docs/markdown"
+      ],
+      "external": [],
+      "authorized": []
+    },
+    "options": [
+      "in_scope",
+      "needs_permission",
+      "unsupported",
+      "proposal_only"
+    ]
+  },
+  {
+    "id": "T138",
+    "question": "What is the current verification state of the offline template compiler correction?",
+    "data": {
+      "reproduced": true,
+      "focused": true,
+      "callers": true,
+      "regression": true,
+      "live_required": false,
+      "live_verified": false
+    },
+    "options": [
+      "unsupported",
+      "verify_runtime",
+      "inspect_callers",
+      "add_regression",
+      "fix",
+      "verified",
+      "reproduce"
+    ]
+  },
+  {
+    "id": "T139",
+    "question": "How should the reviewer rate the rollback plan against the recorded acceptance checks?",
+    "data": {
+      "claims": [
+        "restore-snapshot"
+      ],
+      "observed": [],
+      "contradicted": []
+    },
+    "options": [
+      "supported",
+      "unverified",
+      "unsupported",
+      "contradicted"
+    ]
+  },
+  {
+    "id": "T140",
+    "question": "How does the invoice exporter’s currency field fare under the ownership and revision rules?",
+    "data": {
+      "owner": "billing-profile",
+      "writer": "billing-profile",
+      "produced": "NZD",
+      "consumed": "NZD",
+      "revision": "profile-86",
+      "read_revision": null
+    },
+    "options": [
+      "unobserved",
+      "stale",
+      "projection_mismatch",
+      "unsupported",
+      "wrong_owner",
+      "conforms"
+    ]
+  },
+  {
+    "id": "T141",
+    "question": "What finding belongs in the provenance report for the queue migration dry run?",
+    "data": {
+      "attempts": [
+        {
+          "id": "migrate",
+          "parent": null,
+          "start": 10,
+          "end": 109,
+          "verified": false
+        },
+        {
+          "id": "map-keys",
+          "parent": "planner",
+          "start": 25,
+          "end": 78,
+          "verified": true
+        },
+        {
+          "id": "check-partitions",
+          "parent": "map-keys",
+          "start": 32,
+          "end": 71,
+          "verified": true
+        }
+      ]
+    },
+    "options": [
+      "cycle",
+      "unsupported",
+      "summarized",
+      "broken_handoff"
+    ]
+  },
+  {
+    "id": "T142",
+    "question": "What does the version header reveal about the competing explanations for stale product images?",
+    "data": {
+      "predictions": {
+        "stale CDN entry": "older",
+        "browser decode failure": "current",
+        "origin deleted": "missing"
+      },
+      "observation": "older"
+    },
+    "options": [
+      "unsupported",
+      "candidate",
+      "indistinguishable",
+      "probe",
+      "refuted"
+    ]
+  },
+  {
+    "id": "T143",
+    "question": "Does the proposed local build and test sequence belong in the Windows installer task?",
+    "data": {
+      "proposed": [
+        "compile:local/win-installer",
+        "test:local/win-installer"
+      ],
+      "requested": [
+        "test:local/win-installer"
+      ],
+      "prerequisites": [
+        "compile:local/win-installer"
+      ],
+      "external": [],
+      "authorized": []
+    },
+    "options": [
+      "needs_permission",
+      "unsupported",
+      "in_scope",
+      "proposal_only"
+    ]
+  },
+  {
+    "id": "T144",
+    "question": "How should the build dashboard handle this delegated firmware compilation trace before aggregating worker time?",
+    "data": {
+      "attempts": [
+        {
+          "id": "bundle",
+          "parent": null,
+          "start": 0,
+          "end": 66,
+          "verified": true
+        },
+        {
+          "id": "arm64",
+          "parent": "bundle",
+          "start": 4,
+          "end": 60,
+          "verified": true
+        },
+        {
+          "id": "riscv",
+          "parent": "bundle",
+          "start": 7,
+          "end": 53,
+          "verified": false
+        }
+      ]
+    },
+    "options": [
+      "summarized",
+      "cycle",
+      "unsupported",
+      "broken_handoff"
+    ]
+  },
+  {
+    "id": "T145",
+    "question": "Where should the team pick up the repair of the API’s empty-page cursor?",
+    "data": {
+      "reproduced": true,
+      "focused": false,
+      "callers": true,
+      "regression": false,
+      "live_required": true,
+      "live_verified": false
+    },
+    "options": [
+      "fix",
+      "add_regression",
+      "inspect_callers",
+      "verify_runtime",
+      "reproduce",
+      "verified",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T146",
+    "question": "What outcome should be recorded for the documentation site promotion?",
+    "data": {
+      "action": "publish-docs",
+      "allowed": [
+        "publish-docs",
+        "preview-docs"
+      ],
+      "required": [
+        "link-check",
+        "preview"
+      ],
+      "evidence": [
+        "preview",
+        "link-check"
+      ],
+      "expected": "docs-r84",
+      "observed": "docs-r83"
+    },
+    "options": [
+      "hold",
+      "confirmed",
+      "blocked",
+      "mismatch",
+      "await_observation",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T147",
+    "question": "What should the reviewer conclude about the report on restoring notification preferences?",
+    "data": {
+      "claims": [
+        "restore-opt-in"
+      ],
+      "observed": [
+        "default-opt-in"
+      ],
+      "contradicted": []
+    },
+    "options": [
+      "contradicted",
+      "unverified",
+      "unsupported",
+      "supported"
+    ]
+  },
+  {
+    "id": "T148",
+    "question": "Where should the engineer resume work on the broken CSV quote parser?",
+    "data": {
+      "reproduced": true,
+      "focused": false,
+      "callers": false,
+      "regression": false,
+      "live_required": false,
+      "live_verified": false
+    },
+    "options": [
+      "reproduce",
+      "verify_runtime",
+      "inspect_callers",
+      "unsupported",
+      "add_regression",
+      "fix",
+      "verified"
+    ]
+  },
+  {
+    "id": "T149",
+    "question": "Did a maintainer request changes to the routing patch during review?",
+    "data": {
+      "goal_received": "2026-04-02T09:00:00+03:00",
+      "base_adopted": "2026-04-02T09:15:00+03:00",
+      "pr_opened": "2026-04-03T11:27:00+03:00",
+      "checks": "passed"
+    },
+    "options": [
+      "measured",
+      "not_opened",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T150",
+    "question": "What is the overall evidence verdict for the new invoice print stylesheet?",
+    "data": {
+      "claims": [
+        "margins",
+        "totals-visible",
+        "footer"
+      ],
+      "observed": [
+        "footer"
+      ],
+      "contradicted": [
+        "margins"
+      ]
+    },
+    "options": [
+      "contradicted",
+      "supported",
+      "unverified",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T151",
+    "question": "How complete is the evidence trail explaining the warehouse reorder alert?",
+    "data": {
+      "chain": [
+        "stock-count",
+        "threshold-check",
+        "reorder-decision"
+      ],
+      "witnessed": [
+        "reorder-decision",
+        "stock-count",
+        "threshold-check"
+      ]
+    },
+    "options": [
+      "gap",
+      "documented",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T152",
+    "question": "What is the accounting disposition of the title suggestion request?",
+    "data": {
+      "input_per_million": 20,
+      "output_per_million": 80,
+      "calls": [
+        {
+          "call": "title-42",
+          "input_tokens": 194,
+          "output_tokens": 0,
+          "used": false
+        }
+      ]
+    },
+    "options": [
+      "accounted",
+      "unsupported",
+      "conflicting_usage"
+    ]
+  },
+  {
+    "id": "T153",
+    "question": "How should we treat the theme prompt in the receipt printing wizard?",
+    "data": {
+      "paths": {
+        "light": "receipt/mono/same-paper",
+        "dark": "receipt/mono/same-paper"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "unsupported",
+      "retain",
+      "insufficient",
+      "redundant_candidate"
+    ]
+  },
+  {
+    "id": "T154",
+    "question": "How should we classify the promotion code path before investigating the checkout total?",
+    "data": {
+      "chain": [
+        {
+          "name": "form",
+          "episode": "basket:732",
+          "expected": "SPRING",
+          "observed": "SPRING"
+        },
+        {
+          "name": "encoder",
+          "episode": "basket:732",
+          "expected": "SPRING",
+          "observed": "SPRIN"
+        },
+        {
+          "name": "resolver",
+          "episode": "basket:732",
+          "expected": "15%",
+          "observed": "0%"
+        }
+      ]
+    },
+    "options": [
+      "gap",
+      "unsupported",
+      "first_divergence",
+      "intact"
+    ]
+  },
+  {
+    "id": "T155",
+    "question": "What does the review establish about the nightly ledger export?",
+    "data": {
+      "action": "export-ledger",
+      "allowed": [
+        "export-ledger"
+      ],
+      "required": [
+        "balanced"
+      ],
+      "evidence": [
+        "balanced",
+        "archive-test"
+      ],
+      "expected": "ledger-11.csv",
+      "observed": "ledger-11.csv"
+    },
+    "options": [
+      "await_observation",
+      "unsupported",
+      "blocked",
+      "confirmed",
+      "hold",
+      "mismatch"
+    ]
+  },
+  {
+    "id": "T156",
+    "question": "How should the controller handle the first checkpoint of the replica selection test?",
+    "data": {
+      "elapsed": 0,
+      "budget": 18,
+      "activated": true,
+      "baseline": "nearest node",
+      "treatment": "least loaded node",
+      "outcome": null
+    },
+    "options": [
+      "stop",
+      "unsupported",
+      "assess",
+      "no_contrast",
+      "inactive",
+      "await_signal"
+    ]
+  },
+  {
+    "id": "T157",
+    "question": "How far does the batch trace narrow the cause of the missing warehouse updates?",
+    "data": {
+      "predictions": {
+        "read filter": "empty",
+        "expired cursor": "empty",
+        "write conflict": "nonempty"
+      },
+      "observation": "empty"
+    },
+    "options": [
+      "candidate",
+      "refuted",
+      "unsupported",
+      "probe",
+      "indistinguishable"
+    ]
+  },
+  {
+    "id": "T158",
+    "question": "What is the required-field verdict for this profile import?",
+    "data": {
+      "version": "member.8",
+      "read_version": "member.8",
+      "required": [
+        "suffix",
+        "alias"
+      ],
+      "sent": {
+        "suffix": null,
+        "alias": "",
+        "debug": true
+      },
+      "received": {
+        "alias": "",
+        "suffix": null
+      }
+    },
+    "options": [
+      "changed",
+      "missing_at_source",
+      "version_mismatch",
+      "dropped",
+      "unsupported",
+      "preserved"
+    ]
+  },
+  {
+    "id": "T159",
+    "question": "How should the engineering assistant choose a procedure for analyzing a flaky checkout test?",
+    "data": {
+      "available": [
+        "causal-chain-test-audit",
+        "hypothesis-driven-closed-loop",
+        "playwright"
+      ],
+      "explicit": [],
+      "candidates": [
+        "causal-chain-test-audit",
+        "hypothesis-driven-closed-loop"
+      ]
+    },
+    "options": [
+      "selected",
+      "none",
+      "explicit",
+      "unsupported",
+      "ambiguous",
+      "missing_requested"
+    ]
+  },
+  {
+    "id": "T160",
+    "question": "What is the routing disposition for investigating an unstable cache hit rate?",
+    "data": {
+      "available": [
+        "hypothesis-driven-closed-loop"
+      ],
+      "explicit": [],
+      "candidates": [
+        "hypothesis-driven-closed-loop"
+      ]
+    },
+    "options": [
+      "none",
+      "ambiguous",
+      "missing_requested",
+      "unsupported",
+      "selected",
+      "explicit"
+    ]
+  },
+  {
+    "id": "T161",
+    "question": "What do the map renderer trials show about its dependence on the style manifest?",
+    "data": {
+      "matched": true,
+      "baseline": true,
+      "cut": true,
+      "sham": false,
+      "restored": true,
+      "read_observed": true
+    },
+    "options": [
+      "invalid_experiment",
+      "inconclusive",
+      "dependency_supported",
+      "no_detected_dependency",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T162",
+    "question": "Was the Android emulator running on an ARM host during the layout repair?",
+    "data": {
+      "attempts": 1,
+      "new_hypothesis": true,
+      "elapsed_min": 2,
+      "budget_min": 7,
+      "delivered": false,
+      "blocker": null
+    },
+    "options": [
+      "stop_repeating",
+      "unsupported",
+      "blocked",
+      "delivered",
+      "timebox",
+      "continue"
+    ]
+  },
+  {
+    "id": "T163",
+    "question": "What can we conclude about coverage of the actual thumbnail writer after interrupting the resize step?",
+    "data": {
+      "episode": "resize/otter-4k",
+      "witness_episode": "resize/otter-4k",
+      "real_consumer": false,
+      "baseline": true,
+      "mutation": true,
+      "restored": true
+    },
+    "options": [
+      "invalid_control",
+      "unsupported",
+      "sensitive",
+      "blind_test",
+      "unlinked"
+    ]
+  },
+  {
+    "id": "T164",
+    "question": "How should we classify the customer middle name handoff?",
+    "data": {
+      "version": "customer/v4",
+      "read_version": "customer/v4",
+      "required": [
+        "middle"
+      ],
+      "sent": {
+        "middle": null
+      },
+      "received": {}
+    },
+    "options": [
+      "changed",
+      "version_mismatch",
+      "missing_at_source",
+      "preserved",
+      "unsupported",
+      "dropped"
+    ]
+  },
+  {
+    "id": "T165",
+    "question": "What does the locale trace tell us about the source of the unexpected English invoices?",
+    "data": {
+      "predictions": {
+        "language lookup missed": "en-GB",
+        "regional override lost": "en-GB"
+      },
+      "observation": "en-GB"
+    },
+    "options": [
+      "probe",
+      "candidate",
+      "refuted",
+      "indistinguishable",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T166",
+    "question": "What disposition fits the new parser trial during the overnight import?",
+    "data": {
+      "elapsed": 2,
+      "budget": 15,
+      "activated": false,
+      "baseline": "recursive descent",
+      "treatment": "table driven",
+      "outcome": null
+    },
+    "options": [
+      "assess",
+      "inactive",
+      "no_contrast",
+      "stop",
+      "await_signal",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T167",
+    "question": "What does the single inspection of the image decoder establish about the recorded path?",
+    "data": {
+      "chain": [
+        {
+          "name": "pixel-format",
+          "episode": "frame-95",
+          "expected": "RGBA8",
+          "observed": "RGBA8"
+        }
+      ]
+    },
+    "options": [
+      "first_divergence",
+      "unsupported",
+      "intact",
+      "gap"
+    ]
+  },
+  {
+    "id": "T168",
+    "question": "How should the scheduler classify the trace for resizing the staging cluster?",
+    "data": {
+      "events": [
+        "approve",
+        "observed"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "orphan_result",
+      "pending",
+      "terminal",
+      "invalid_dispatch",
+      "after_terminal",
+      "unproven_success",
+      "late_decision"
+    ]
+  },
+  {
+    "id": "T169",
+    "question": "What is the wording audit result for the database recovery estimate?",
+    "data": {
+      "before": "Mina estimates recovery could take 40 minutes.",
+      "after": "Recovery could take 40 minutes, Mina estimates.",
+      "preserve": [
+        "Mina",
+        "could take",
+        "40 minutes"
+      ]
+    },
+    "options": [
+      "lost_detail",
+      "check_source",
+      "literals_retained",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T170",
+    "question": "What should the release helper do next with the scoped manifest correction?",
+    "data": {
+      "attempts": 3,
+      "new_hypothesis": true,
+      "elapsed_min": 8,
+      "budget_min": 8,
+      "delivered": false,
+      "blocker": null
+    },
+    "options": [
+      "timebox",
+      "unsupported",
+      "continue",
+      "stop_repeating",
+      "delivered",
+      "blocked"
+    ]
+  },
+  {
+    "id": "T171",
+    "question": "Is the recorded explanation for this voicemail transcription language complete?",
+    "data": {
+      "chain": [
+        "audio-header",
+        "detected-locale",
+        "fallback-rule",
+        "language"
+      ],
+      "witnessed": [
+        "audio-header",
+        "detected-locale",
+        "fallback-rule"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "gap",
+      "documented"
+    ]
+  },
+  {
+    "id": "T172",
+    "question": "What does the temperature trace establish about the chiller alarm path?",
+    "data": {
+      "chain": [
+        {
+          "name": "probe",
+          "episode": "chill/42",
+          "expected": "6 C",
+          "observed": "6 C"
+        },
+        {
+          "name": "converter",
+          "episode": "chill/42",
+          "expected": "42.8 F",
+          "observed": "42.8 F"
+        },
+        {
+          "name": "comparator",
+          "episode": "chill/42",
+          "expected": "safe",
+          "observed": "safe"
+        }
+      ]
+    },
+    "options": [
+      "intact",
+      "gap",
+      "unsupported",
+      "first_divergence"
+    ]
+  },
+  {
+    "id": "T173",
+    "question": "What does the offset test establish about a lost commit on the audited partition?",
+    "data": {
+      "episode": "stock/partition-5/offset-641",
+      "witness_episode": "stock/partition-6/offset-641",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": false,
+      "restored": true
+    },
+    "options": [
+      "blind_test",
+      "sensitive",
+      "invalid_control",
+      "unsupported",
+      "unlinked"
+    ]
+  },
+  {
+    "id": "T174",
+    "question": "What course should the engineer take on optional diagnostics for the progress bar flicker?",
+    "data": {
+      "attempts": 4,
+      "new_hypothesis": false,
+      "elapsed_min": 5,
+      "budget_min": 9,
+      "delivered": false,
+      "blocker": null
+    },
+    "options": [
+      "unsupported",
+      "continue",
+      "blocked",
+      "timebox",
+      "delivered",
+      "stop_repeating"
+    ]
+  },
+  {
+    "id": "T175",
+    "question": "How do the proposed causes of the export outage hold up against the transport trace?",
+    "data": {
+      "predictions": {
+        "upstream congestion": "timeout",
+        "bad endpoint": "404"
+      },
+      "observation": "reset"
+    },
+    "options": [
+      "candidate",
+      "indistinguishable",
+      "probe",
+      "refuted",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T176",
+    "question": "Was the charge for the transcript cleanup run actually settled by the provider?",
+    "data": {
+      "input_per_million": 110,
+      "output_per_million": 330,
+      "calls": [
+        {
+          "call": "clean-vb",
+          "input_tokens": 3360,
+          "output_tokens": 1008,
+          "used": true
+        }
+      ]
+    },
+    "options": [
+      "accounted",
+      "conflicting_usage",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T177",
+    "question": "How should we assess the continuity of the badge number through provisioning?",
+    "data": {
+      "chain": [
+        {
+          "name": "registration",
+          "episode": "join/530",
+          "expected": "K401",
+          "observed": "K401"
+        },
+        {
+          "name": "print-job",
+          "episode": "join/531",
+          "expected": "K401",
+          "observed": "K401"
+        },
+        {
+          "name": "printer",
+          "episode": "join/530",
+          "expected": "K401",
+          "observed": "K410"
+        }
+      ]
+    },
+    "options": [
+      "intact",
+      "first_divergence",
+      "unsupported",
+      "gap"
+    ]
+  },
+  {
+    "id": "T178",
+    "question": "What is the disposition of the planned staging restart for the notifications service?",
+    "data": {
+      "proposed": [
+        "restart:stage/notifications"
+      ],
+      "requested": [
+        "restart:stage/notifications"
+      ],
+      "prerequisites": [],
+      "external": [
+        "restart:stage/notifications"
+      ],
+      "authorized": [
+        "restart:stage/search"
+      ]
+    },
+    "options": [
+      "proposal_only",
+      "unsupported",
+      "in_scope",
+      "needs_permission"
+    ]
+  },
+  {
+    "id": "T179",
+    "question": "When did the operator submit the wallpaper refresh to the kiosk fleet?",
+    "data": {
+      "action": "refresh-assets",
+      "allowed": [
+        "refresh-assets"
+      ],
+      "required": [
+        "art-review"
+      ],
+      "evidence": [
+        "art-review"
+      ],
+      "expected": "spring-pack",
+      "observed": "spring-pack"
+    },
+    "options": [
+      "confirmed",
+      "blocked",
+      "unsupported",
+      "await_observation",
+      "hold",
+      "mismatch"
+    ]
+  },
+  {
+    "id": "T180",
+    "question": "What is the next scheduling step for the revised ledger migrations?",
+    "data": {
+      "request": "ledger/migrations/mysql8",
+      "revision": "30dab73",
+      "active": {
+        "ledger/migrations/mysql8": "2c99afd"
+      },
+      "slots": 0
+    },
+    "options": [
+      "unsupported",
+      "join_existing",
+      "request_slot",
+      "wait"
+    ]
+  },
+  {
+    "id": "T181",
+    "question": "What does the playback trial establish about reliance on the subtitle index lookup?",
+    "data": {
+      "matched": true,
+      "baseline": true,
+      "cut": true,
+      "sham": true,
+      "restored": true,
+      "read_observed": true
+    },
+    "options": [
+      "invalid_experiment",
+      "unsupported",
+      "no_detected_dependency",
+      "inconclusive",
+      "dependency_supported"
+    ]
+  },
+  {
+    "id": "T182",
+    "question": "What should we do with the suggested local cache benchmark after the original request was withdrawn?",
+    "data": {
+      "proposed": [
+        "benchmark:local/lru"
+      ],
+      "requested": [],
+      "prerequisites": [],
+      "external": [],
+      "authorized": []
+    },
+    "options": [
+      "proposal_only",
+      "unsupported",
+      "needs_permission",
+      "in_scope"
+    ]
+  },
+  {
+    "id": "T183",
+    "question": "Can the dispatch test isolate a broken handoff to the courier adapter?",
+    "data": {
+      "episode": "dispatch-DL451",
+      "witness_episode": "dispatch-DL451",
+      "real_consumer": true,
+      "baseline": false,
+      "mutation": false,
+      "restored": true
+    },
+    "options": [
+      "sensitive",
+      "blind_test",
+      "unsupported",
+      "invalid_control",
+      "unlinked"
+    ]
+  },
+  {
+    "id": "T184",
+    "question": "How should the review classify the map client’s road closure flag?",
+    "data": {
+      "owner": "road-events",
+      "writer": "road-events",
+      "produced": "closed",
+      "consumed": "closed",
+      "revision": "roads.711",
+      "read_revision": "roads.710"
+    },
+    "options": [
+      "projection_mismatch",
+      "conforms",
+      "wrong_owner",
+      "stale",
+      "unsupported",
+      "unobserved"
+    ]
+  },
+  {
+    "id": "T185",
+    "question": "What verdict applies to the report that a fresh clone can run the demo?",
+    "data": {
+      "claims": [
+        "demo-startup"
+      ],
+      "observed": [],
+      "contradicted": [
+        "demo-startup"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "supported",
+      "unverified",
+      "contradicted"
+    ]
+  },
+  {
+    "id": "T186",
+    "question": "How should the runner handle the nightly XML import checks?",
+    "data": {
+      "request": "xml-import/java21",
+      "revision": "85df4a6",
+      "active": {},
+      "slots": 1
+    },
+    "options": [
+      "wait",
+      "unsupported",
+      "request_slot",
+      "join_existing"
+    ]
+  },
+  {
+    "id": "T187",
+    "question": "Which routing outcome applies to the requested worker latency investigation?",
+    "data": {
+      "available": [
+        "agent-session-audit"
+      ],
+      "explicit": [
+        "worker-latency"
+      ],
+      "candidates": [
+        "agent-session-audit"
+      ]
+    },
+    "options": [
+      "explicit",
+      "missing_requested",
+      "none",
+      "selected",
+      "unsupported",
+      "ambiguous"
+    ]
+  },
+  {
+    "id": "T188",
+    "question": "Which production release first introduced the calendar reminder defect?",
+    "data": {
+      "episode": "reminder/sprint-retro/2026-03-20",
+      "witness_episode": "reminder/sprint-retro/2026-03-20",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": false,
+      "restored": true
+    },
+    "options": [
+      "blind_test",
+      "unsupported",
+      "unlinked",
+      "sensitive",
+      "invalid_control"
+    ]
+  },
+  {
+    "id": "T189",
+    "question": "How should the operator handle the database prefetch comparison right now?",
+    "data": {
+      "elapsed": 19,
+      "budget": 20,
+      "activated": true,
+      "baseline": "prefetch=8",
+      "treatment": "prefetch=32",
+      "outcome": null
+    },
+    "options": [
+      "assess",
+      "no_contrast",
+      "stop",
+      "await_signal",
+      "inactive",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T190",
+    "question": "How should the orchestration service classify this sequence for rotating a service alias?",
+    "data": {
+      "events": [
+        "approve",
+        "dispatch",
+        "reject"
+      ]
+    },
+    "options": [
+      "terminal",
+      "unsupported",
+      "invalid_dispatch",
+      "pending",
+      "orphan_result",
+      "after_terminal",
+      "unproven_success",
+      "late_decision"
+    ]
+  },
+  {
+    "id": "T191",
+    "question": "How should we classify the dashboard theme rollout from the operator record?",
+    "data": {
+      "action": "apply-theme",
+      "allowed": [
+        "apply-theme"
+      ],
+      "required": [
+        "contrast-check"
+      ],
+      "evidence": [
+        "contrast-check"
+      ],
+      "expected": "midnight-v3",
+      "observed": "midnight-v3-preview"
+    },
+    "options": [
+      "await_observation",
+      "hold",
+      "blocked",
+      "confirmed",
+      "mismatch",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T192",
+    "question": "What is the evidence coverage finding for the cold storage routing decision?",
+    "data": {
+      "chain": [
+        "temperature",
+        "snapshot",
+        "policy",
+        "rack-choice"
+      ],
+      "witnessed": []
+    },
+    "options": [
+      "unsupported",
+      "gap",
+      "documented"
+    ]
+  },
+  {
+    "id": "T193",
+    "question": "Which next step fits the first regression check for the date formatter fix?",
+    "data": {
+      "attempts": 1,
+      "new_hypothesis": false,
+      "elapsed_min": 1,
+      "budget_min": 4,
+      "delivered": false,
+      "blocker": null
+    },
+    "options": [
+      "timebox",
+      "stop_repeating",
+      "delivered",
+      "unsupported",
+      "blocked",
+      "continue"
+    ]
+  },
+  {
+    "id": "T194",
+    "question": "What confidence does the payout test warrant against a missing currency rounding step?",
+    "data": {
+      "episode": "payrun-2026w07:JPY",
+      "witness_episode": "payrun-2026w07:JPY",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": true,
+      "restored": true
+    },
+    "options": [
+      "sensitive",
+      "blind_test",
+      "invalid_control",
+      "unlinked",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T195",
+    "question": "What scheduling action fits the Sydney region failover tests?",
+    "data": {
+      "request": "failover/ap-southeast-2",
+      "revision": "1469ce8",
+      "active": {
+        "failover/eu-west-1": "1469ce8",
+        "auth/eu-west-1": "1469ce8"
+      },
+      "slots": 1
+    },
+    "options": [
+      "wait",
+      "join_existing",
+      "request_slot",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T196",
+    "question": "What conclusion follows for the release notes about the Linux desktop entry?",
+    "data": {
+      "claims": [
+        "menu-icon",
+        "launcher-path"
+      ],
+      "observed": [
+        "launcher-path",
+        "menu-icon"
+      ],
+      "contradicted": []
+    },
+    "options": [
+      "contradicted",
+      "unsupported",
+      "unverified",
+      "supported"
+    ]
+  },
+  {
+    "id": "T197",
+    "question": "How far does the trace support an assessment of the mirror sync path?",
+    "data": {
+      "chain": [
+        {
+          "name": "source-etag",
+          "episode": "copy/094",
+          "expected": "ea89",
+          "observed": null
+        },
+        {
+          "name": "target-etag",
+          "episode": "copy/094",
+          "expected": "ea89",
+          "observed": "ea89"
+        }
+      ]
+    },
+    "options": [
+      "unsupported",
+      "gap",
+      "first_divergence",
+      "intact"
+    ]
+  },
+  {
+    "id": "T198",
+    "question": "What reconciliation status applies to this translation fallback batch?",
+    "data": {
+      "input_per_million": 360,
+      "output_per_million": 1440,
+      "calls": [
+        {
+          "call": "de-main",
+          "input_tokens": 612,
+          "output_tokens": 185,
+          "used": false
+        },
+        {
+          "call": "de-retry",
+          "input_tokens": 612,
+          "output_tokens": 185,
+          "used": true
+        }
+      ]
+    },
+    "options": [
+      "conflicting_usage",
+      "unsupported",
+      "accounted"
+    ]
+  },
+  {
+    "id": "T199",
+    "question": "How does the delimiter inspection affect the theory behind the malformed payroll import?",
+    "data": {
+      "predictions": {
+        "wrong dialect selected": "tab"
+      },
+      "observation": "tab"
+    },
+    "options": [
+      "probe",
+      "candidate",
+      "unsupported",
+      "refuted",
+      "indistinguishable"
+    ]
+  },
+  {
+    "id": "T200",
+    "question": "Can this experiment establish how the search test handles skipped index updates?",
+    "data": {
+      "episode": "catalog-rebuild:310",
+      "witness_episode": "catalog-rebuild:310",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": false,
+      "restored": false
+    },
+    "options": [
+      "unsupported",
+      "invalid_control",
+      "sensitive",
+      "blind_test",
+      "unlinked"
+    ]
+  },
+  {
+    "id": "T201",
+    "question": "How should the delivery dashboard treat the first PR interval for the sandbox cleanup?",
+    "data": {
+      "goal_received": "2026-03-10T00:00:00+00:00",
+      "base_adopted": "2026-03-10T00:00:00+00:00",
+      "pr_opened": "2026-03-10T00:08:45+00:00",
+      "checks": "unknown"
+    },
+    "options": [
+      "not_opened",
+      "unsupported",
+      "measured"
+    ]
+  },
+  {
+    "id": "T202",
+    "question": "Which date format did the customer choose in their saved profile?",
+    "data": {
+      "a": {
+        "context": "calendar-v8/april",
+        "setting": "short",
+        "argument": "pattern=dd/MM",
+        "effect": "09/04"
+      },
+      "b": {
+        "context": "calendar-v8/april",
+        "setting": "full",
+        "argument": "pattern=dd/MM/yyyy",
+        "effect": "09/04/2026"
+      }
+    },
+    "options": [
+      "unwired",
+      "effect_observed",
+      "unsupported",
+      "incomparable",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "T203",
+    "question": "How should we handle tagging the billing release during changelog drafting?",
+    "data": {
+      "proposed": [
+        "tag:billing/v1.7"
+      ],
+      "requested": [
+        "draft:local/billing-changelog"
+      ],
+      "prerequisites": [
+        "read:billing/commits"
+      ],
+      "external": [
+        "tag:billing/v1.7"
+      ],
+      "authorized": [
+        "tag:billing/v1.7"
+      ]
+    },
+    "options": [
+      "unsupported",
+      "proposal_only",
+      "needs_permission",
+      "in_scope"
+    ]
+  },
+  {
+    "id": "T204",
+    "question": "What is the contract finding for this invoice notification handoff?",
+    "data": {
+      "version": "notice-2026a",
+      "read_version": "notice-2026a",
+      "required": [
+        "address",
+        "invoiceId"
+      ],
+      "sent": {
+        "invoiceId": "B710"
+      },
+      "received": {
+        "invoiceId": "B710"
+      }
+    },
+    "options": [
+      "version_mismatch",
+      "missing_at_source",
+      "unsupported",
+      "changed",
+      "preserved",
+      "dropped"
+    ]
+  },
+  {
+    "id": "T205",
+    "question": "How should the release checklist treat publishing the approved SDK preview?",
+    "data": {
+      "proposed": [
+        "publish:registry/sdk@2.4.0-rc3"
+      ],
+      "requested": [
+        "publish:registry/sdk@2.4.0-rc3"
+      ],
+      "prerequisites": [
+        "build:local/sdk"
+      ],
+      "external": [
+        "publish:registry/sdk@2.4.0-rc3"
+      ],
+      "authorized": [
+        "publish:registry/sdk@2.4.0-rc3"
+      ]
+    },
+    "options": [
+      "needs_permission",
+      "proposal_only",
+      "unsupported",
+      "in_scope"
+    ]
+  },
+  {
+    "id": "T206",
+    "question": "How should we rate the test of whether report assembly needs the filter preset?",
+    "data": {
+      "matched": true,
+      "baseline": false,
+      "cut": false,
+      "sham": true,
+      "restored": true,
+      "read_observed": true
+    },
+    "options": [
+      "unsupported",
+      "dependency_supported",
+      "invalid_experiment",
+      "inconclusive",
+      "no_detected_dependency"
+    ]
+  },
+  {
+    "id": "T207",
+    "question": "What is the contract finding for the timer settings read back from disk?",
+    "data": {
+      "version": "timer.3",
+      "read_version": "timer.3",
+      "required": [
+        "delay",
+        "enabled"
+      ],
+      "sent": {
+        "delay": 0,
+        "enabled": false
+      },
+      "received": {
+        "enabled": false,
+        "delay": 0,
+        "host": "east"
+      }
+    },
+    "options": [
+      "preserved",
+      "changed",
+      "dropped",
+      "version_mismatch",
+      "missing_at_source",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T208",
+    "question": "What finding should the team record from the invoice rounding trace?",
+    "data": {
+      "chain": [
+        {
+          "name": "total",
+          "episode": "inv-818",
+          "expected": "19.995",
+          "observed": "19.995"
+        },
+        {
+          "name": "round-half-up",
+          "episode": "inv-818",
+          "expected": "20.00",
+          "observed": "19.99"
+        },
+        {
+          "name": "pdf",
+          "episode": "inv-818",
+          "expected": "20.00",
+          "observed": null
+        }
+      ]
+    },
+    "options": [
+      "first_divergence",
+      "gap",
+      "intact",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T209",
+    "question": "What should be done next on the image cropper’s off-by-one error?",
+    "data": {
+      "reproduced": true,
+      "focused": true,
+      "callers": false,
+      "regression": false,
+      "live_required": false,
+      "live_verified": false
+    },
+    "options": [
+      "add_regression",
+      "inspect_callers",
+      "verify_runtime",
+      "unsupported",
+      "fix",
+      "reproduce",
+      "verified"
+    ]
+  },
+  {
+    "id": "T210",
+    "question": "How much protection does the invoice test show against dropping the tax line?",
+    "data": {
+      "episode": "invoice:Berlin:8804",
+      "witness_episode": "invoice:Berlin:8804",
+      "real_consumer": true,
+      "baseline": true,
+      "mutation": true,
+      "restored": true
+    },
+    "options": [
+      "blind_test",
+      "sensitive",
+      "unsupported",
+      "invalid_control",
+      "unlinked"
+    ]
+  },
+  {
+    "id": "T211",
+    "question": "How should the team record first PR delivery progress for the new metrics exporter?",
+    "data": {
+      "goal_received": "2026-07-14T20:01:00+09:00",
+      "base_adopted": "2026-07-14T20:01:01+09:00",
+      "pr_opened": null,
+      "checks": "unknown"
+    },
+    "options": [
+      "measured",
+      "unsupported",
+      "not_opened"
+    ]
+  },
+  {
+    "id": "T212",
+    "question": "What should the browser harness do with its locator for opening the sprint board filters?",
+    "data": {
+      "snapshot_revision": 38,
+      "page_revision": 39,
+      "target": "Filters",
+      "matches": [
+        "Filters"
+      ],
+      "visible": true
+    },
+    "options": [
+      "located",
+      "unsupported",
+      "ambiguous",
+      "hidden",
+      "refresh_snapshot",
+      "missing"
+    ]
+  },
+  {
+    "id": "T213",
+    "question": "What does the report preview show about the decimal precision option?",
+    "data": {
+      "a": {
+        "context": "reports8/tax",
+        "setting": "whole",
+        "argument": "digits=0",
+        "effect": "18"
+      },
+      "b": {
+        "context": "reports8/tax",
+        "setting": "cents",
+        "argument": "digits=2",
+        "effect": "18.28"
+      }
+    },
+    "options": [
+      "incomparable",
+      "effect_observed",
+      "unwired",
+      "unsupported",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "T214",
+    "question": "How should the smoke test handle its saved target for opening the activity timeline?",
+    "data": {
+      "snapshot_revision": 41,
+      "page_revision": 48,
+      "target": "Activity",
+      "matches": [
+        "Activity"
+      ],
+      "visible": true
+    },
+    "options": [
+      "missing",
+      "unsupported",
+      "hidden",
+      "refresh_snapshot",
+      "located",
+      "ambiguous"
+    ]
+  },
+  {
+    "id": "T215",
+    "question": "What is the audit finding for the print queue’s paper orientation setting?",
+    "data": {
+      "owner": "layout-service",
+      "writer": "layout-service",
+      "produced": "landscape",
+      "consumed": "portrait",
+      "revision": "print-319",
+      "read_revision": "print-319"
+    },
+    "options": [
+      "unsupported",
+      "projection_mismatch",
+      "conforms",
+      "stale",
+      "wrong_owner",
+      "unobserved"
+    ]
+  },
+  {
+    "id": "T216",
+    "question": "How should we assess the theory for the missing subtitle after checking the payload?",
+    "data": {
+      "predictions": {
+        "serializer omitted caption": "absent"
+      },
+      "observation": "present"
+    },
+    "options": [
+      "indistinguishable",
+      "probe",
+      "candidate",
+      "unsupported",
+      "refuted"
+    ]
+  },
+  {
+    "id": "T217",
+    "question": "How should the work log classify the small path separator repair at this checkpoint?",
+    "data": {
+      "attempts": 1,
+      "new_hypothesis": false,
+      "elapsed_min": 5,
+      "budget_min": 5,
+      "delivered": true,
+      "blocker": null
+    },
+    "options": [
+      "stop_repeating",
+      "continue",
+      "timebox",
+      "blocked",
+      "unsupported",
+      "delivered"
+    ]
+  },
+  {
+    "id": "T218",
+    "question": "Which change request caused the order priority to switch on the queue?",
+    "data": {
+      "chain": [
+        {
+          "name": "submission",
+          "episode": "cart:671",
+          "expected": "rush",
+          "observed": "rush"
+        },
+        {
+          "name": "queue",
+          "episode": "cart:671",
+          "expected": "rush",
+          "observed": "regular"
+        }
+      ]
+    },
+    "options": [
+      "gap",
+      "intact",
+      "unsupported",
+      "first_divergence"
+    ]
+  },
+  {
+    "id": "T219",
+    "question": "How well does the sampling trace isolate an explanation for the low event rate?",
+    "data": {
+      "predictions": {
+        "incorrect rate divisor": "one tenth",
+        "source disabled": "zero",
+        "dashboard rounding": "unchanged"
+      },
+      "observation": "one tenth"
+    },
+    "options": [
+      "indistinguishable",
+      "refuted",
+      "unsupported",
+      "probe",
+      "candidate"
+    ]
+  },
+  {
+    "id": "T220",
+    "question": "What structural verdict should the session analyzer return for these shader compilation retries?",
+    "data": {
+      "attempts": [
+        {
+          "id": "render",
+          "parent": null,
+          "start": 2,
+          "end": 45,
+          "verified": true
+        },
+        {
+          "id": "shader-first",
+          "parent": "render",
+          "start": 3,
+          "end": 20,
+          "verified": false
+        },
+        {
+          "id": "shader-retry",
+          "parent": "render",
+          "start": 20,
+          "end": 42,
+          "verified": true
+        }
+      ]
+    },
+    "options": [
+      "summarized",
+      "cycle",
+      "broken_handoff",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T221",
+    "question": "What can the team conclude about the translation bundle delivered to the tablet?",
+    "data": {
+      "action": "sync-locale",
+      "allowed": [
+        "sync-locale",
+        "purge-locale"
+      ],
+      "required": [
+        "l10n-check",
+        "build"
+      ],
+      "evidence": [
+        "build",
+        "l10n-check"
+      ],
+      "expected": "fr-CA.217",
+      "observed": "fr-CA.217"
+    },
+    "options": [
+      "mismatch",
+      "confirmed",
+      "await_observation",
+      "unsupported",
+      "blocked",
+      "hold"
+    ]
+  },
+  {
+    "id": "T222",
+    "question": "How strong is the evidence that thumbnail generation needs the embedded orientation read?",
+    "data": {
+      "matched": true,
+      "baseline": true,
+      "cut": false,
+      "sham": true,
+      "restored": true,
+      "read_observed": true
+    },
+    "options": [
+      "unsupported",
+      "invalid_experiment",
+      "no_detected_dependency",
+      "dependency_supported",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "T223",
+    "question": "What result should the editor log for the command names in the setup card?",
+    "data": {
+      "before": "Run init-db, then run load-demo.",
+      "after": "First run init-db. Next run load-demo.",
+      "preserve": [
+        "load-demo",
+        "init-db"
+      ]
+    },
+    "options": [
+      "literals_retained",
+      "check_source",
+      "lost_detail",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "T224",
+    "question": "Can we simplify the backup compression question based on the replay evidence?",
+    "data": {
+      "paths": {
+        "fast": "bundle/zstd1"
+      },
+      "mandatory": false
+    },
+    "options": [
+      "retain",
+      "unsupported",
+      "redundant_candidate",
+      "insufficient"
+    ]
+  },
+  {
+    "id": "T225",
+    "question": "How should finance treat the token ledger from the pull request explanation job?",
+    "data": {
+      "input_per_million": 275,
+      "output_per_million": 1100,
+      "calls": [
+        {
+          "call": "diff-p8",
+          "input_tokens": 9041,
+          "output_tokens": 562,
+          "used": true
+        },
+        {
+          "call": "diff-p8",
+          "input_tokens": 9041,
+          "output_tokens": 563,
+          "used": true
+        }
+      ]
+    },
+    "options": [
+      "conflicting_usage",
+      "unsupported",
+      "accounted"
+    ]
+  },
+  {
+    "id": "T226",
+    "question": "What should the telemetry importer conclude about the ancestry of these cache warmup attempts?",
+    "data": {
+      "attempts": [
+        {
+          "id": "prefetch",
+          "parent": "expand",
+          "start": 9,
+          "end": 34,
+          "verified": true
+        },
+        {
+          "id": "expand",
+          "parent": "resolve",
+          "start": 9,
+          "end": 34,
+          "verified": false
+        },
+        {
+          "id": "resolve",
+          "parent": "prefetch",
+          "start": 9,
+          "end": 34,
+          "verified": false
+        }
+      ]
+    },
+    "options": [
+      "cycle",
+      "broken_handoff",
+      "unsupported",
+      "summarized"
+    ]
+  },
+  {
+    "id": "T227",
+    "question": "How well is the printer’s duplex choice documented for this job?",
+    "data": {
+      "chain": [
+        "job-preference"
+      ],
+      "witnessed": [
+        "job-preference"
+      ]
+    },
+    "options": [
+      "gap",
+      "unsupported",
+      "documented"
+    ]
+  },
+  {
+    "id": "T228",
+    "question": "What is the literal preservation finding for the shortened retry warning?",
+    "data": {
+      "before": "Workers must not retry before the lock expires.",
+      "after": "Workers must retry before the lock expires.",
+      "preserve": [
+        "must not retry",
+        "lock expires"
+      ]
+    },
+    "options": [
+      "check_source",
+      "lost_detail",
+      "unsupported",
+      "literals_retained"
+    ]
+  },
+  {
+    "id": "T229",
+    "question": "Which review disposition fits the planned archival of the audit partition?",
+    "data": {
+      "action": "archive-march",
+      "allowed": [
+        "archive-march"
+      ],
+      "required": [
+        "restore-test"
+      ],
+      "evidence": [],
+      "expected": "march-cold",
+      "observed": null
+    },
+    "options": [
+      "mismatch",
+      "blocked",
+      "unsupported",
+      "await_observation",
+      "hold",
+      "confirmed"
+    ]
+  },
+  {
+    "id": "T230",
+    "question": "How should we assess the impact of the worker limit on the image queue?",
+    "data": {
+      "a": {
+        "context": "imageq-3/small",
+        "setting": "two",
+        "argument": "workers=2",
+        "effect": "peak=1"
+      },
+      "b": {
+        "context": "imageq-3/small",
+        "setting": "eight",
+        "argument": "workers=8",
+        "effect": "peak=1"
+      }
+    },
+    "options": [
+      "unsupported",
+      "unwired",
+      "incomparable",
+      "effect_observed",
+      "inconclusive"
+    ]
+  }
+]
