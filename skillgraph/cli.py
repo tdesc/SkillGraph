@@ -49,6 +49,15 @@ def check(p):
 
 
 def execute(args):
+    if args.cmd == "v5":
+        from . import v5
+
+        return v5.execute(
+            load_yaml(read(args.contract)),
+            load_yaml(read(args.records)),
+            mode=args.mode,
+        )
+
     if args.cmd in ("route", "compose", "adaptive"):
         return compose_cli.run(args)
     if args.cmd == "list":
@@ -147,6 +156,12 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="skillgraph")
     sub = parser.add_subparsers(dest="cmd", required=True)
     compose_cli.register(sub)
+    p = sub.add_parser(
+        "v5", help="Run mandatory checks only. Effects require an explicit Python host."
+    )
+    p.add_argument("contract", type=Path)
+    p.add_argument("records", type=Path)
+    p.add_argument("--mode", choices=["graph", "adaptive"], default="graph")
     sub.add_parser("list").add_argument(
         "--core", action="store_true", help="List Engineering Core descriptions"
     )
@@ -209,6 +224,8 @@ def main(argv=None):
             or result.get("status", "ok")
             in {
                 "limit",
+                "blocked",
+                "unknown",
                 "model_required",
                 "invalid_response",
                 "partial",

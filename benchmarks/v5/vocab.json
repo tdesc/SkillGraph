@@ -1,0 +1,162 @@
+{
+  "agent-session-audit": [
+    "broken_handoff",
+    "cycle",
+    "summarized",
+    "unsupported"
+  ],
+  "audit-architecture-conformance": [
+    "conforms",
+    "projection_mismatch",
+    "stale",
+    "unobserved",
+    "unsupported",
+    "wrong_owner"
+  ],
+  "causal-chain-test-audit": [
+    "blind_test",
+    "invalid_control",
+    "sensitive",
+    "unlinked",
+    "unsupported"
+  ],
+  "circuit-breaker": [
+    "blocked",
+    "continue",
+    "delivered",
+    "stop_repeating",
+    "timebox",
+    "unsupported"
+  ],
+  "closed-loop-verifier": [
+    "dependency_supported",
+    "inconclusive",
+    "invalid_experiment",
+    "no_detected_dependency",
+    "unsupported"
+  ],
+  "coordinate-agent-tests": [
+    "join_existing",
+    "request_slot",
+    "unsupported",
+    "wait"
+  ],
+  "fable-review": [
+    "contradicted",
+    "supported",
+    "unsupported",
+    "unverified"
+  ],
+  "first-causal-break-hunter": [
+    "first_divergence",
+    "gap",
+    "intact",
+    "unsupported"
+  ],
+  "git-pr-velocity": [
+    "measured",
+    "not_opened",
+    "unsupported"
+  ],
+  "graph-risk-repair": [
+    "after_terminal",
+    "invalid_dispatch",
+    "late_decision",
+    "orphan_result",
+    "pending",
+    "terminal",
+    "unproven_success",
+    "unsupported"
+  ],
+  "human-readable": [
+    "check_source",
+    "literals_retained",
+    "lost_detail",
+    "unsupported"
+  ],
+  "hypothesis-driven-closed-loop": [
+    "candidate",
+    "indistinguishable",
+    "probe",
+    "refuted",
+    "unsupported"
+  ],
+  "llm-cost-tracker": [
+    "accounted",
+    "conflicting_usage",
+    "unsupported"
+  ],
+  "nla-operator-critic": [
+    "await_observation",
+    "blocked",
+    "confirmed",
+    "hold",
+    "mismatch",
+    "unsupported"
+  ],
+  "nobody-asked": [
+    "in_scope",
+    "needs_permission",
+    "proposal_only",
+    "unsupported"
+  ],
+  "playwright": [
+    "ambiguous",
+    "hidden",
+    "located",
+    "missing",
+    "refresh_snapshot",
+    "unsupported"
+  ],
+  "schema-contract-audit": [
+    "changed",
+    "dropped",
+    "missing_at_source",
+    "preserved",
+    "unsupported",
+    "version_mismatch"
+  ],
+  "silent-unwired": [
+    "effect_observed",
+    "incomparable",
+    "inconclusive",
+    "unsupported",
+    "unwired"
+  ],
+  "skill-router": [
+    "ambiguous",
+    "explicit",
+    "missing_requested",
+    "none",
+    "selected",
+    "unsupported"
+  ],
+  "swe-repair-cycle": [
+    "add_regression",
+    "fix",
+    "inspect_callers",
+    "reproduce",
+    "unsupported",
+    "verified",
+    "verify_runtime"
+  ],
+  "unnecessary-gate-audit": [
+    "insufficient",
+    "redundant_candidate",
+    "retain",
+    "unsupported"
+  ],
+  "wasted-time": [
+    "assess",
+    "await_signal",
+    "inactive",
+    "no_contrast",
+    "stop",
+    "unsupported"
+  ],
+  "why-is-that": [
+    "documented",
+    "gap",
+    "unsupported"
+  ]
+}

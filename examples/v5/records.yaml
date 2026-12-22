@@ -1,0 +1,11 @@
+report:
+  action: render
+  allowed: [render]
+  required: [qa-r17]
+  evidence: [qa-r17]
+  expected: report-r17
+  observed: report-r17
+claims:
+  claims: [qa-r17]
+  observed: [qa-r17]
+  contradicted: []
