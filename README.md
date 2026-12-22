@@ -8,6 +8,15 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Learn which evidence to inspect with v6
+
+[Dynamic graphs](V6.md) choose a first check from a semantic ranking and optional local experience. Each observed result can end the search or redirect the next read. A separate v5 contract controls any action. [Compare eight modes on 100 training and 100 held-out incidents](benchmarks/v6/README.md).
+
+```sh
+skillgraph v6 examples/v6/first.yaml --learn-to warehouse.json
+skillgraph v6 examples/v6/next.yaml --memory warehouse.json
+```
+
 ## Guard execution with v5
 
 [v5](V5.md) runs mandatory checks before a host-owned action. Authority, a bounded critic loop and an atomic reservation precede dispatch. Only a separate consumer readback can complete it. [Compare text, graph and adaptive execution on 230 tasks](benchmarks/v5/README.md).

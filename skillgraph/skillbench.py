@@ -135,6 +135,12 @@ def main():
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
     p = commands.add_parser(
+        "v6", help="Reconstruct paired train, transfer and distribution shift results"
+    )
+    p.add_argument("study", type=Path)
+    p.add_argument("--details", type=Path)
+    p.set_defaults(calls=None)
+    p = commands.add_parser(
         "v5",
         help="Recompute execution guarantees, decisions and readback from a paired study",
     )
@@ -177,16 +183,16 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action in ("v4", "v5", "tokens"):
+    if args.action in ("v4", "v5", "v6", "tokens"):
         from . import study
 
         try:
             if args.action == "tokens":
                 result = study.usage(study.ledger(args.calls).values())
             else:
-                from . import study_v5
+                from . import study_v5, study_v6
 
-                scorer = study_v5 if args.action == "v5" else study
+                scorer = {"v4": study, "v5": study_v5, "v6": study_v6}[args.action]
                 result, rows = scorer.score(args.study, args.calls)
                 if args.details:
                     with args.details.open("x", encoding="utf-8") as out:

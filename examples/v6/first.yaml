@@ -1,0 +1,21 @@
+mission:
+  version: 6
+  episode: report17
+  context: warehouse
+  question: Why did the receiving team get a partial report?
+  budget: 2
+  probes:
+    fable-review: [contradicted]
+    schema-contract-audit: [dropped]
+    nla-operator-critic: [hold]
+proposal:
+  order: [fable-review, nla-operator-critic, schema-contract-audit]
+  confident: false
+observations:
+  fable-review:
+    record: {claims: [packed], observed: [packed], contradicted: []}
+    referral: schema-contract-audit
+  schema-contract-audit:
+    record: {version: r17, read_version: r17, required: [bin], sent: {bin: A}, received: {}}
+  nla-operator-critic:
+    record: {action: file, allowed: [file], required: [receipt], evidence: [receipt], expected: ok, observed: ok}
