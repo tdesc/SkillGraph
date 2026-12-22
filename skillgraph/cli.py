@@ -49,7 +49,7 @@ def check(p):
 
 
 def execute(args):
-    if args.cmd in ("route", "compose"):
+    if args.cmd in ("route", "compose", "adaptive"):
         return compose_cli.run(args)
     if args.cmd == "list":
         from .core import names, catalog

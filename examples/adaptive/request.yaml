@@ -1,0 +1,5 @@
+question: Which handoff lacks evidence for the invoice export? Explain what to verify next.
+records:
+  invoice:
+    chain: [queued, persisted, delivered]
+    witnessed: [queued, delivered]

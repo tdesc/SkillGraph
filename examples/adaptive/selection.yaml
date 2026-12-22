@@ -1,0 +1,5 @@
+version: 4
+steps:
+  - {id: check, skill: why-is-that, record: invoice}
+explain: true
+unanswered: false

@@ -1,0 +1,266 @@
+{
+  "profile": "gpt-6.3-astra",
+  "reasoning_effort": "low",
+  "usage": {
+    "calls": 8,
+    "input_tokens": 137038,
+    "cached_input_tokens": 13952,
+    "output_tokens": 538,
+    "uncached_input": 123086,
+    "total_tokens": 137576
+  },
+  "cases": [
+    {
+      "request": {
+        "question": "How should I coordinate a shared test run to avoid a duplicate? Give the procedure only.",
+        "records": {}
+      },
+      "expected_mode": "text",
+      "jobs": [
+        "adaptive-0-0",
+        "adaptive-0-1"
+      ],
+      "outcome": {
+        "mode": "text",
+        "reason": "procedure",
+        "prior": null,
+        "plan": {
+          "version": 4,
+          "steps": [],
+          "unanswered": false,
+          "guides": [
+            "coordinate-agent-tests"
+          ],
+          "explain": false
+        },
+        "status": "ok",
+        "unanswered": false,
+        "model_text": "1. Identify the test subset, source revision including dirty changes, runner options, dependencies, and exclusive resources. Group requests only when all match.\n2. Consult the shared scheduler or owner. Join an equivalent active run. A different revision requires its own result. Avoid overlapping writes or restarting another agent’s service.\n3. If no equivalent run exists and capacity is available, request an atomic reservation. Recheck ownership after waiting. Record the exact command, start time, lease, and owner. Release the reservation on exit.\n4. Share the result with its revision, failing assertion, skipped cases, and logs. A queued job or expired lease provides no test verdict.\n5. Without a shared coordinator, agree on one runner before overlapping work begins."
+      }
+    },
+    {
+      "request": {
+        "question": "Classify whether the tracking ID survived this handoff. Give only the verdict.",
+        "records": {
+          "m": {
+            "version": "8",
+            "read_version": "8",
+            "required": [
+              "tracking"
+            ],
+            "sent": {
+              "tracking": "r09"
+            },
+            "received": {}
+          }
+        }
+      },
+      "expected_mode": "graph",
+      "jobs": [
+        "adaptive-1-0"
+      ],
+      "outcome": {
+        "mode": "graph",
+        "reason": "direct_check",
+        "prior": null,
+        "plan": {
+          "version": 4,
+          "steps": [
+            {
+              "id": "s1",
+              "skill": "schema-contract-audit",
+              "record": "m",
+              "after": [],
+              "when": {},
+              "claim": null
+            }
+          ],
+          "unanswered": false,
+          "guides": [],
+          "explain": false
+        },
+        "status": "ok",
+        "unanswered": false,
+        "conflicts": {},
+        "results": {
+          "s1": {
+            "skill": "schema-contract-audit",
+            "record": "m",
+            "status": "ok",
+            "result": "dropped",
+            "evidence": [
+              {
+                "result": "dropped",
+                "field": "tracking",
+                "via": "core/schema-contract-audit"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "request": {
+        "question": "Which step is missing evidence from this photo import? Explain what to observe next.",
+        "records": {
+          "trace": {
+            "chain": [
+              "parse",
+              "resize",
+              "write"
+            ],
+            "witnessed": [
+              "parse",
+              "write"
+            ]
+          }
+        }
+      },
+      "expected_mode": "hybrid",
+      "jobs": [
+        "adaptive-2-0",
+        "adaptive-2-1"
+      ],
+      "outcome": {
+        "mode": "hybrid",
+        "reason": "explanation",
+        "prior": null,
+        "plan": {
+          "version": 4,
+          "steps": [
+            {
+              "id": "s1",
+              "skill": "why-is-that",
+              "record": "trace",
+              "after": [],
+              "when": {},
+              "claim": null
+            }
+          ],
+          "unanswered": false,
+          "guides": [],
+          "explain": true
+        },
+        "status": "ok",
+        "unanswered": false,
+        "conflicts": {},
+        "results": {
+          "s1": {
+            "skill": "why-is-that",
+            "record": "trace",
+            "status": "ok",
+            "result": "gap",
+            "evidence": [
+              {
+                "result": "gap",
+                "first_missing": "resize",
+                "prefix": [
+                  "parse"
+                ],
+                "via": "core/why-is-that"
+              }
+            ]
+          }
+        },
+        "model_text": "The first missing evidence is `resize`. The trace confirms `parse` and reports `gap`. This does not establish that resizing failed or was skipped. Next, look for a `resize` completion record from the same photo import showing the input and output dimensions."
+      }
+    },
+    {
+      "request": {
+        "question": "Which engineer signed the authorization for this export?",
+        "records": {
+          "t": {
+            "chain": [
+              "queue",
+              "publish"
+            ],
+            "witnessed": [
+              "queue",
+              "publish"
+            ]
+          }
+        }
+      },
+      "expected_mode": "abstain",
+      "jobs": [
+        "adaptive-3-0"
+      ],
+      "outcome": {
+        "mode": "abstain",
+        "reason": "unsupported",
+        "prior": null,
+        "plan": {
+          "version": 4,
+          "steps": [],
+          "unanswered": true,
+          "guides": [],
+          "explain": false
+        },
+        "status": "unsupported",
+        "unanswered": true
+      }
+    },
+    {
+      "request": {
+        "question": "Determine whether the target can be located uniquely in the browser snapshot.",
+        "records": {
+          "ui": {
+            "snapshot_revision": 17,
+            "page_revision": 17,
+            "target": "Print invoice",
+            "matches": [
+              "Print invoice",
+              "Print invoice"
+            ],
+            "visible": true
+          }
+        }
+      },
+      "expected_mode": "hybrid",
+      "jobs": [
+        "adaptive-4-0",
+        "adaptive-4-1"
+      ],
+      "outcome": {
+        "mode": "hybrid",
+        "reason": "uncertain_result",
+        "prior": null,
+        "plan": {
+          "version": 4,
+          "steps": [
+            {
+              "id": "s1",
+              "skill": "playwright",
+              "record": "ui",
+              "after": [],
+              "when": {},
+              "claim": null
+            }
+          ],
+          "unanswered": false,
+          "guides": [],
+          "explain": false
+        },
+        "status": "ok",
+        "unanswered": false,
+        "conflicts": {},
+        "results": {
+          "s1": {
+            "skill": "playwright",
+            "record": "ui",
+            "status": "ok",
+            "result": "ambiguous",
+            "evidence": [
+              {
+                "result": "ambiguous",
+                "matches": 2,
+                "via": "core/playwright"
+              }
+            ]
+          }
+        },
+        "model_text": "No. The check returned status ok and result ambiguous because two matches were found. Scope the locator to a dialog, row, or landmark and verify that exactly one target is visible and enabled. Actionability remains unverified."
+      }
+    }
+  ]
+}
