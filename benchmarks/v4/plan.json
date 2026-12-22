@@ -1,0 +1,17 @@
+{
+  "base": "643bbd56c9c0560b85d5065796a237faad4425ca",
+  "models": ["gpt-6-luna","gpt-6.1-terra","gpt-6.3-astra","gpt-6.2-sol"],
+  "effort": "low",
+  "arms": {
+    "A":"Model answers using label options alone.",
+    "T":"Model answers with options and full instructions for schema-matched candidates.",
+    "F":"Flat menu of 23 checks. Select at most one graph for the entire question. Direct result.",
+    "M":"Flat menu with multiple selections. Composition only. Direct results.",
+    "V":"v4 schema-filtered menu. Select zero or more checks. Direct results."
+  },
+  "tasks":"230 unchanged public Core questions and 30 new three-record questions in three independent author sessions. Authors worked from descriptions, steps, schema and label vocabularies without code, bundled cases or prediction outputs. Author and evaluator model families overlap. Preserve ambiguous labels and all items.",
+  "primary":"V minus M on 30 composition questions, paired exact decision including extra unanswered flag. Report per requested model, without pooling repeated items across models. M and V have the same maximum number of calls. On Core compare V with F. All other contrasts descriptive. Do not rank models on small differences.",
+  "design":"Each arm has a fresh generation for each batch, no answer carry-over. Identical item groups across arms and models. 10 batches of 23 Core items in the original shuffled order, 3 batches of 10 shuffled composite items. Rotate arm and model order. Compare final decision vectors, exact call sets, skipped facts, input, cached input, output and elapsed time. Cache hits are included in input. No missing usage imputation. Store raw final outputs only. Invoke real graphs. Count malformed responses as misses. Stop on transport errors and reconcile before retry, never silently change provider.",
+  "seed": 412238,
+  "interface":"Every record is a separate slot. For composition, '-' skips an irrelevant slot. A final yes/no flag says whether any requested fact remains unsupported. Core uses a single slot with '-' mapped to unsupported. Selectors see skill names, descriptions and required field names, never answer options or key. V and T get schema eligibility. T also sees full docs. Authoritative routes and labels never enter inference."
+}

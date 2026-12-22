@@ -1,0 +1,65 @@
+[
+  {
+    "requested_model": "gpt-6.2-sol",
+    "served_model": null,
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 23884,
+      "output_tokens": 2623
+    },
+    "status": "ok",
+    "request_sha256": "277c95038dd5a4682d8a3491edb39ad7d4403ad5b1a68afc955a54dfdb6c7316",
+    "submitted_prompt_sha256": "a3492a64a29b1cf519067195de03d5cc09cc874388fc44d3bef62d26fee08e54",
+    "event_types": [
+      "item.completed",
+      "thread.started",
+      "turn.completed",
+      "turn.started"
+    ],
+    "started_ns": 1797929344075085000,
+    "ended_ns": 1797929399899540000,
+    "body_sha256": "e3deec795b714b2fba33a1c2d5634c42871df86716e95a5180abb80c24ca0c3c"
+  },
+  {
+    "requested_model": "gpt-6.1-terra",
+    "served_model": null,
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 21987,
+      "output_tokens": 1735
+    },
+    "status": "ok",
+    "request_sha256": "2f9ac6931dc7b82d132d698aafdd6d7ef65b29a59f5d34cdd2dbd85cae76ef95",
+    "submitted_prompt_sha256": "8f423b6f41bca1c5a4fa4fc1021d78df9dbf3b9c3d271e0548267c80a9c4b5bb",
+    "event_types": [
+      "item.completed",
+      "thread.started",
+      "turn.completed",
+      "turn.started"
+    ],
+    "started_ns": 1797929344075038000,
+    "ended_ns": 1797929379150831000,
+    "body_sha256": "a16d50b148ccfb5de61e13d2767b36154121c8e841497eef7e09c22dd38ad93e"
+  },
+  {
+    "requested_model": "gpt-6.3-astra",
+    "served_model": null,
+    "usage": {
+      "cached_input_tokens": 0,
+      "input_tokens": 21402,
+      "output_tokens": 2512
+    },
+    "status": "ok",
+    "request_sha256": "e27b9f654973b3502ec9308f00107b9cf7d6e0cbb38ac03195d2ad56031d05a1",
+    "submitted_prompt_sha256": "6d2939754387a12597f0f57a73ba15c3004cd85c586ed25d2d67bf615cbdd101",
+    "event_types": [
+      "item.completed",
+      "thread.started",
+      "turn.completed",
+      "turn.started"
+    ],
+    "started_ns": 1797929379154329000,
+    "ended_ns": 1797929433436914000,
+    "body_sha256": "64f5df21c62293bc5dbcdd57c3c3b7f37d95a5f1ef88223100dcc12c8132ae38"
+  }
+]
