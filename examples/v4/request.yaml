@@ -1,0 +1,14 @@
+question: Did the retry setting survive serialization? If so, did it reach the call argument? Also check the evidence trail.
+records:
+  message:
+    version: v2
+    read_version: v2
+    required: [retry]
+    sent: {retry: 3}
+    received: {retry: 3}
+  runs:
+    a: {context: mobile, setting: '2', argument: '2', effect: success}
+    b: {context: mobile, setting: '3', argument: '2', effect: success}
+  trace:
+    chain: [save, receive, apply]
+    witnessed: [save, apply]

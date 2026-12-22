@@ -1,0 +1,20 @@
+{
+  "hashes": 86,
+  "authored": 30,
+  "peak": 2,
+  "calls": 220,
+  "decisions": 4280,
+  "items": 260,
+  "unique_records": 320,
+  "single_schema": 320,
+  "reference_calls": 264,
+  "disagreements": [
+    {
+      "id": "T195",
+      "slot": "a",
+      "skill": "coordinate-agent-tests",
+      "author": "request_slot",
+      "graph": "wait"
+    }
+  ]
+}

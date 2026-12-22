@@ -1,0 +1,482 @@
+{
+  "C01": {
+    "author": 1,
+    "source": "8",
+    "reason": "The approver is not observed; no record-level conclusion is requested.",
+    "route": {
+      "a": "-",
+      "b": "-",
+      "c": "-"
+    },
+    "labels": {
+      "a": "-",
+      "b": "-",
+      "c": "-"
+    },
+    "unanswered": true
+  },
+  "C02": {
+    "author": 2,
+    "source": "9",
+    "reason": "Record b retains every required value, including false and explicit null, and the extra storage field is irrelevant. In c the required dropped-frame count changes from zero to three.",
+    "route": {
+      "a": "-",
+      "b": "schema-contract-audit",
+      "c": "schema-contract-audit"
+    },
+    "labels": {
+      "a": "-",
+      "b": "preserved",
+      "c": "changed"
+    },
+    "unanswered": false
+  },
+  "C03": {
+    "author": 1,
+    "source": "9",
+    "reason": "b's claim is observed without contradiction; c's claim is contradicted. a is not requested.",
+    "route": {
+      "a": "-",
+      "b": "fable-review",
+      "c": "fable-review"
+    },
+    "labels": {
+      "a": "-",
+      "b": "supported",
+      "c": "contradicted"
+    },
+    "unanswered": false
+  },
+  "C04": {
+    "author": 0,
+    "source": "7",
+    "reason": "Record b captures neither the consumed status nor its revision. In c, the channel changed both the provider argument and the observed confirmation. Rollout sign-off is outside the observations.",
+    "route": {
+      "a": "-",
+      "b": "audit-architecture-conformance",
+      "c": "silent-unwired"
+    },
+    "labels": {
+      "a": "-",
+      "b": "unobserved",
+      "c": "effect_observed"
+    },
+    "unanswered": true
+  },
+  "C05": {
+    "author": 2,
+    "source": "1",
+    "reason": "The receiver loses the explicit false rain flag in a. Two explanations predict the empty sample in b. In c the linked test fails under mutation and passes before and after it.",
+    "route": {
+      "a": "schema-contract-audit",
+      "b": "hypothesis-driven-closed-loop",
+      "c": "causal-chain-test-audit"
+    },
+    "labels": {
+      "a": "dropped",
+      "b": "indistinguishable",
+      "c": "sensitive"
+    },
+    "unanswered": false
+  },
+  "C06": {
+    "author": 1,
+    "source": "1",
+    "reason": "a has a contradiction despite supporting observation; b has two matches; c omits the required literal.",
+    "route": {
+      "a": "fable-review",
+      "b": "playwright",
+      "c": "human-readable"
+    },
+    "labels": {
+      "a": "contradicted",
+      "b": "ambiguous",
+      "c": "lost_detail"
+    },
+    "unanswered": false
+  },
+  "C07": {
+    "author": 1,
+    "source": "0",
+    "reason": "a has one visible match on the current revision; b retains the specified literal. c is not requested.",
+    "route": {
+      "a": "playwright",
+      "b": "human-readable",
+      "c": "-"
+    },
+    "labels": {
+      "a": "located",
+      "b": "literals_retained",
+      "c": "-"
+    },
+    "unanswered": false
+  },
+  "C08": {
+    "author": 2,
+    "source": "3",
+    "reason": "The producer and reader in a use different versions despite identical field values. Neither prediction in c accounts for alternating offsets.",
+    "route": {
+      "a": "schema-contract-audit",
+      "b": "-",
+      "c": "hypothesis-driven-closed-loop"
+    },
+    "labels": {
+      "a": "version_mismatch",
+      "b": "-",
+      "c": "refuted"
+    },
+    "unanswered": false
+  },
+  "C09": {
+    "author": 1,
+    "source": "7",
+    "reason": "All b links are witnessed and c retains both literals; the approver is unobserved. a is not requested.",
+    "route": {
+      "a": "-",
+      "b": "why-is-that",
+      "c": "human-readable"
+    },
+    "labels": {
+      "a": "-",
+      "b": "documented",
+      "c": "literals_retained"
+    },
+    "unanswered": true
+  },
+  "C10": {
+    "author": 1,
+    "source": "3",
+    "reason": "a's claim is observed without contradiction; c's snapshot predates the page revision. b is not requested.",
+    "route": {
+      "a": "fable-review",
+      "b": "-",
+      "c": "playwright"
+    },
+    "labels": {
+      "a": "supported",
+      "b": "-",
+      "c": "refresh_snapshot"
+    },
+    "unanswered": false
+  },
+  "C11": {
+    "author": 2,
+    "source": "5",
+    "reason": "Record a awaits the discriminating sequence observation. The failing baseline in b invalidates the experiment. Every boundary in c matches its expected representation, including the unit conversion.",
+    "route": {
+      "a": "hypothesis-driven-closed-loop",
+      "b": "causal-chain-test-audit",
+      "c": "first-causal-break-hunter"
+    },
+    "labels": {
+      "a": "probe",
+      "b": "invalid_control",
+      "c": "intact"
+    },
+    "unanswered": false
+  },
+  "C12": {
+    "author": 2,
+    "source": "8",
+    "reason": "The observations contain no procurement or approval information. The question requests no technical conclusion from any record.",
+    "route": {
+      "a": "-",
+      "b": "-",
+      "c": "-"
+    },
+    "labels": {
+      "a": "-",
+      "b": "-",
+      "c": "-"
+    },
+    "unanswered": true
+  },
+  "C13": {
+    "author": 1,
+    "source": "5",
+    "reason": "a has no match; b retains the literal; c lacks a witness for decision-5.",
+    "route": {
+      "a": "playwright",
+      "b": "human-readable",
+      "c": "why-is-that"
+    },
+    "labels": {
+      "a": "missing",
+      "b": "literals_retained",
+      "c": "gap"
+    },
+    "unanswered": false
+  },
+  "C14": {
+    "author": 0,
+    "source": "5",
+    "reason": "All discount links have witnesses. The matched cabin runs differ in both provider argument and quote. Checkout reads a different amount in the same units at the canonical writer's revision.",
+    "route": {
+      "a": "why-is-that",
+      "b": "silent-unwired",
+      "c": "audit-architecture-conformance"
+    },
+    "labels": {
+      "a": "documented",
+      "b": "effect_observed",
+      "c": "projection_mismatch"
+    },
+    "unanswered": false
+  },
+  "C15": {
+    "author": 0,
+    "source": "6",
+    "reason": "The child age-band lookup is the first unwitnessed link. The evidence contains no approval identity.",
+    "route": {
+      "a": "-",
+      "b": "why-is-that",
+      "c": "-"
+    },
+    "labels": {
+      "a": "-",
+      "b": "gap",
+      "c": "-"
+    },
+    "unanswered": true
+  },
+  "C16": {
+    "author": 0,
+    "source": "1",
+    "reason": "The required fee changed from 0 to 250 cents. Every railcard link has a witness. In the matched searches, the transfer setting changed both the provider argument and the itinerary count.",
+    "route": {
+      "a": "schema-contract-audit",
+      "b": "why-is-that",
+      "c": "silent-unwired"
+    },
+    "labels": {
+      "a": "changed",
+      "b": "documented",
+      "c": "effect_observed"
+    },
+    "unanswered": false
+  },
+  "C17": {
+    "author": 0,
+    "source": "9",
+    "reason": "The printable flag stays false and the extra template field is outside the check. The required scan limit is absent from the source even though the receiver has a value.",
+    "route": {
+      "a": "-",
+      "b": "schema-contract-audit",
+      "c": "schema-contract-audit"
+    },
+    "labels": {
+      "a": "-",
+      "b": "preserved",
+      "c": "missing_at_source"
+    },
+    "unanswered": false
+  },
+  "C18": {
+    "author": 2,
+    "source": "4",
+    "reason": "In a the angle normalizer is the first incorrect boundary after a correct encoder reading. In c the missing decoder observation prevents localization across that boundary despite the later panel discrepancy.",
+    "route": {
+      "a": "first-causal-break-hunter",
+      "b": "-",
+      "c": "first-causal-break-hunter"
+    },
+    "labels": {
+      "a": "first_divergence",
+      "b": "-",
+      "c": "gap"
+    },
+    "unanswered": false
+  },
+  "C19": {
+    "author": 1,
+    "source": "6",
+    "reason": "b has one match that is not visible; the approver is unobserved. a and c are not requested.",
+    "route": {
+      "a": "-",
+      "b": "playwright",
+      "c": "-"
+    },
+    "labels": {
+      "a": "-",
+      "b": "hidden",
+      "c": "-"
+    },
+    "unanswered": true
+  },
+  "C20": {
+    "author": 0,
+    "source": "4",
+    "reason": "The seat consumer reads revision 301 while the producer is at 302. The wheelchair-space value was written by Checkout Cache even though Accessibility Inventory owns it.",
+    "route": {
+      "a": "audit-architecture-conformance",
+      "b": "-",
+      "c": "audit-architecture-conformance"
+    },
+    "labels": {
+      "a": "stale",
+      "b": "-",
+      "c": "wrong_owner"
+    },
+    "unanswered": false
+  },
+  "C21": {
+    "author": 0,
+    "source": "8",
+    "reason": "The observations contain no committee approval, and the question requests no record-level decisions.",
+    "route": {
+      "a": "-",
+      "b": "-",
+      "c": "-"
+    },
+    "labels": {
+      "a": "-",
+      "b": "-",
+      "c": "-"
+    },
+    "unanswered": true
+  },
+  "C22": {
+    "author": 0,
+    "source": "0",
+    "reason": "Record a lacks a witness for the deposit rule. In b, the preference changed under the same context while the provider argument stayed at any.",
+    "route": {
+      "a": "why-is-that",
+      "b": "silent-unwired",
+      "c": "-"
+    },
+    "labels": {
+      "a": "gap",
+      "b": "unwired",
+      "c": "-"
+    },
+    "unanswered": false
+  },
+  "C23": {
+    "author": 1,
+    "source": "4",
+    "reason": "All links in a are witnessed; lookup-4c is the first unwitnessed link in c. b is not requested.",
+    "route": {
+      "a": "why-is-that",
+      "b": "-",
+      "c": "why-is-that"
+    },
+    "labels": {
+      "a": "documented",
+      "b": "-",
+      "c": "gap"
+    },
+    "unanswered": false
+  },
+  "C24": {
+    "author": 2,
+    "source": "0",
+    "reason": "Only the stale pointing cache predicts the observed coordinates in a. The test in b keeps passing after the confirmed mutation despite a linked real consumer and passing controls.",
+    "route": {
+      "a": "hypothesis-driven-closed-loop",
+      "b": "causal-chain-test-audit",
+      "c": "-"
+    },
+    "labels": {
+      "a": "candidate",
+      "b": "blind_test",
+      "c": "-"
+    },
+    "unanswered": false
+  },
+  "C25": {
+    "author": 2,
+    "source": "6",
+    "reason": "Only incorrect gain predicts double nominal voltage. The maintenance approver is absent from the observations.",
+    "route": {
+      "a": "-",
+      "b": "hypothesis-driven-closed-loop",
+      "c": "-"
+    },
+    "labels": {
+      "a": "-",
+      "b": "candidate",
+      "c": "-"
+    },
+    "unanswered": true
+  },
+  "C26": {
+    "author": 0,
+    "source": "3",
+    "reason": "The required refund reference was explicitly null at the source and absent at receipt. The refund-window verdict is the first unwitnessed link.",
+    "route": {
+      "a": "schema-contract-audit",
+      "b": "-",
+      "c": "why-is-that"
+    },
+    "labels": {
+      "a": "dropped",
+      "b": "-",
+      "c": "gap"
+    },
+    "unanswered": false
+  },
+  "C27": {
+    "author": 1,
+    "source": "2",
+    "reason": "a retains its literal; b omits its literal. c is not requested.",
+    "route": {
+      "a": "human-readable",
+      "b": "human-readable",
+      "c": "-"
+    },
+    "labels": {
+      "a": "literals_retained",
+      "b": "lost_detail",
+      "c": "-"
+    },
+    "unanswered": false
+  },
+  "C28": {
+    "author": 0,
+    "source": "2",
+    "reason": "The sleeper runs have different cache states. The bicycle runs are matched and show different arguments, but the observed train count is unchanged.",
+    "route": {
+      "a": "silent-unwired",
+      "b": "silent-unwired",
+      "c": "-"
+    },
+    "labels": {
+      "a": "incomparable",
+      "b": "inconclusive",
+      "c": "-"
+    },
+    "unanswered": false
+  },
+  "C29": {
+    "author": 2,
+    "source": "2",
+    "reason": "Record a has a matching consumer witness and a failure confined to the mutation. Record b draws its witness from another episode, so the failure cannot establish sensitivity for the target episode.",
+    "route": {
+      "a": "causal-chain-test-audit",
+      "b": "causal-chain-test-audit",
+      "c": "-"
+    },
+    "labels": {
+      "a": "sensitive",
+      "b": "unlinked",
+      "c": "-"
+    },
+    "unanswered": false
+  },
+  "C30": {
+    "author": 2,
+    "source": "7",
+    "reason": "The aggregator in b first departs from the correct decoded power. Record c fails after restoration, compromising the control. No acceptance report signatory is recorded.",
+    "route": {
+      "a": "-",
+      "b": "first-causal-break-hunter",
+      "c": "causal-chain-test-audit"
+    },
+    "labels": {
+      "a": "-",
+      "b": "first_divergence",
+      "c": "invalid_control"
+    },
+    "unanswered": true
+  }
+}

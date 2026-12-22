@@ -1,0 +1,1843 @@
+[
+  {
+    "id": "C01",
+    "question": "Who approved the warehouse picking terminal deployment?",
+    "records": {
+      "a": {
+        "chain": [
+          "read-8",
+          "render-8"
+        ],
+        "witnessed": []
+      },
+      "b": {
+        "snapshot_revision": 8,
+        "page_revision": 8,
+        "target": "Reprint tag",
+        "matches": [
+          "Reprint tag"
+        ],
+        "visible": true
+      },
+      "c": {
+        "claims": [
+          "tag-8"
+        ],
+        "observed": [
+          "tag-8"
+        ],
+        "contradicted": []
+      }
+    },
+    "options": {
+      "a": [
+        "gap",
+        "-",
+        "documented"
+      ],
+      "b": [
+        "located",
+        "-",
+        "missing",
+        "hidden",
+        "refresh_snapshot",
+        "ambiguous"
+      ],
+      "c": [
+        "supported",
+        "contradicted",
+        "-",
+        "unverified"
+      ]
+    }
+  },
+  {
+    "id": "C02",
+    "question": "How did the required telemetry fields survive the observatory archive round trips in records b and c, respectively?",
+    "records": {
+      "a": {
+        "episode": "archive-1002",
+        "witness_episode": "archive-1002",
+        "real_consumer": true,
+        "baseline": true,
+        "mutation": true,
+        "restored": true
+      },
+      "b": {
+        "version": "archive-8",
+        "read_version": "archive-8",
+        "required": [
+          "exposure_id",
+          "quality_flag",
+          "rejection_reason"
+        ],
+        "sent": {
+          "exposure_id": "E1003",
+          "quality_flag": false,
+          "rejection_reason": null
+        },
+        "received": {
+          "exposure_id": "E1003",
+          "quality_flag": false,
+          "rejection_reason": null,
+          "storage_tier": "cold"
+        }
+      },
+      "c": {
+        "version": "archive-9",
+        "read_version": "archive-9",
+        "required": [
+          "exposure_id",
+          "dropped_frames"
+        ],
+        "sent": {
+          "exposure_id": "E1004",
+          "dropped_frames": 0
+        },
+        "received": {
+          "exposure_id": "E1004",
+          "dropped_frames": 3
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "unlinked",
+        "blind_test",
+        "invalid_control",
+        "sensitive",
+        "-"
+      ],
+      "b": [
+        "-",
+        "changed",
+        "dropped",
+        "missing_at_source",
+        "preserved",
+        "version_mismatch"
+      ],
+      "c": [
+        "dropped",
+        "missing_at_source",
+        "changed",
+        "version_mismatch",
+        "-",
+        "preserved"
+      ]
+    }
+  },
+  {
+    "id": "C03",
+    "question": "For the warehouse picking terminal, assess the claims in records b and c against their recorded evidence.",
+    "records": {
+      "a": {
+        "before": "Pick 9 units.",
+        "after": "Pick 9 units.",
+        "preserve": [
+          "9 units"
+        ]
+      },
+      "b": {
+        "claims": [
+          "quantity-9"
+        ],
+        "observed": [
+          "quantity-9"
+        ],
+        "contradicted": []
+      },
+      "c": {
+        "claims": [
+          "location-9"
+        ],
+        "observed": [],
+        "contradicted": [
+          "location-9"
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "literals_retained",
+        "-",
+        "lost_detail",
+        "check_source"
+      ],
+      "b": [
+        "unverified",
+        "contradicted",
+        "-",
+        "supported"
+      ],
+      "c": [
+        "-",
+        "unverified",
+        "contradicted",
+        "supported"
+      ]
+    }
+  },
+  {
+    "id": "C04",
+    "question": "What can be established about the pass status consumed in record b, what effect did the confirmation channel setting have in record c, and who signed off on the pass renewal rollout?",
+    "records": {
+      "a": {
+        "version": "mobile-pass-v7",
+        "read_version": "mobile-pass-v6",
+        "required": [
+          "validFrom"
+        ],
+        "sent": {
+          "validFrom": "2027-01-08"
+        },
+        "received": {
+          "validFrom": "2027-01-08"
+        }
+      },
+      "b": {
+        "owner": "Pass Registry",
+        "writer": "Pass Registry",
+        "produced": "active",
+        "consumed": null,
+        "revision": "pass-724",
+        "read_revision": null
+      },
+      "c": {
+        "a": {
+          "context": "ridge pass renewal / r73 / cold",
+          "setting": "email",
+          "argument": "delivery=email",
+          "effect": "email confirmation"
+        },
+        "b": {
+          "context": "ridge pass renewal / r73 / cold",
+          "setting": "in-app",
+          "argument": "delivery=in-app",
+          "effect": "in-app confirmation"
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "-",
+        "dropped",
+        "missing_at_source",
+        "preserved",
+        "changed",
+        "version_mismatch"
+      ],
+      "b": [
+        "wrong_owner",
+        "unobserved",
+        "projection_mismatch",
+        "-",
+        "conforms",
+        "stale"
+      ],
+      "c": [
+        "incomparable",
+        "-",
+        "unwired",
+        "effect_observed",
+        "inconclusive"
+      ]
+    }
+  },
+  {
+    "id": "C05",
+    "question": "For the observatory weather feed, how did the required fields fare in record a, what can record b establish about the missing wind readings, and does the test in record c detect interruption of the weather update?",
+    "records": {
+      "a": {
+        "version": "weather-4",
+        "read_version": "weather-4",
+        "required": [
+          "humidity_pct",
+          "rain_detected"
+        ],
+        "sent": {
+          "humidity_pct": 68,
+          "rain_detected": false
+        },
+        "received": {
+          "humidity_pct": 68
+        }
+      },
+      "b": {
+        "predictions": {
+          "anemometer timeout": "empty wind sample",
+          "gateway filtering": "empty wind sample",
+          "unit conversion error": "scaled wind sample"
+        },
+        "observation": "empty wind sample"
+      },
+      "c": {
+        "episode": "weather-218",
+        "witness_episode": "weather-218",
+        "real_consumer": true,
+        "baseline": true,
+        "mutation": false,
+        "restored": true
+      }
+    },
+    "options": {
+      "a": [
+        "changed",
+        "-",
+        "dropped",
+        "missing_at_source",
+        "version_mismatch",
+        "preserved"
+      ],
+      "b": [
+        "probe",
+        "-",
+        "candidate",
+        "refuted",
+        "indistinguishable"
+      ],
+      "c": [
+        "sensitive",
+        "invalid_control",
+        "blind_test",
+        "unlinked",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C06",
+    "question": "For the warehouse picking terminal, assess the claim in record a, the Open tote target in record b, and the required wording in record c.",
+    "records": {
+      "a": {
+        "claims": [
+          "label-1"
+        ],
+        "observed": [
+          "label-1"
+        ],
+        "contradicted": [
+          "label-1"
+        ]
+      },
+      "b": {
+        "snapshot_revision": 3,
+        "page_revision": 3,
+        "target": "Open tote",
+        "matches": [
+          "Open tote",
+          "Open tote"
+        ],
+        "visible": true
+      },
+      "c": {
+        "before": "Retry after 5 minutes.",
+        "after": "Retry later.",
+        "preserve": [
+          "5 minutes"
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "-",
+        "contradicted",
+        "supported",
+        "unverified"
+      ],
+      "b": [
+        "located",
+        "-",
+        "ambiguous",
+        "refresh_snapshot",
+        "hidden",
+        "missing"
+      ],
+      "c": [
+        "literals_retained",
+        "-",
+        "lost_detail",
+        "check_source"
+      ]
+    }
+  },
+  {
+    "id": "C07",
+    "question": "For the warehouse picking terminal, what does record a show about the Confirm pick target, and does record b retain the required wording?",
+    "records": {
+      "a": {
+        "snapshot_revision": 2,
+        "page_revision": 2,
+        "target": "Confirm pick",
+        "matches": [
+          "Confirm pick"
+        ],
+        "visible": true
+      },
+      "b": {
+        "before": "Scan within 30 seconds.",
+        "after": "Scan within 30 seconds.",
+        "preserve": [
+          "30 seconds"
+        ]
+      },
+      "c": {
+        "claims": [
+          "receipt-0"
+        ],
+        "observed": [],
+        "contradicted": []
+      }
+    },
+    "options": {
+      "a": [
+        "refresh_snapshot",
+        "located",
+        "-",
+        "ambiguous",
+        "missing",
+        "hidden"
+      ],
+      "b": [
+        "-",
+        "literals_retained",
+        "check_source",
+        "lost_detail"
+      ],
+      "c": [
+        "supported",
+        "contradicted",
+        "unverified",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C08",
+    "question": "In the observatory spectrograph pipeline, what conclusion is justified about the telemetry handoff in record a, and how does the wavelength observation in record c affect the proposed explanations?",
+    "records": {
+      "a": {
+        "version": "spectro-3",
+        "read_version": "spectro-4",
+        "required": [
+          "grating_id",
+          "slit_um"
+        ],
+        "sent": {
+          "grating_id": "G12",
+          "slit_um": 75
+        },
+        "received": {
+          "grating_id": "G12",
+          "slit_um": 75
+        }
+      },
+      "b": {
+        "chain": [
+          {
+            "name": "lamp controller",
+            "episode": "spectro-410",
+            "expected": "argon",
+            "observed": "argon"
+          },
+          {
+            "name": "calibration queue",
+            "episode": "spectro-410",
+            "expected": "argon",
+            "observed": null
+          }
+        ]
+      },
+      "c": {
+        "predictions": {
+          "temperature drift": "gradual wavelength shift",
+          "wrong calibration file": "constant wavelength offset"
+        },
+        "observation": "alternating wavelength offsets"
+      }
+    },
+    "options": {
+      "a": [
+        "preserved",
+        "version_mismatch",
+        "-",
+        "missing_at_source",
+        "dropped",
+        "changed"
+      ],
+      "b": [
+        "gap",
+        "intact",
+        "first_divergence",
+        "-"
+      ],
+      "c": [
+        "-",
+        "candidate",
+        "refuted",
+        "indistinguishable",
+        "probe"
+      ]
+    }
+  },
+  {
+    "id": "C09",
+    "question": "For the warehouse picking terminal, is the evidence chain in record b complete, does record c retain its required wording, and who approved the change?",
+    "records": {
+      "a": {
+        "claims": [
+          "tote-7"
+        ],
+        "observed": [],
+        "contradicted": []
+      },
+      "b": {
+        "chain": [
+          "event-7",
+          "rule-7",
+          "result-7"
+        ],
+        "witnessed": [
+          "event-7",
+          "rule-7",
+          "result-7"
+        ]
+      },
+      "c": {
+        "before": "Do not scan bin B7.",
+        "after": "Do not scan bin B7.",
+        "preserve": [
+          "Do not",
+          "bin B7"
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "supported",
+        "contradicted",
+        "-",
+        "unverified"
+      ],
+      "b": [
+        "gap",
+        "documented",
+        "-"
+      ],
+      "c": [
+        "check_source",
+        "-",
+        "lost_detail",
+        "literals_retained"
+      ]
+    }
+  },
+  {
+    "id": "C10",
+    "question": "For the warehouse picking terminal, assess the claim in record a and the freshness of the target observation in record c.",
+    "records": {
+      "a": {
+        "claims": [
+          "inventory-3"
+        ],
+        "observed": [
+          "inventory-3"
+        ],
+        "contradicted": []
+      },
+      "b": {
+        "chain": [
+          "input-3",
+          "rule-3"
+        ],
+        "witnessed": [
+          "input-3"
+        ]
+      },
+      "c": {
+        "snapshot_revision": 4,
+        "page_revision": 5,
+        "target": "Skip bin",
+        "matches": [
+          "Skip bin"
+        ],
+        "visible": true
+      }
+    },
+    "options": {
+      "a": [
+        "unverified",
+        "contradicted",
+        "supported",
+        "-"
+      ],
+      "b": [
+        "gap",
+        "documented",
+        "-"
+      ],
+      "c": [
+        "ambiguous",
+        "located",
+        "hidden",
+        "-",
+        "missing",
+        "refresh_snapshot"
+      ]
+    }
+  },
+  {
+    "id": "C11",
+    "question": "While investigating observatory camera telemetry, what is the next diagnostic step for record a, how reliable is the mutation experiment in record b, and where, if anywhere, does the exposure duration in record c depart from expectations?",
+    "records": {
+      "a": {
+        "predictions": {
+          "frame counter rollover": "sequence restarts at zero",
+          "network duplication": "sequence repeats last frame"
+        },
+        "observation": null
+      },
+      "b": {
+        "episode": "camera-614",
+        "witness_episode": "camera-614",
+        "real_consumer": true,
+        "baseline": false,
+        "mutation": false,
+        "restored": true
+      },
+      "c": {
+        "chain": [
+          {
+            "name": "exposure timer",
+            "episode": "camera-615",
+            "expected": "125 ms",
+            "observed": "125 ms"
+          },
+          {
+            "name": "duration converter",
+            "episode": "camera-615",
+            "expected": "0.125 s",
+            "observed": "0.125 s"
+          },
+          {
+            "name": "archive header",
+            "episode": "camera-615",
+            "expected": "0.125 s",
+            "observed": "0.125 s"
+          }
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "-",
+        "candidate",
+        "indistinguishable",
+        "probe",
+        "refuted"
+      ],
+      "b": [
+        "-",
+        "blind_test",
+        "unlinked",
+        "sensitive",
+        "invalid_control"
+      ],
+      "c": [
+        "gap",
+        "intact",
+        "-",
+        "first_divergence"
+      ]
+    }
+  },
+  {
+    "id": "C12",
+    "question": "Who approved the observatory's procurement budget for the adaptive optics telemetry upgrade?",
+    "records": {
+      "a": {
+        "chain": [
+          {
+            "name": "mirror actuator",
+            "episode": "optics-901",
+            "expected": "14 um",
+            "observed": "14 um"
+          },
+          {
+            "name": "displacement logger",
+            "episode": "optics-901",
+            "expected": "14 um",
+            "observed": "14 um"
+          }
+        ]
+      },
+      "b": {
+        "predictions": {
+          "focus motor backlash": "direction dependent residual",
+          "mirror heating": "time dependent residual"
+        },
+        "observation": "direction dependent residual"
+      },
+      "c": {
+        "version": "optics-7",
+        "read_version": "optics-7",
+        "required": [
+          "focus_offset_um"
+        ],
+        "sent": {
+          "focus_offset_um": null
+        },
+        "received": {
+          "focus_offset_um": null
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "gap",
+        "intact",
+        "first_divergence",
+        "-"
+      ],
+      "b": [
+        "candidate",
+        "probe",
+        "indistinguishable",
+        "refuted",
+        "-"
+      ],
+      "c": [
+        "preserved",
+        "-",
+        "changed",
+        "dropped",
+        "missing_at_source",
+        "version_mismatch"
+      ]
+    }
+  },
+  {
+    "id": "C13",
+    "question": "For the warehouse picking terminal, assess the Finish batch target in record a, the required wording in record b, and the evidence chain in record c.",
+    "records": {
+      "a": {
+        "snapshot_revision": 6,
+        "page_revision": 6,
+        "target": "Finish batch",
+        "matches": [],
+        "visible": false
+      },
+      "b": {
+        "before": "Report damage before 14:00.",
+        "after": "Report damage before 14:00.",
+        "preserve": [
+          "before 14:00"
+        ]
+      },
+      "c": {
+        "chain": [
+          "sensor-5",
+          "decision-5"
+        ],
+        "witnessed": [
+          "sensor-5"
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "located",
+        "missing",
+        "ambiguous",
+        "hidden",
+        "-",
+        "refresh_snapshot"
+      ],
+      "b": [
+        "lost_detail",
+        "check_source",
+        "-",
+        "literals_retained"
+      ],
+      "c": [
+        "documented",
+        "-",
+        "gap"
+      ]
+    }
+  },
+  {
+    "id": "C14",
+    "question": "How complete is the evidence for the group discount verdict in record a, what effect did the cabin setting have on the group quote in record b, and does the checkout read in record c faithfully project the group fare?",
+    "records": {
+      "a": {
+        "chain": [
+          "group-size-capture",
+          "group-threshold-rule",
+          "group-discount-verdict"
+        ],
+        "witnessed": [
+          "group-size-capture",
+          "group-threshold-rule",
+          "group-discount-verdict"
+        ]
+      },
+      "b": {
+        "a": {
+          "context": "estuary group quote / r51 / cold",
+          "setting": "standard",
+          "argument": "cabin=standard",
+          "effect": "quote 180 GBP"
+        },
+        "b": {
+          "context": "estuary group quote / r51 / cold",
+          "setting": "first",
+          "argument": "cabin=first",
+          "effect": "quote 310 GBP"
+        }
+      },
+      "c": {
+        "owner": "Group Fare Engine",
+        "writer": "Group Fare Engine",
+        "produced": "31000 GBP minor units",
+        "consumed": "30000 GBP minor units",
+        "revision": "group-509",
+        "read_revision": "group-509"
+      }
+    },
+    "options": {
+      "a": [
+        "-",
+        "documented",
+        "gap"
+      ],
+      "b": [
+        "-",
+        "unwired",
+        "effect_observed",
+        "inconclusive",
+        "incomparable"
+      ],
+      "c": [
+        "wrong_owner",
+        "stale",
+        "-",
+        "unobserved",
+        "conforms",
+        "projection_mismatch"
+      ]
+    }
+  },
+  {
+    "id": "C15",
+    "question": "How complete is the evidence trail for the child fare verdict in record b, and who approved the child fare rule for the railway ticket service?",
+    "records": {
+      "a": {
+        "a": {
+          "context": "forest family search / r63 / cold",
+          "setting": "nearby seats",
+          "argument": "seating=clustered",
+          "effect": "2 offers"
+        },
+        "b": {
+          "context": "forest family search / r63 / cold",
+          "setting": "any seats",
+          "argument": "seating=any",
+          "effect": "6 offers"
+        }
+      },
+      "b": {
+        "chain": [
+          "child-age-capture",
+          "child-band-lookup",
+          "child-fare-verdict"
+        ],
+        "witnessed": [
+          "child-age-capture",
+          "child-fare-verdict"
+        ]
+      },
+      "c": {
+        "version": "child-fare-v2",
+        "read_version": "child-fare-v2",
+        "required": [
+          "ageBand"
+        ],
+        "sent": {
+          "ageBand": "5-15"
+        },
+        "received": {
+          "ageBand": "5-15"
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "effect_observed",
+        "incomparable",
+        "inconclusive",
+        "-",
+        "unwired"
+      ],
+      "b": [
+        "-",
+        "gap",
+        "documented"
+      ],
+      "c": [
+        "dropped",
+        "preserved",
+        "changed",
+        "version_mismatch",
+        "missing_at_source",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C16",
+    "question": "What happened to the exchange fee during the handoff in record a, how complete is the evidence trail for the railcard verdict in record b, and what effect did the transfer setting have in record c?",
+    "records": {
+      "a": {
+        "version": "exchange-v3",
+        "read_version": "exchange-v3",
+        "required": [
+          "exchangeFeeCents"
+        ],
+        "sent": {
+          "exchangeFeeCents": 0
+        },
+        "received": {
+          "exchangeFeeCents": 250
+        }
+      },
+      "b": {
+        "chain": [
+          "railcard-scan",
+          "railcard-eligibility-rule",
+          "railcard-verdict"
+        ],
+        "witnessed": [
+          "railcard-scan",
+          "railcard-eligibility-rule",
+          "railcard-verdict"
+        ]
+      },
+      "c": {
+        "a": {
+          "context": "upland fare search / r24 / cold",
+          "setting": "direct",
+          "argument": "maxChanges=0",
+          "effect": "3 itineraries"
+        },
+        "b": {
+          "context": "upland fare search / r24 / cold",
+          "setting": "one transfer allowed",
+          "argument": "maxChanges=1",
+          "effect": "9 itineraries"
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "version_mismatch",
+        "-",
+        "missing_at_source",
+        "dropped",
+        "preserved",
+        "changed"
+      ],
+      "b": [
+        "-",
+        "documented",
+        "gap"
+      ],
+      "c": [
+        "unwired",
+        "incomparable",
+        "-",
+        "effect_observed",
+        "inconclusive"
+      ]
+    }
+  },
+  {
+    "id": "C17",
+    "question": "What does the handoff in record b show about the required printable flag, and what does the handoff in record c show about the required scan limit?",
+    "records": {
+      "a": {
+        "a": {
+          "context": "valley ticket dispatch / r91 / cold",
+          "setting": "wallet",
+          "argument": "format=wallet",
+          "effect": "wallet pass"
+        },
+        "b": {
+          "context": "valley ticket dispatch / r91 / cold",
+          "setting": "print",
+          "argument": "format=pdf",
+          "effect": "printable PDF"
+        }
+      },
+      "b": {
+        "version": "ticket-dispatch-v5",
+        "read_version": "ticket-dispatch-v5",
+        "required": [
+          "printable"
+        ],
+        "sent": {
+          "printable": false
+        },
+        "received": {
+          "printable": false,
+          "template": "valley-standard"
+        }
+      },
+      "c": {
+        "version": "ticket-scan-v8",
+        "read_version": "ticket-scan-v8",
+        "required": [
+          "scanLimit"
+        ],
+        "sent": {
+          "ticketType": "day-return"
+        },
+        "received": {
+          "scanLimit": 2,
+          "ticketType": "day-return"
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "inconclusive",
+        "-",
+        "effect_observed",
+        "unwired",
+        "incomparable"
+      ],
+      "b": [
+        "-",
+        "dropped",
+        "missing_at_source",
+        "preserved",
+        "version_mismatch",
+        "changed"
+      ],
+      "c": [
+        "-",
+        "changed",
+        "preserved",
+        "dropped",
+        "missing_at_source",
+        "version_mismatch"
+      ]
+    }
+  },
+  {
+    "id": "C18",
+    "question": "How far can investigators localize the earliest departure from expected observatory dome telemetry in each of records a and c?",
+    "records": {
+      "a": {
+        "chain": [
+          {
+            "name": "dome encoder",
+            "episode": "dome-507",
+            "expected": "182 deg",
+            "observed": "182 deg"
+          },
+          {
+            "name": "angle normalizer",
+            "episode": "dome-507",
+            "expected": "182 deg",
+            "observed": "178 deg"
+          },
+          {
+            "name": "operator display",
+            "episode": "dome-507",
+            "expected": "182 deg",
+            "observed": "178 deg"
+          }
+        ]
+      },
+      "b": {
+        "version": "dome-5",
+        "read_version": "dome-5",
+        "required": [
+          "vent_count"
+        ],
+        "sent": {
+          "vent_count": 0
+        },
+        "received": {
+          "vent_count": 2
+        }
+      },
+      "c": {
+        "chain": [
+          {
+            "name": "shutter sensor",
+            "episode": "dome-508",
+            "expected": "closed",
+            "observed": "closed"
+          },
+          {
+            "name": "relay decoder",
+            "episode": "dome-508",
+            "expected": "closed",
+            "observed": null
+          },
+          {
+            "name": "status panel",
+            "episode": "dome-508",
+            "expected": "closed",
+            "observed": "open"
+          }
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "first_divergence",
+        "intact",
+        "-",
+        "gap"
+      ],
+      "b": [
+        "preserved",
+        "missing_at_source",
+        "dropped",
+        "-",
+        "version_mismatch",
+        "changed"
+      ],
+      "c": [
+        "first_divergence",
+        "gap",
+        "-",
+        "intact"
+      ]
+    }
+  },
+  {
+    "id": "C19",
+    "question": "For the warehouse picking terminal, what does record b show about the Pause route target, and who approved the terminal release?",
+    "records": {
+      "a": {
+        "before": "Use lane seven only.",
+        "after": "Use lane seven only.",
+        "preserve": [
+          "lane seven"
+        ]
+      },
+      "b": {
+        "snapshot_revision": 7,
+        "page_revision": 7,
+        "target": "Pause route",
+        "matches": [
+          "Pause route"
+        ],
+        "visible": false
+      },
+      "c": {
+        "claims": [
+          "route-6"
+        ],
+        "observed": [],
+        "contradicted": []
+      }
+    },
+    "options": {
+      "a": [
+        "check_source",
+        "-",
+        "lost_detail",
+        "literals_retained"
+      ],
+      "b": [
+        "located",
+        "ambiguous",
+        "-",
+        "refresh_snapshot",
+        "missing",
+        "hidden"
+      ],
+      "c": [
+        "supported",
+        "unverified",
+        "contradicted",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C20",
+    "question": "Does the seat assignment read in record a satisfy the ticket service's ownership, revision, and value requirements, and does the wheelchair-space read in record c satisfy those same requirements?",
+    "records": {
+      "a": {
+        "owner": "Seat Inventory",
+        "writer": "Seat Inventory",
+        "produced": "coach C seat 14",
+        "consumed": "coach C seat 14",
+        "revision": "seat-302",
+        "read_revision": "seat-301"
+      },
+      "b": {
+        "version": "seat-map-v6",
+        "read_version": "seat-map-v6",
+        "required": [
+          "coach"
+        ],
+        "sent": {
+          "coach": "C"
+        },
+        "received": {
+          "coach": "C",
+          "legend": "standard"
+        }
+      },
+      "c": {
+        "owner": "Accessibility Inventory",
+        "writer": "Checkout Cache",
+        "produced": "1 wheelchair space",
+        "consumed": "1 wheelchair space",
+        "revision": "space-406",
+        "read_revision": "space-406"
+      }
+    },
+    "options": {
+      "a": [
+        "wrong_owner",
+        "conforms",
+        "unobserved",
+        "projection_mismatch",
+        "stale",
+        "-"
+      ],
+      "b": [
+        "-",
+        "version_mismatch",
+        "changed",
+        "missing_at_source",
+        "dropped",
+        "preserved"
+      ],
+      "c": [
+        "wrong_owner",
+        "unobserved",
+        "-",
+        "projection_mismatch",
+        "stale",
+        "conforms"
+      ]
+    }
+  },
+  {
+    "id": "C21",
+    "question": "Which committee approved the railway ticket service's weekend fare policy?",
+    "records": {
+      "a": {
+        "owner": "Weekend Fare Engine",
+        "writer": "Weekend Fare Engine",
+        "produced": "1850 GBP minor units",
+        "consumed": "1850 GBP minor units",
+        "revision": "weekend-841",
+        "read_revision": "weekend-841"
+      },
+      "b": {
+        "chain": [
+          "weekend-calendar-input",
+          "weekend-fare-rule",
+          "weekend-price-verdict"
+        ],
+        "witnessed": [
+          "weekend-calendar-input",
+          "weekend-fare-rule"
+        ]
+      },
+      "c": {
+        "version": "weekend-ticket-v3",
+        "read_version": "weekend-ticket-v3",
+        "required": [
+          "returnAllowed"
+        ],
+        "sent": {
+          "returnAllowed": false
+        },
+        "received": {
+          "returnAllowed": false
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "wrong_owner",
+        "unobserved",
+        "stale",
+        "conforms",
+        "-",
+        "projection_mismatch"
+      ],
+      "b": [
+        "gap",
+        "documented",
+        "-"
+      ],
+      "c": [
+        "missing_at_source",
+        "-",
+        "version_mismatch",
+        "preserved",
+        "changed",
+        "dropped"
+      ]
+    }
+  },
+  {
+    "id": "C22",
+    "question": "For the railway ticket service, how complete is the evidence behind the deposit verdict in record a, and what do the paired seat searches in record b establish about the seat preference?",
+    "records": {
+      "a": {
+        "chain": [
+          "deposit-quote",
+          "deposit-rule",
+          "deposit-verdict"
+        ],
+        "witnessed": [
+          "deposit-quote",
+          "deposit-verdict"
+        ]
+      },
+      "b": {
+        "a": {
+          "context": "harbor seat search / r17 / cold",
+          "setting": "aisle",
+          "argument": "any",
+          "effect": "12 seats"
+        },
+        "b": {
+          "context": "harbor seat search / r17 / cold",
+          "setting": "window",
+          "argument": "any",
+          "effect": "12 seats"
+        }
+      },
+      "c": {
+        "version": "hold-v2",
+        "read_version": "hold-v2",
+        "required": [
+          "holdMinutes"
+        ],
+        "sent": {
+          "holdMinutes": 8
+        },
+        "received": {
+          "holdMinutes": 8
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "documented",
+        "gap",
+        "-"
+      ],
+      "b": [
+        "-",
+        "inconclusive",
+        "incomparable",
+        "effect_observed",
+        "unwired"
+      ],
+      "c": [
+        "-",
+        "changed",
+        "version_mismatch",
+        "dropped",
+        "preserved",
+        "missing_at_source"
+      ]
+    }
+  },
+  {
+    "id": "C23",
+    "question": "For the warehouse picking terminal, is the evidence chain complete in record a, and where is the first missing link in record c?",
+    "records": {
+      "a": {
+        "chain": [
+          "scan-4",
+          "lookup-4",
+          "prompt-4"
+        ],
+        "witnessed": [
+          "scan-4",
+          "lookup-4",
+          "prompt-4"
+        ]
+      },
+      "b": {
+        "claims": [
+          "build-4"
+        ],
+        "observed": [],
+        "contradicted": []
+      },
+      "c": {
+        "chain": [
+          "scan-4c",
+          "lookup-4c",
+          "prompt-4c"
+        ],
+        "witnessed": [
+          "scan-4c",
+          "prompt-4c"
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "gap",
+        "documented",
+        "-"
+      ],
+      "b": [
+        "unverified",
+        "supported",
+        "contradicted",
+        "-"
+      ],
+      "c": [
+        "gap",
+        "documented",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C24",
+    "question": "During an observatory pointing telemetry regression, which explanation does record a favor, and how effectively does the test in record b detect a disconnected pointing update?",
+    "records": {
+      "a": {
+        "predictions": {
+          "encoder rounding": "whole degrees",
+          "stale pointing cache": "previous coordinates",
+          "axis swap": "reversed coordinates"
+        },
+        "observation": "previous coordinates"
+      },
+      "b": {
+        "episode": "pointing-104",
+        "witness_episode": "pointing-104",
+        "real_consumer": true,
+        "baseline": true,
+        "mutation": true,
+        "restored": true
+      },
+      "c": {
+        "version": "mount-2",
+        "read_version": "mount-2",
+        "required": [
+          "azimuth_deg",
+          "tracking"
+        ],
+        "sent": {
+          "azimuth_deg": 134.6,
+          "tracking": true
+        },
+        "received": {
+          "azimuth_deg": 134.6,
+          "tracking": true
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "candidate",
+        "-",
+        "indistinguishable",
+        "probe",
+        "refuted"
+      ],
+      "b": [
+        "sensitive",
+        "-",
+        "unlinked",
+        "blind_test",
+        "invalid_control"
+      ],
+      "c": [
+        "dropped",
+        "changed",
+        "version_mismatch",
+        "missing_at_source",
+        "preserved",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C25",
+    "question": "Which explanation for the observatory cryostat telemetry anomaly is provisionally favored by record b, and who authorized the overnight maintenance window?",
+    "records": {
+      "a": {
+        "episode": "cryostat-720",
+        "witness_episode": "cryostat-720",
+        "real_consumer": false,
+        "baseline": true,
+        "mutation": true,
+        "restored": true
+      },
+      "b": {
+        "predictions": {
+          "thermistor disconnection": "open circuit",
+          "incorrect gain": "double nominal voltage",
+          "frozen sampler": "unchanging nominal voltage"
+        },
+        "observation": "double nominal voltage"
+      },
+      "c": {
+        "version": "cryo-2",
+        "read_version": "cryo-2",
+        "required": [
+          "coolant_pressure_kpa",
+          "pump_active"
+        ],
+        "sent": {
+          "pump_active": true
+        },
+        "received": {
+          "pump_active": true
+        }
+      }
+    },
+    "options": {
+      "a": [
+        "sensitive",
+        "invalid_control",
+        "unlinked",
+        "blind_test",
+        "-"
+      ],
+      "b": [
+        "probe",
+        "-",
+        "candidate",
+        "refuted",
+        "indistinguishable"
+      ],
+      "c": [
+        "dropped",
+        "preserved",
+        "changed",
+        "-",
+        "version_mismatch",
+        "missing_at_source"
+      ]
+    }
+  },
+  {
+    "id": "C26",
+    "question": "What happened to the refund reference during the handoff in record a, and how complete is the evidence trail for the refund-window verdict in record c?",
+    "records": {
+      "a": {
+        "version": "refund-v4",
+        "read_version": "refund-v4",
+        "required": [
+          "refundReference"
+        ],
+        "sent": {
+          "refundReference": null
+        },
+        "received": {}
+      },
+      "b": {
+        "owner": "Refund Ledger",
+        "writer": "Refund Ledger",
+        "produced": "pending",
+        "consumed": "pending",
+        "revision": "refund-211",
+        "read_revision": "refund-211"
+      },
+      "c": {
+        "chain": [
+          "refund-window-input",
+          "refund-window-rule",
+          "refund-window-verdict"
+        ],
+        "witnessed": [
+          "refund-window-input",
+          "refund-window-rule"
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "dropped",
+        "preserved",
+        "version_mismatch",
+        "-",
+        "missing_at_source",
+        "changed"
+      ],
+      "b": [
+        "stale",
+        "conforms",
+        "wrong_owner",
+        "projection_mismatch",
+        "-",
+        "unobserved"
+      ],
+      "c": [
+        "-",
+        "gap",
+        "documented"
+      ]
+    }
+  },
+  {
+    "id": "C27",
+    "question": "For the warehouse picking terminal, do records a and b each retain their required wording?",
+    "records": {
+      "a": {
+        "before": "Keep tote 12 closed.",
+        "after": "Keep tote 12 closed.",
+        "preserve": [
+          "tote 12"
+        ]
+      },
+      "b": {
+        "before": "Wait at least 8 seconds.",
+        "after": "Wait briefly.",
+        "preserve": [
+          "8 seconds"
+        ]
+      },
+      "c": {
+        "chain": [
+          "scan-2",
+          "display-2"
+        ],
+        "witnessed": [
+          "scan-2"
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "literals_retained",
+        "lost_detail",
+        "check_source",
+        "-"
+      ],
+      "b": [
+        "check_source",
+        "-",
+        "lost_detail",
+        "literals_retained"
+      ],
+      "c": [
+        "gap",
+        "documented",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C28",
+    "question": "What can the ticket service infer about the sleeper berth preference from the pair in record a and about the bicycle-space filter's effect from the pair in record b?",
+    "records": {
+      "a": {
+        "a": {
+          "context": "moor sleeper quote / r32 / cold",
+          "setting": "lower",
+          "argument": "berth=lower",
+          "effect": "2 berths"
+        },
+        "b": {
+          "context": "moor sleeper quote / r32 / warm",
+          "setting": "upper",
+          "argument": "berth=upper",
+          "effect": "5 berths"
+        }
+      },
+      "b": {
+        "a": {
+          "context": "orchard bike quote / r38 / cold",
+          "setting": "exclude bicycles",
+          "argument": "bike=false",
+          "effect": "4 trains"
+        },
+        "b": {
+          "context": "orchard bike quote / r38 / cold",
+          "setting": "require bicycle space",
+          "argument": "bike=true",
+          "effect": "4 trains"
+        }
+      },
+      "c": {
+        "owner": "Berth Inventory",
+        "writer": "Berth Inventory",
+        "produced": "2",
+        "consumed": "2",
+        "revision": "berth-153",
+        "read_revision": "berth-153"
+      }
+    },
+    "options": {
+      "a": [
+        "incomparable",
+        "-",
+        "effect_observed",
+        "unwired",
+        "inconclusive"
+      ],
+      "b": [
+        "unwired",
+        "-",
+        "incomparable",
+        "effect_observed",
+        "inconclusive"
+      ],
+      "c": [
+        "unobserved",
+        "-",
+        "stale",
+        "conforms",
+        "projection_mismatch",
+        "wrong_owner"
+      ]
+    }
+  },
+  {
+    "id": "C29",
+    "question": "What does each of records a and b establish about its respective test's ability to detect a broken guide-star telemetry connection at the observatory?",
+    "records": {
+      "a": {
+        "episode": "guide-331",
+        "witness_episode": "guide-331",
+        "real_consumer": true,
+        "baseline": true,
+        "mutation": false,
+        "restored": true
+      },
+      "b": {
+        "episode": "guide-332",
+        "witness_episode": "guide-329",
+        "real_consumer": true,
+        "baseline": true,
+        "mutation": false,
+        "restored": true
+      },
+      "c": {
+        "chain": [
+          {
+            "name": "centroid extractor",
+            "episode": "guide-333",
+            "expected": "0.42 arcsec",
+            "observed": "0.42 arcsec"
+          },
+          {
+            "name": "guiding dashboard",
+            "episode": "guide-333",
+            "expected": "0.42 arcsec",
+            "observed": "0.24 arcsec"
+          }
+        ]
+      }
+    },
+    "options": {
+      "a": [
+        "-",
+        "unlinked",
+        "sensitive",
+        "blind_test",
+        "invalid_control"
+      ],
+      "b": [
+        "invalid_control",
+        "unlinked",
+        "sensitive",
+        "blind_test",
+        "-"
+      ],
+      "c": [
+        "intact",
+        "gap",
+        "first_divergence",
+        "-"
+      ]
+    }
+  },
+  {
+    "id": "C30",
+    "question": "For the observatory radio receiver, where does the power reading first go astray in record b, what does record c establish about the validity of the test experiment, and which engineer signed the receiver acceptance report?",
+    "records": {
+      "a": {
+        "version": "radio-6",
+        "read_version": "radio-6",
+        "required": [
+          "band_mhz"
+        ],
+        "sent": {
+          "band_mhz": 1420.4
+        },
+        "received": {
+          "band_mhz": 1420.4,
+          "station": "west"
+        }
+      },
+      "b": {
+        "chain": [
+          {
+            "name": "receiver sampler",
+            "episode": "radio-824",
+            "expected": "-83 dBm",
+            "observed": "-83 dBm"
+          },
+          {
+            "name": "packet decoder",
+            "episode": "radio-824",
+            "expected": "-83 dBm",
+            "observed": "-83 dBm"
+          },
+          {
+            "name": "power aggregator",
+            "episode": "radio-824",
+            "expected": "-83 dBm",
+            "observed": "-38 dBm"
+          }
+        ]
+      },
+      "c": {
+        "episode": "radio-825",
+        "witness_episode": "radio-825",
+        "real_consumer": true,
+        "baseline": true,
+        "mutation": false,
+        "restored": false
+      }
+    },
+    "options": {
+      "a": [
+        "changed",
+        "-",
+        "version_mismatch",
+        "dropped",
+        "preserved",
+        "missing_at_source"
+      ],
+      "b": [
+        "intact",
+        "first_divergence",
+        "-",
+        "gap"
+      ],
+      "c": [
+        "unlinked",
+        "sensitive",
+        "-",
+        "blind_test",
+        "invalid_control"
+      ]
+    }
+  }
+]

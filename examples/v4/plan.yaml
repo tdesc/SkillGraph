@@ -1,0 +1,14 @@
+version: 4
+unanswered: false
+steps:
+  - id: payload
+    skill: schema-contract-audit
+    record: message
+  - id: trail
+    skill: why-is-that
+    record: trace
+  - id: provider
+    skill: silent-unwired
+    record: runs
+    when:
+      payload: preserved

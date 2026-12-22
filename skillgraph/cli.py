@@ -6,6 +6,7 @@ from pathlib import Path
 import yaml
 
 from .compiler import LIMIT, compile_skill, load_spec, load_yaml, read
+from . import compose_cli
 from .draft import init
 from .planner import build
 from .runtime import endpoint_client
@@ -48,6 +49,8 @@ def check(p):
 
 
 def execute(args):
+    if args.cmd in ("route", "compose"):
+        return compose_cli.run(args)
     if args.cmd == "list":
         from .core import names, catalog
 
@@ -143,6 +146,7 @@ def execute(args):
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="skillgraph")
     sub = parser.add_subparsers(dest="cmd", required=True)
+    compose_cli.register(sub)
     sub.add_parser("list").add_argument(
         "--core", action="store_true", help="List Engineering Core descriptions"
     )
@@ -203,7 +207,15 @@ def main(argv=None):
         if isinstance(result, dict) and (
             result.get("passed") is False
             or result.get("status", "ok")
-            in {"limit", "model_required", "invalid_response"}
+            in {
+                "limit",
+                "model_required",
+                "invalid_response",
+                "partial",
+                "conflict",
+                "failed",
+                "unsupported",
+            }
         ):
             return 1
         return 0
