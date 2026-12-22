@@ -135,6 +135,18 @@ def main():
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
     p = commands.add_parser(
+        "v4", help="Audit and score the paired Core and composition study offline"
+    )
+    p.add_argument("study", type=Path)
+    p.add_argument("--calls", type=Path, help="Override the JSONL call ledger")
+    p.add_argument(
+        "--details", type=Path, help="Write all paired decisions to a new JSONL file"
+    )
+    p = commands.add_parser(
+        "tokens", help="Count observed token usage in a v4 call ledger"
+    )
+    p.add_argument("calls", type=Path)
+    p = commands.add_parser(
         "feedback", help="Compare a reported label with a saved graph state"
     )
     p.add_argument("state", type=Path)
@@ -158,7 +170,21 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action == "feedback":
+    if args.action in ("v4", "tokens"):
+        from . import study
+
+        try:
+            if args.action == "tokens":
+                result = study.usage(study.ledger(args.calls).values())
+            else:
+                result, rows = study.score(args.study, args.calls)
+                if args.details:
+                    with args.details.open("x", encoding="utf-8") as out:
+                        for row in rows:
+                            out.write(study.encode(row) + "\n")
+        except (ValueError, TypeError, KeyError, OSError) as exc:
+            parser.error(str(exc))
+    elif args.action == "feedback":
         state = json.loads(args.state.read_text())
         if not isinstance(state, dict) or not isinstance(state.get("facts", {}), dict):
             parser.error("Expected a JSON graph state")

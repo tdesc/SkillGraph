@@ -1,5 +1,12 @@
 # Use SkillGraph from an agent
 
+For v4 composition, copy [skill-graph-router](skill-graph-router/SKILL.md) to a new project skill directory. Keep any existing local version. Install the CLI from this checkout first. [Run the example](../V4.md).
+
+```sh
+mkdir -p .agents/skills
+test -e .agents/skills/skill-graph-router || cp -R skills/skill-graph-router .agents/skills/
+```
+
 For [23 engineering skills](../skillgraph/core_skills/README.md), use `skillgraph install core --dest .agents/skills` separately.
 
 [Русская инструкция](README.ru.md) · [Skill](use-skillgraph/SKILL.md) · [Experiment](../benchmarks/agents/README.md)

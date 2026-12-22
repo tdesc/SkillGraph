@@ -8,6 +8,17 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Route a compound task with v4
+
+[Version 4](V4.md) filters the 23 checks by the structure of each record. An agent, a reviewed plan or an explicitly connected model chooses which checks answer the question. Independent branches can run together. Later checks can depend on exact earlier results.
+
+```sh
+python -m pip install .
+skillgraph route examples/v4/request.yaml --plan examples/v4/plan.yaml --execute
+```
+
+[Install the router guide](skills/README.md) · [Compare four models on 260 tasks](benchmarks/v4/README.md)
+
 ## Start with the 23 engineering skills
 
 Use Python 3.11+ in a virtual environment. From this checkout run the following.

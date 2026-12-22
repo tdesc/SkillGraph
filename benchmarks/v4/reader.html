@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'"
+    />
+    <title>SkillGraph v4 · 260 задач</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f5f6f2;
+        color: #182f3e;
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        width: min(1200px, 100%);
+        margin: auto;
+        padding: 28px clamp(14px, 4vw, 48px) 80px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        color: #146353;
+        font-weight: 650;
+        border-bottom: 1px solid #bfcdc6;
+        padding-bottom: 15px;
+      }
+      h1 {
+        font-size: clamp(29px, 4vw, 48px);
+        letter-spacing: -0.05em;
+        line-height: 1.13;
+        margin: 28px 0 12px;
+        font-weight: 650;
+      }
+      h2 {
+        font-size: 23px;
+        margin: 32px 0 10px;
+        letter-spacing: -0.025em;
+      }
+      p {
+        max-width: 900px;
+        margin: 8px 0 15px;
+      }
+      .hint,
+      small {
+        font-size: 13px;
+        color: #516472;
+      }
+      .totals {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1px;
+        background: #3a5968;
+        border-radius: 12px;
+        color: #fff;
+        overflow: hidden;
+        margin: 22px 0;
+      }
+      .totals div {
+        background: #173748;
+        padding: 15px 20px;
+      }
+      .totals b {
+        display: block;
+        font-size: clamp(20px, 2.4vw, 28px);
+        letter-spacing: -0.03em;
+      }
+      .totals span {
+        font-size: 13px;
+        color: #bde1dc;
+      }
+      label {
+        font-size: 13px;
+        color: #45616d;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        max-width: 100%;
+      }
+      select,
+      button,
+      input {
+        color: #193d4a;
+        border: 1px solid #c0ceca;
+        background: #fff;
+        border-radius: 7px;
+        min-height: 38px;
+        font: inherit;
+        font-size: 14px;
+        padding: 8px 12px;
+        max-width: 100%;
+      }
+      button,
+      select,
+      summary {
+        cursor: pointer;
+      }
+      button:hover {
+        color: #08665b;
+        border-color: #08665b;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      .controls {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        align-items: end;
+        margin: 15px 0;
+      }
+      .scroll {
+        overflow: auto;
+        background: white;
+        border-radius: 10px;
+        border: 1px solid #d5dfd9;
+      }
+      table {
+        width: 100%;
+        border-spacing: 0;
+        text-align: right;
+        font-size: 14px;
+        white-space: nowrap;
+      }
+      td,
+      th {
+        padding: 10px 12px;
+        border-bottom: 1px solid #e3ebe5;
+      }
+      th {
+        font-weight: 550;
+        font-size: 12px;
+        color: #49626b;
+        background: #eef3f1;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+        position: sticky;
+        left: 0;
+        background: #fff;
+      }
+      th:first-child {
+        background: #eef3f1;
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      tr:hover td {
+        box-shadow: inset 0 0 0 999px #678ca20f;
+      }
+      .focus td {
+        background: #e5f3ed;
+      }
+      #matrix b {
+        display: block;
+        font-size: 17px;
+      }
+      #matrix td {
+        min-width: 134px;
+      }
+      .note {
+        padding: 14px 18px;
+        background: #e8f0ed;
+        border-left: 3px solid #45917c;
+        margin: 15px 0;
+      }
+      article {
+        background: white;
+        border: 1px solid #d5dfd9;
+        border-radius: 10px;
+        margin-top: 8px;
+        overflow: hidden;
+      }
+      summary {
+        padding: 13px 15px;
+        font-weight: 500;
+        overflow-wrap: anywhere;
+      }
+      article section {
+        padding: 0 16px 16px;
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        background: #f0f4f4;
+        padding: 12px;
+        font-size: 13px;
+        border-radius: 6px;
+      }
+      .good {
+        color: #12654d;
+        font-weight: 650;
+      }
+      .bad {
+        color: #983f31;
+      }
+      #pages {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
+        margin-top: 15px;
+      }
+      @media (max-width: 700px) {
+        .totals {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .totals div {
+          padding: 10px 12px;
+        }
+        th:first-child,
+        td:first-child {
+          max-width: 126px;
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+        td,
+        th {
+          padding: 8px;
+        }
+        header {
+          font-size: 10px;
+        }
+        #matrix td {
+          min-width: 101px;
+        }
+        .controls label {
+          flex: 1 0 135px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span>SKILLGRAPH &nbsp;/&nbsp; V4</span><span>SKILLBENCH &nbsp;·&nbsp; INFERENCE LAB</span>
+      </header>
+      <h1>Выбор и композиция навыков</h1>
+      <p>
+        Одни и те же задачи для четырёх запрошенных моделей. В каждом режиме модель отвечала заново.
+        Графовые варианты передают метки проверок напрямую.
+      </p>
+      <div id="totals" class="totals"></div>
+      <div class="controls">
+        <label
+          >Набор<select id="suite">
+            <option value="compose">30 составных задач</option>
+            <option value="core">230 задач Core</option>
+          </select></label
+        >
+        <label
+          >Показатель<select id="metric">
+            <option value="score">Точность</option>
+            <option value="total_tokens">Все токены</option>
+            <option value="uncached_input">Вход без кэша</option>
+            <option value="tokens_per_correct">Токены на верный ответ</option>
+            <option value="exact_calls">Точный набор вызовов</option>
+            <option value="seconds">Сумма секунд запросов</option>
+          </select></label
+        >
+      </div>
+      <div class="scroll"><table id="matrix"></table></div>
+      <p class="hint">
+        A — модель без навыков. T — текст подходящих инструкций. F — максимум один граф. M — несколько
+        графов из полного меню. V — несколько графов с проверкой схем в v4. Названия моделей соответствуют
+        запрошенным ID. Сервер не сообщил фактические ID.
+      </p>
+      <div class="note" id="note"></div>
+      <h2>Качество и расход по режимам</h2>
+      <div class="controls">
+        <label>Запрошенная модель<select id="model"></select></label>
+      </div>
+      <div class="scroll"><table id="cost"></table></div>
+      <p class="hint">
+        Кэш входит в число входных токенов. Учитывается весь запрос вместе с системным контекстом клиента.
+        Время вызовов суммируется и может пересекаться. Авторские запросы исключены.
+      </p>
+      <h2 id="inspect">Разбор задач</h2>
+      <div class="controls">
+        <label>Левый режим<select id="left"></select></label>
+        <label>Правый режим<select id="right"></select></label>
+        <label
+          >Исход<select id="filter">
+            <option value="all">Все задачи</option>
+            <option value="win">Верен только левый</option>
+            <option value="loss">Верен только правый</option>
+            <option value="fail">Оба ошиблись</option>
+            <option value="missing">Есть недоступный факт</option>
+          </select></label
+        >
+        <label
+          >Номер или навык<input id="search" type="search" placeholder="C01, T195, playwright"
+        /></label>
+        <button id="reset">Сбросить</button>
+      </div>
+      <p id="counter"></p>
+      <div id="cases"></div>
+      <div id="pages">
+        <button id="prev">Назад</button><span id="current"></span><button id="next">Вперёд</button>
+      </div>
+      <h2>Как читать результат</h2>
+      <p>
+        На составной задаче учитываются все три позиции, в том числе пропуски ненужных проверок, и отдельный
+        признак недостающего факта. Знак «-» означает пропуск. У F есть только один вызов на задачу. Для
+        оценки фильтра схем сравнивайте V с M.
+      </p>
+      <p>
+        У всех 320 записей был единственный совместимый тип. Вопросы часто прямо указывают на нужные записи.
+        Каждый пакет содержал 23 или 10 задач, поэтому оценки внутри пакета могут зависеть друг от друга.
+        Модели тех же семейств участвовали в создании новых задач в отдельных сессиях.
+      </p>
+      <p id="audit"></p>
+    </main>
+    <script>
+      const data = __STUDY__;
+      const $ = (id) => document.getElementById(id);
+      const fmt = (x) => (x == null ? "—" : x.toLocaleString("ru-RU", { maximumFractionDigits: 2 }));
+      const esc = (s) =>
+        String(s ?? "—")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;");
+      const S = data.report,
+        models = Object.keys(S.core);
+      const names = { A: "Без навыка", T: "Текст", F: "Один граф", M: "Все графы", V: "v4" };
+      const headers = (xs) =>
+        "<thead><tr>" + xs.map((x) => "<th>" + esc(x) + "</th>").join("") + "</tr></thead>";
+      const totals = [
+        ["Задачи", data.cards.length],
+        ["Решения", S.decisions],
+        ["Запросы", S.measured.calls],
+        ["Всего токенов", S.measured.total_tokens],
+      ];
+      $("totals").innerHTML = totals
+        .map(([k, x]) => "<div><span>" + k + "</span><b>" + fmt(x) + "</b></div>")
+        .join("");
+      models.forEach((m) => $("model").add(new Option(m, m)));
+      let page = 0;
+      function suite() {
+        return $("suite").value;
+      }
+      function arms() {
+        return Object.keys(S[suite()][models[0]].arms);
+      }
+      function matrix() {
+        const metric = $("metric").value;
+        $("matrix").innerHTML =
+          headers(["Профиль", ...arms().map((a) => a + " · " + names[a])]) +
+          "<tbody>" +
+          models
+            .map(
+              (m) =>
+                "<tr><td>" +
+                esc(m) +
+                "</td>" +
+                arms()
+                  .map((a) => {
+                    const x = S[suite()][m].arms[a];
+                    if (metric !== "score") return "<td>" + fmt(x[metric]) + "</td>";
+                    return (
+                      '<td style="background:rgba(38,150,117,' +
+                      x.percent / 210 +
+                      ')"><b>' +
+                      fmt(x.percent) +
+                      "%</b>" +
+                      x.correct +
+                      " / " +
+                      x.items +
+                      "</td>"
+                    );
+                  })
+                  .join("") +
+                "</tr>",
+            )
+            .join("") +
+          "</tbody>";
+      }
+      function cost() {
+        const m = $("model").value,
+          stats = S[suite()][m],
+          base = suite() === "core" ? "F" : "M";
+        const p = stats.pairs["V-" + base];
+        $("note").textContent =
+          m +
+          " · V против " +
+          base +
+          ". Разница " +
+          (p.delta_pp > 0 ? "+" : "") +
+          fmt(p.delta_pp) +
+          " п.п. Только V верен в " +
+          p.wins +
+          " случаях, только " +
+          base +
+          " в " +
+          p.losses +
+          ". Одинаковая оценка в " +
+          p.ties +
+          ".";
+        $("cost").innerHTML =
+          headers([
+            "Режим",
+            "Верно",
+            "Маршрут и флаг",
+            "Вызовы",
+            "Вход",
+            "Из кэша",
+            "Выход",
+            "Всего",
+            "На верный",
+            "Секунды",
+          ]) +
+          "<tbody>" +
+          arms()
+            .map((a) => {
+              const r = stats.arms[a];
+              return (
+                '<tr class="' +
+                (a === "V" ? "focus" : "") +
+                '"><td>' +
+                a +
+                " · " +
+                names[a] +
+                "</td>" +
+                [
+                  r.correct,
+                  r.route_and_flag,
+                  r.calls,
+                  r.input_tokens,
+                  r.cached_input_tokens,
+                  r.output_tokens,
+                  r.total_tokens,
+                  r.tokens_per_correct,
+                  r.seconds,
+                ]
+                  .map((x) => "<td>" + fmt(x) + "</td>")
+                  .join("") +
+                "</tr>"
+              );
+            })
+            .join("") +
+          "</tbody>";
+      }
+      function values(x) {
+        return x ? Object.values(x).map(esc).join(" · ") : "—";
+      }
+      function detail(t) {
+        const k = t.reference;
+        const rows = t.rows[$("model").value];
+        const lines = arms()
+          .map((a) => {
+            const x = rows[a];
+            return (
+              "<tr><td>" +
+              a +
+              "</td><td>" +
+              esc(x.choice) +
+              "</td><td>" +
+              values(x.labels) +
+              "</td><td>" +
+              esc(x.unanswered) +
+              '</td><td class="' +
+              (x.correct ? "good" : "bad") +
+              '">' +
+              (x.correct ? "✓ " : "× ") +
+              esc(x.status) +
+              "</td></tr>"
+            );
+          })
+          .join("");
+        return (
+          "<article><details><summary><small>" +
+          esc(t.id) +
+          " · " +
+          values(k.route) +
+          "</small><br>" +
+          esc(t.question) +
+          "</summary><section><pre>" +
+          esc(JSON.stringify(t.records, null, 2)) +
+          "</pre><p><b>Эталон · " +
+          values(k.labels) +
+          "</b> · Нет данных для части вопроса — " +
+          (k.unanswered ? "да" : "нет") +
+          "</p><p>" +
+          esc(k.reason) +
+          '</p><div class="scroll"><table>' +
+          headers(["Режим", "Ответ модели", "Итоговые метки", "Нет данных", "Статус"]) +
+          "<tbody>" +
+          lines +
+          "</tbody></table></div></section></details></article>"
+        );
+      }
+      function show() {
+        const a = $("left").value,
+          b = $("right").value,
+          m = $("model").value,
+          q = $("search").value.trim().toLowerCase();
+        const hits = (t, x) => t.rows[m][x].correct;
+        const cases = data.cards.filter((t) => {
+          if (
+            t.suite !== suite() ||
+            ![t.id, t.reference.skill, ...Object.values(t.reference.route)]
+              .join(" ")
+              .toLowerCase()
+              .includes(q)
+          )
+            return false;
+          const l = hits(t, a),
+            r = hits(t, b);
+          return {
+            all: true,
+            win: l && !r,
+            loss: !l && r,
+            fail: !l && !r,
+            missing: t.reference.unanswered,
+          }[$("filter").value];
+        });
+        $("counter").textContent =
+          "Задач в выборке · " +
+          cases.length +
+          "     /     " +
+          a +
+          " верно " +
+          cases.filter((t) => hits(t, a)).length +
+          "     /     " +
+          b +
+          " верно " +
+          cases.filter((t) => hits(t, b)).length;
+        $("cases").innerHTML =
+          cases
+            .slice(page * 10, page * 10 + 10)
+            .map(detail)
+            .join("") || "<p>Нет задач с таким сочетанием фильтров.</p>";
+        $("prev").disabled = !page;
+        $("next").disabled = (page + 1) * 10 >= cases.length;
+        $("current").textContent = cases.length ? page + 1 + " / " + Math.ceil(cases.length / 10) : "—";
+      }
+      function reset() {
+        for (const id of ["left", "right"]) {
+          $(id).replaceChildren();
+          arms().forEach((a) => $(id).add(new Option(a + " · " + names[a], a)));
+        }
+        $("left").value = "V";
+        $("right").value = suite() === "core" ? "F" : "M";
+        $("filter").value = "all";
+        $("search").value = "";
+        page = 0;
+        matrix();
+        cost();
+        show();
+      }
+      $("model").onchange = () => {
+        page = 0;
+        cost();
+        show();
+      };
+      $("metric").onchange = matrix;
+      $("suite").onchange = reset;
+      $("reset").onclick = reset;
+      for (const id of ["search", "left", "right", "filter"])
+        $(id).oninput = () => {
+          page = 0;
+          show();
+        };
+      for (const id of ["prev", "next"])
+        $(id).onclick = () => {
+          page += id === "prev" ? -1 : 1;
+          show();
+          $("inspect").scrollIntoView();
+        };
+      $("audit").textContent =
+        "Проверено " +
+        data.audit.hashes +
+        " контрольных сумм. Расхождений между локальными графами и авторами на заданных маршрутах — " +
+        data.audit.disagreements.length +
+        " из " +
+        data.audit.reference_calls +
+        ". На подготовку задач дополнительно ушло " +
+        fmt(S.authoring.total_tokens) +
+        " токенов.";
+      reset();
+    </script>
+  </body>
+</html>

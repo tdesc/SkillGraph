@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Graph Router"
+  short_description: "Route and compose local SkillGraph checks"
+  default_prompt: "Use $skill-graph-router to choose eligible checks, execute a bounded plan, and report supported conclusions and gaps."

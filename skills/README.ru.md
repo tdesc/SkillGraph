@@ -1,5 +1,12 @@
 # Как подключить use-skillgraph
 
+Для композиции v4 установите CLI из этой версии проекта и скопируйте [skill-graph-router](skill-graph-router/SKILL.md) в новый каталог навыков проекта. Сохраните имеющуюся локальную версию, если она уже есть. [Пример запуска](../V4.md).
+
+```sh
+mkdir -p .agents/skills
+test -e .agents/skills/skill-graph-router || cp -R skills/skill-graph-router .agents/skills/
+```
+
 Для [23 инженерных навыков](../skillgraph/core_skills/README.ru.md) предусмотрена отдельная установка через `skillgraph install core --dest .agents/skills`.
 
 [English](README.md) · [Инструкция агента](use-skillgraph/SKILL.md) · [Сравнение моделей](../benchmarks/agents/README.md)

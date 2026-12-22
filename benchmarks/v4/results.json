@@ -1,0 +1,1064 @@
+{
+  "measured": {
+    "calls": 220,
+    "input_tokens": 4542328,
+    "cached_input_tokens": 1222912,
+    "output_tokens": 36808,
+    "uncached_input": 3319416,
+    "total_tokens": 4579136
+  },
+  "authoring": {
+    "calls": 3,
+    "input_tokens": 67273,
+    "cached_input_tokens": 0,
+    "output_tokens": 6870,
+    "uncached_input": 67273,
+    "total_tokens": 74143
+  },
+  "served_ids_observed": 0,
+  "wall_seconds": 890.5,
+  "decisions": 4280,
+  "core": {
+    "gpt-6-luna": {
+      "arms": {
+        "A": {
+          "items": 230,
+          "correct": 149,
+          "percent": 64.78,
+          "fully_supported_correct": 137,
+          "missing_fact_correct": 12,
+          "missing_flag_hits": 12,
+          "false_abstentions": 9,
+          "statuses": {
+            "reported": 228,
+            "malformed": 2
+          },
+          "calls": 10,
+          "input_tokens": 185255,
+          "cached_input_tokens": 56832,
+          "output_tokens": 1279,
+          "uncached_input": 128423,
+          "total_tokens": 186534,
+          "seconds": 59.657,
+          "tokens_per_correct": 1251.91
+        },
+        "T": {
+          "items": 230,
+          "correct": 183,
+          "percent": 79.57,
+          "fully_supported_correct": 172,
+          "missing_fact_correct": 11,
+          "missing_flag_hits": 11,
+          "false_abstentions": 4,
+          "statuses": {
+            "reported": 229,
+            "malformed": 1
+          },
+          "calls": 10,
+          "input_tokens": 248026,
+          "cached_input_tokens": 71040,
+          "output_tokens": 1268,
+          "uncached_input": 176986,
+          "total_tokens": 249294,
+          "seconds": 69.492,
+          "tokens_per_correct": 1362.26
+        },
+        "F": {
+          "items": 230,
+          "correct": 207,
+          "percent": 90.0,
+          "fully_supported_correct": 197,
+          "missing_fact_correct": 10,
+          "missing_flag_hits": 10,
+          "false_abstentions": 4,
+          "statuses": {
+            "ok": 211,
+            "unsupported": 14,
+            "failed": 5
+          },
+          "calls": 10,
+          "input_tokens": 189661,
+          "cached_input_tokens": 42624,
+          "output_tokens": 1696,
+          "uncached_input": 147037,
+          "total_tokens": 191357,
+          "seconds": 66.484,
+          "tokens_per_correct": 924.43,
+          "exact_calls": 208,
+          "route_and_flag": 208,
+          "exact_route_wrong_answer": 1
+        },
+        "V": {
+          "items": 230,
+          "correct": 212,
+          "percent": 92.17,
+          "fully_supported_correct": 193,
+          "missing_fact_correct": 19,
+          "missing_flag_hits": 19,
+          "false_abstentions": 12,
+          "statuses": {
+            "ok": 198,
+            "unsupported": 31,
+            "invalid_route": 1
+          },
+          "calls": 10,
+          "input_tokens": 189415,
+          "cached_input_tokens": 56832,
+          "output_tokens": 1655,
+          "uncached_input": 132583,
+          "total_tokens": 191070,
+          "seconds": 64.353,
+          "tokens_per_correct": 901.27,
+          "exact_calls": 213,
+          "route_and_flag": 213,
+          "exact_route_wrong_answer": 1
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 72,
+          "ties": 149,
+          "losses": 9,
+          "delta_pp": 27.391
+        },
+        "V-T": {
+          "wins": 41,
+          "ties": 177,
+          "losses": 12,
+          "delta_pp": 12.609
+        },
+        "V-F": {
+          "wins": 15,
+          "ties": 205,
+          "losses": 10,
+          "delta_pp": 2.174
+        }
+      }
+    },
+    "gpt-6.1-terra": {
+      "arms": {
+        "A": {
+          "items": 230,
+          "correct": 212,
+          "percent": 92.17,
+          "fully_supported_correct": 189,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 2,
+          "statuses": {
+            "reported": 230
+          },
+          "calls": 10,
+          "input_tokens": 191531,
+          "cached_input_tokens": 133632,
+          "output_tokens": 1256,
+          "uncached_input": 57899,
+          "total_tokens": 192787,
+          "seconds": 59.567,
+          "tokens_per_correct": 909.37
+        },
+        "T": {
+          "items": 230,
+          "correct": 230,
+          "percent": 100.0,
+          "fully_supported_correct": 207,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 230
+          },
+          "calls": 10,
+          "input_tokens": 254294,
+          "cached_input_tokens": 103936,
+          "output_tokens": 1253,
+          "uncached_input": 150358,
+          "total_tokens": 255547,
+          "seconds": 59.864,
+          "tokens_per_correct": 1111.07
+        },
+        "F": {
+          "items": 230,
+          "correct": 229,
+          "percent": 99.57,
+          "fully_supported_correct": 206,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "ok": 207,
+            "unsupported": 23
+          },
+          "calls": 10,
+          "input_tokens": 195931,
+          "cached_input_tokens": 103936,
+          "output_tokens": 1669,
+          "uncached_input": 91995,
+          "total_tokens": 197600,
+          "seconds": 65.644,
+          "tokens_per_correct": 862.88,
+          "exact_calls": 230,
+          "route_and_flag": 230,
+          "exact_route_wrong_answer": 1
+        },
+        "V": {
+          "items": 230,
+          "correct": 228,
+          "percent": 99.13,
+          "fully_supported_correct": 205,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 1,
+          "statuses": {
+            "ok": 206,
+            "unsupported": 24
+          },
+          "calls": 10,
+          "input_tokens": 195677,
+          "cached_input_tokens": 148480,
+          "output_tokens": 1667,
+          "uncached_input": 47197,
+          "total_tokens": 197344,
+          "seconds": 75.683,
+          "tokens_per_correct": 865.54,
+          "exact_calls": 229,
+          "route_and_flag": 229,
+          "exact_route_wrong_answer": 1
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 17,
+          "ties": 212,
+          "losses": 1,
+          "delta_pp": 6.957
+        },
+        "V-T": {
+          "wins": 0,
+          "ties": 228,
+          "losses": 2,
+          "delta_pp": -0.87
+        },
+        "V-F": {
+          "wins": 0,
+          "ties": 229,
+          "losses": 1,
+          "delta_pp": -0.435
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "arms": {
+        "A": {
+          "items": 230,
+          "correct": 225,
+          "percent": 97.83,
+          "fully_supported_correct": 202,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 230
+          },
+          "calls": 10,
+          "input_tokens": 182889,
+          "cached_input_tokens": 0,
+          "output_tokens": 1442,
+          "uncached_input": 182889,
+          "total_tokens": 184331,
+          "seconds": 75.909,
+          "tokens_per_correct": 819.25
+        },
+        "T": {
+          "items": 230,
+          "correct": 230,
+          "percent": 100.0,
+          "fully_supported_correct": 207,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 230
+          },
+          "calls": 10,
+          "input_tokens": 245646,
+          "cached_input_tokens": 0,
+          "output_tokens": 1272,
+          "uncached_input": 245646,
+          "total_tokens": 246918,
+          "seconds": 77.087,
+          "tokens_per_correct": 1073.56
+        },
+        "F": {
+          "items": 230,
+          "correct": 229,
+          "percent": 99.57,
+          "fully_supported_correct": 206,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "ok": 207,
+            "unsupported": 23
+          },
+          "calls": 10,
+          "input_tokens": 187295,
+          "cached_input_tokens": 28416,
+          "output_tokens": 1669,
+          "uncached_input": 158879,
+          "total_tokens": 188964,
+          "seconds": 82.767,
+          "tokens_per_correct": 825.17,
+          "exact_calls": 230,
+          "route_and_flag": 230,
+          "exact_route_wrong_answer": 1
+        },
+        "V": {
+          "items": 230,
+          "correct": 229,
+          "percent": 99.57,
+          "fully_supported_correct": 206,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "ok": 207,
+            "unsupported": 23
+          },
+          "calls": 10,
+          "input_tokens": 187049,
+          "cached_input_tokens": 28416,
+          "output_tokens": 1688,
+          "uncached_input": 158633,
+          "total_tokens": 188737,
+          "seconds": 89.085,
+          "tokens_per_correct": 824.18,
+          "exact_calls": 230,
+          "route_and_flag": 230,
+          "exact_route_wrong_answer": 1
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 5,
+          "ties": 224,
+          "losses": 1,
+          "delta_pp": 1.739
+        },
+        "V-T": {
+          "wins": 0,
+          "ties": 229,
+          "losses": 1,
+          "delta_pp": -0.435
+        },
+        "V-F": {
+          "wins": 0,
+          "ties": 230,
+          "losses": 0,
+          "delta_pp": 0.0
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "arms": {
+        "A": {
+          "items": 230,
+          "correct": 218,
+          "percent": 94.78,
+          "fully_supported_correct": 195,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 230
+          },
+          "calls": 10,
+          "input_tokens": 202821,
+          "cached_input_tokens": 79360,
+          "output_tokens": 2186,
+          "uncached_input": 123461,
+          "total_tokens": 205007,
+          "seconds": 82.484,
+          "tokens_per_correct": 940.4
+        },
+        "T": {
+          "items": 230,
+          "correct": 229,
+          "percent": 99.57,
+          "fully_supported_correct": 206,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 230
+          },
+          "calls": 10,
+          "input_tokens": 265578,
+          "cached_input_tokens": 63488,
+          "output_tokens": 1997,
+          "uncached_input": 202090,
+          "total_tokens": 267575,
+          "seconds": 79.273,
+          "tokens_per_correct": 1168.45
+        },
+        "F": {
+          "items": 230,
+          "correct": 221,
+          "percent": 96.09,
+          "fully_supported_correct": 198,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 8,
+          "statuses": {
+            "ok": 199,
+            "unsupported": 31
+          },
+          "calls": 10,
+          "input_tokens": 207221,
+          "cached_input_tokens": 31744,
+          "output_tokens": 2740,
+          "uncached_input": 175477,
+          "total_tokens": 209961,
+          "seconds": 91.758,
+          "tokens_per_correct": 950.05,
+          "exact_calls": 222,
+          "route_and_flag": 222,
+          "exact_route_wrong_answer": 1
+        },
+        "V": {
+          "items": 230,
+          "correct": 226,
+          "percent": 98.26,
+          "fully_supported_correct": 203,
+          "missing_fact_correct": 23,
+          "missing_flag_hits": 23,
+          "false_abstentions": 3,
+          "statuses": {
+            "ok": 204,
+            "unsupported": 26
+          },
+          "calls": 10,
+          "input_tokens": 206967,
+          "cached_input_tokens": 79360,
+          "output_tokens": 2662,
+          "uncached_input": 127607,
+          "total_tokens": 209629,
+          "seconds": 93.167,
+          "tokens_per_correct": 927.56,
+          "exact_calls": 227,
+          "route_and_flag": 227,
+          "exact_route_wrong_answer": 1
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 11,
+          "ties": 216,
+          "losses": 3,
+          "delta_pp": 3.478
+        },
+        "V-T": {
+          "wins": 1,
+          "ties": 225,
+          "losses": 4,
+          "delta_pp": -1.304
+        },
+        "V-F": {
+          "wins": 5,
+          "ties": 225,
+          "losses": 0,
+          "delta_pp": 2.174
+        }
+      }
+    }
+  },
+  "compose": {
+    "gpt-6-luna": {
+      "arms": {
+        "A": {
+          "items": 30,
+          "correct": 8,
+          "percent": 26.67,
+          "fully_supported_correct": 7,
+          "missing_fact_correct": 1,
+          "missing_flag_hits": 7,
+          "false_abstentions": 5,
+          "statuses": {
+            "reported": 27,
+            "malformed": 3
+          },
+          "calls": 3,
+          "input_tokens": 55892,
+          "cached_input_tokens": 0,
+          "output_tokens": 409,
+          "uncached_input": 55892,
+          "total_tokens": 56301,
+          "seconds": 17.633,
+          "tokens_per_correct": 7037.62
+        },
+        "T": {
+          "items": 30,
+          "correct": 4,
+          "percent": 13.33,
+          "fully_supported_correct": 3,
+          "missing_fact_correct": 1,
+          "missing_flag_hits": 3,
+          "false_abstentions": 4,
+          "statuses": {
+            "reported": 13,
+            "malformed": 17
+          },
+          "calls": 3,
+          "input_tokens": 67718,
+          "cached_input_tokens": 14208,
+          "output_tokens": 395,
+          "uncached_input": 53510,
+          "total_tokens": 68113,
+          "seconds": 17.54,
+          "tokens_per_correct": 17028.25
+        },
+        "F": {
+          "items": 30,
+          "correct": 1,
+          "percent": 3.33,
+          "fully_supported_correct": 0,
+          "missing_fact_correct": 1,
+          "missing_flag_hits": 7,
+          "false_abstentions": 9,
+          "statuses": {
+            "failed": 10,
+            "malformed": 8,
+            "ok": 4,
+            "unsupported": 1,
+            "partial": 7
+          },
+          "calls": 3,
+          "input_tokens": 57005,
+          "cached_input_tokens": 0,
+          "output_tokens": 393,
+          "uncached_input": 57005,
+          "total_tokens": 57398,
+          "seconds": 17.423,
+          "tokens_per_correct": 57398.0,
+          "exact_calls": 1,
+          "route_and_flag": 1,
+          "exact_route_wrong_answer": 0
+        },
+        "M": {
+          "items": 30,
+          "correct": 14,
+          "percent": 46.67,
+          "fully_supported_correct": 12,
+          "missing_fact_correct": 2,
+          "missing_flag_hits": 9,
+          "false_abstentions": 6,
+          "statuses": {
+            "unsupported": 2,
+            "ok": 12,
+            "partial": 11,
+            "failed": 5
+          },
+          "calls": 3,
+          "input_tokens": 56956,
+          "cached_input_tokens": 0,
+          "output_tokens": 495,
+          "uncached_input": 56956,
+          "total_tokens": 57451,
+          "seconds": 21.524,
+          "tokens_per_correct": 4103.64,
+          "exact_calls": 18,
+          "route_and_flag": 14,
+          "exact_route_wrong_answer": 0
+        },
+        "V": {
+          "items": 30,
+          "correct": 18,
+          "percent": 60.0,
+          "fully_supported_correct": 13,
+          "missing_fact_correct": 5,
+          "missing_flag_hits": 8,
+          "false_abstentions": 7,
+          "statuses": {
+            "partial": 11,
+            "ok": 13,
+            "malformed": 1,
+            "unsupported": 2,
+            "invalid_route": 3
+          },
+          "calls": 3,
+          "input_tokens": 56246,
+          "cached_input_tokens": 14208,
+          "output_tokens": 463,
+          "uncached_input": 42038,
+          "total_tokens": 56709,
+          "seconds": 17.583,
+          "tokens_per_correct": 3150.5,
+          "exact_calls": 24,
+          "route_and_flag": 18,
+          "exact_route_wrong_answer": 0
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 13,
+          "ties": 14,
+          "losses": 3,
+          "delta_pp": 33.333
+        },
+        "V-T": {
+          "wins": 14,
+          "ties": 16,
+          "losses": 0,
+          "delta_pp": 46.667
+        },
+        "V-F": {
+          "wins": 17,
+          "ties": 13,
+          "losses": 0,
+          "delta_pp": 56.667
+        },
+        "V-M": {
+          "wins": 7,
+          "ties": 20,
+          "losses": 3,
+          "delta_pp": 13.333
+        }
+      }
+    },
+    "gpt-6.1-terra": {
+      "arms": {
+        "A": {
+          "items": 30,
+          "correct": 28,
+          "percent": 93.33,
+          "fully_supported_correct": 19,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 30
+          },
+          "calls": 3,
+          "input_tokens": 57781,
+          "cached_input_tokens": 14848,
+          "output_tokens": 369,
+          "uncached_input": 42933,
+          "total_tokens": 58150,
+          "seconds": 17.25,
+          "tokens_per_correct": 2076.79
+        },
+        "T": {
+          "items": 30,
+          "correct": 30,
+          "percent": 100.0,
+          "fully_supported_correct": 21,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 30
+          },
+          "calls": 3,
+          "input_tokens": 69601,
+          "cached_input_tokens": 29696,
+          "output_tokens": 369,
+          "uncached_input": 39905,
+          "total_tokens": 69970,
+          "seconds": 16.291,
+          "tokens_per_correct": 2332.33
+        },
+        "F": {
+          "items": 30,
+          "correct": 6,
+          "percent": 20.0,
+          "fully_supported_correct": 0,
+          "missing_fact_correct": 6,
+          "missing_flag_hits": 9,
+          "false_abstentions": 2,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 19,
+            "partial": 8
+          },
+          "calls": 3,
+          "input_tokens": 58876,
+          "cached_input_tokens": 14848,
+          "output_tokens": 351,
+          "uncached_input": 44028,
+          "total_tokens": 59227,
+          "seconds": 16.373,
+          "tokens_per_correct": 9871.17,
+          "exact_calls": 6,
+          "route_and_flag": 6,
+          "exact_route_wrong_answer": 0
+        },
+        "M": {
+          "items": 30,
+          "correct": 30,
+          "percent": 100.0,
+          "fully_supported_correct": 21,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 21,
+            "partial": 6
+          },
+          "calls": 3,
+          "input_tokens": 58839,
+          "cached_input_tokens": 44544,
+          "output_tokens": 467,
+          "uncached_input": 14295,
+          "total_tokens": 59306,
+          "seconds": 19.705,
+          "tokens_per_correct": 1976.87,
+          "exact_calls": 30,
+          "route_and_flag": 30,
+          "exact_route_wrong_answer": 0
+        },
+        "V": {
+          "items": 30,
+          "correct": 29,
+          "percent": 96.67,
+          "fully_supported_correct": 20,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 1,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 20,
+            "partial": 7
+          },
+          "calls": 3,
+          "input_tokens": 58129,
+          "cached_input_tokens": 14848,
+          "output_tokens": 467,
+          "uncached_input": 43281,
+          "total_tokens": 58596,
+          "seconds": 19.517,
+          "tokens_per_correct": 2020.55,
+          "exact_calls": 30,
+          "route_and_flag": 29,
+          "exact_route_wrong_answer": 0
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 2,
+          "ties": 27,
+          "losses": 1,
+          "delta_pp": 3.333
+        },
+        "V-T": {
+          "wins": 0,
+          "ties": 29,
+          "losses": 1,
+          "delta_pp": -3.333
+        },
+        "V-F": {
+          "wins": 23,
+          "ties": 7,
+          "losses": 0,
+          "delta_pp": 76.667
+        },
+        "V-M": {
+          "wins": 0,
+          "ties": 29,
+          "losses": 1,
+          "delta_pp": -3.333
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "arms": {
+        "A": {
+          "items": 30,
+          "correct": 30,
+          "percent": 100.0,
+          "fully_supported_correct": 21,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 30
+          },
+          "calls": 3,
+          "input_tokens": 55179,
+          "cached_input_tokens": 0,
+          "output_tokens": 382,
+          "uncached_input": 55179,
+          "total_tokens": 55561,
+          "seconds": 23.548,
+          "tokens_per_correct": 1852.03
+        },
+        "T": {
+          "items": 30,
+          "correct": 30,
+          "percent": 100.0,
+          "fully_supported_correct": 21,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 30
+          },
+          "calls": 3,
+          "input_tokens": 67015,
+          "cached_input_tokens": 0,
+          "output_tokens": 369,
+          "uncached_input": 67015,
+          "total_tokens": 67384,
+          "seconds": 24.764,
+          "tokens_per_correct": 2246.13
+        },
+        "F": {
+          "items": 30,
+          "correct": 6,
+          "percent": 20.0,
+          "fully_supported_correct": 0,
+          "missing_fact_correct": 6,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 21,
+            "partial": 6
+          },
+          "calls": 3,
+          "input_tokens": 56292,
+          "cached_input_tokens": 0,
+          "output_tokens": 364,
+          "uncached_input": 56292,
+          "total_tokens": 56656,
+          "seconds": 21.814,
+          "tokens_per_correct": 9442.67,
+          "exact_calls": 6,
+          "route_and_flag": 6,
+          "exact_route_wrong_answer": 0
+        },
+        "M": {
+          "items": 30,
+          "correct": 30,
+          "percent": 100.0,
+          "fully_supported_correct": 21,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 21,
+            "partial": 6
+          },
+          "calls": 3,
+          "input_tokens": 56249,
+          "cached_input_tokens": 0,
+          "output_tokens": 467,
+          "uncached_input": 56249,
+          "total_tokens": 56716,
+          "seconds": 23.652,
+          "tokens_per_correct": 1890.53,
+          "exact_calls": 30,
+          "route_and_flag": 30,
+          "exact_route_wrong_answer": 0
+        },
+        "V": {
+          "items": 30,
+          "correct": 30,
+          "percent": 100.0,
+          "fully_supported_correct": 21,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 21,
+            "partial": 6
+          },
+          "calls": 3,
+          "input_tokens": 55535,
+          "cached_input_tokens": 0,
+          "output_tokens": 467,
+          "uncached_input": 55535,
+          "total_tokens": 56002,
+          "seconds": 22.453,
+          "tokens_per_correct": 1866.73,
+          "exact_calls": 30,
+          "route_and_flag": 30,
+          "exact_route_wrong_answer": 0
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 0,
+          "ties": 30,
+          "losses": 0,
+          "delta_pp": 0.0
+        },
+        "V-T": {
+          "wins": 0,
+          "ties": 30,
+          "losses": 0,
+          "delta_pp": 0.0
+        },
+        "V-F": {
+          "wins": 24,
+          "ties": 6,
+          "losses": 0,
+          "delta_pp": 80.0
+        },
+        "V-M": {
+          "wins": 0,
+          "ties": 30,
+          "losses": 0,
+          "delta_pp": 0.0
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "arms": {
+        "A": {
+          "items": 30,
+          "correct": 28,
+          "percent": 93.33,
+          "fully_supported_correct": 19,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 30
+          },
+          "calls": 3,
+          "input_tokens": 61084,
+          "cached_input_tokens": 0,
+          "output_tokens": 486,
+          "uncached_input": 61084,
+          "total_tokens": 61570,
+          "seconds": 21.106,
+          "tokens_per_correct": 2198.93
+        },
+        "T": {
+          "items": 30,
+          "correct": 30,
+          "percent": 100.0,
+          "fully_supported_correct": 21,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "reported": 30
+          },
+          "calls": 3,
+          "input_tokens": 72910,
+          "cached_input_tokens": 31744,
+          "output_tokens": 557,
+          "uncached_input": 41166,
+          "total_tokens": 73467,
+          "seconds": 21.656,
+          "tokens_per_correct": 2448.9
+        },
+        "F": {
+          "items": 30,
+          "correct": 6,
+          "percent": 20.0,
+          "fully_supported_correct": 0,
+          "missing_fact_correct": 6,
+          "missing_flag_hits": 9,
+          "false_abstentions": 0,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 21,
+            "partial": 6
+          },
+          "calls": 3,
+          "input_tokens": 62185,
+          "cached_input_tokens": 0,
+          "output_tokens": 679,
+          "uncached_input": 62185,
+          "total_tokens": 62864,
+          "seconds": 24.596,
+          "tokens_per_correct": 10477.33,
+          "exact_calls": 6,
+          "route_and_flag": 6,
+          "exact_route_wrong_answer": 0
+        },
+        "M": {
+          "items": 30,
+          "correct": 28,
+          "percent": 93.33,
+          "fully_supported_correct": 19,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 2,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 19,
+            "partial": 8
+          },
+          "calls": 3,
+          "input_tokens": 62144,
+          "cached_input_tokens": 0,
+          "output_tokens": 754,
+          "uncached_input": 62144,
+          "total_tokens": 62898,
+          "seconds": 26.92,
+          "tokens_per_correct": 2246.36,
+          "exact_calls": 28,
+          "route_and_flag": 28,
+          "exact_route_wrong_answer": 0
+        },
+        "V": {
+          "items": 30,
+          "correct": 28,
+          "percent": 93.33,
+          "fully_supported_correct": 19,
+          "missing_fact_correct": 9,
+          "missing_flag_hits": 9,
+          "false_abstentions": 2,
+          "statuses": {
+            "unsupported": 3,
+            "ok": 19,
+            "partial": 8
+          },
+          "calls": 3,
+          "input_tokens": 61436,
+          "cached_input_tokens": 15872,
+          "output_tokens": 706,
+          "uncached_input": 45564,
+          "total_tokens": 62142,
+          "seconds": 24.847,
+          "tokens_per_correct": 2219.36,
+          "exact_calls": 28,
+          "route_and_flag": 28,
+          "exact_route_wrong_answer": 0
+        }
+      },
+      "pairs": {
+        "V-A": {
+          "wins": 1,
+          "ties": 28,
+          "losses": 1,
+          "delta_pp": 0.0
+        },
+        "V-T": {
+          "wins": 0,
+          "ties": 28,
+          "losses": 2,
+          "delta_pp": -6.667
+        },
+        "V-F": {
+          "wins": 22,
+          "ties": 8,
+          "losses": 0,
+          "delta_pp": 73.333
+        },
+        "V-M": {
+          "wins": 0,
+          "ties": 30,
+          "losses": 0,
+          "delta_pp": 0.0
+        }
+      }
+    }
+  }
+}
