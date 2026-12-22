@@ -1,0 +1,543 @@
+{
+  "preparation": {
+    "calls": 9,
+    "input_tokens": 169168,
+    "cached_input_tokens": 0,
+    "output_tokens": 5652,
+    "uncached_input": 169168,
+    "total_tokens": 174820
+  },
+  "evaluation": {
+    "calls": 76,
+    "input_tokens": 1426293,
+    "cached_input_tokens": 150912,
+    "output_tokens": 8602,
+    "uncached_input": 1275381,
+    "total_tokens": 1434895
+  },
+  "arms": {
+    "G": {
+      "full": {
+        "items": 32,
+        "correct": 31,
+        "options": 0,
+        "needed": 16,
+        "joint": 16,
+        "failed": 0,
+        "generated": 0
+      },
+      "agreed": {
+        "items": 31,
+        "correct": 31,
+        "options": 0,
+        "needed": 15,
+        "joint": 16,
+        "failed": 0,
+        "generated": 0
+      },
+      "common": {
+        "items": 24,
+        "correct": 23,
+        "options": 0,
+        "needed": 12,
+        "joint": 12,
+        "failed": 0,
+        "generated": 0
+      },
+      "by_profile": {
+        "local": {
+          "items": 32,
+          "correct": 31,
+          "options": 0,
+          "needed": 16,
+          "joint": 16,
+          "failed": 0,
+          "generated": 0
+        }
+      },
+      "usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "uncached_input": 0,
+        "total_tokens": 0
+      },
+      "common_usage": {
+        "calls": 0,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "output_tokens": 0,
+        "uncached_input": 0,
+        "total_tokens": 0
+      },
+      "modes": {
+        "graph": 32
+      }
+    },
+    "T": {
+      "full": {
+        "items": 128,
+        "correct": 123,
+        "options": 60,
+        "needed": 64,
+        "joint": 123,
+        "failed": 0,
+        "generated": 128
+      },
+      "agreed": {
+        "items": 124,
+        "correct": 122,
+        "options": 59,
+        "needed": 60,
+        "joint": 122,
+        "failed": 0,
+        "generated": 124
+      },
+      "common": {
+        "items": 96,
+        "correct": 92,
+        "options": 45,
+        "needed": 48,
+        "joint": 92,
+        "failed": 0,
+        "generated": 96
+      },
+      "by_profile": {
+        "gpt-6-luna": {
+          "items": 32,
+          "correct": 30,
+          "options": 15,
+          "needed": 16,
+          "joint": 30,
+          "failed": 0,
+          "generated": 32
+        },
+        "gpt-6.1-terra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 32
+        },
+        "gpt-6.3-astra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 32
+        },
+        "gpt-6.2-sol": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 32
+        }
+      },
+      "usage": {
+        "calls": 16,
+        "input_tokens": 303286,
+        "cached_input_tokens": 44928,
+        "output_tokens": 1987,
+        "uncached_input": 258358,
+        "total_tokens": 305273
+      },
+      "common_usage": {
+        "calls": 12,
+        "input_tokens": 226550,
+        "cached_input_tokens": 44928,
+        "output_tokens": 1474,
+        "uncached_input": 181622,
+        "total_tokens": 228024
+      },
+      "modes": {
+        "text": 128
+      }
+    },
+    "H": {
+      "full": {
+        "items": 128,
+        "correct": 124,
+        "options": 60,
+        "needed": 64,
+        "joint": 124,
+        "failed": 0,
+        "generated": 128
+      },
+      "agreed": {
+        "items": 124,
+        "correct": 124,
+        "options": 60,
+        "needed": 60,
+        "joint": 124,
+        "failed": 0,
+        "generated": 124
+      },
+      "common": {
+        "items": 96,
+        "correct": 92,
+        "options": 44,
+        "needed": 48,
+        "joint": 92,
+        "failed": 0,
+        "generated": 96
+      },
+      "by_profile": {
+        "gpt-6-luna": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 32
+        },
+        "gpt-6.1-terra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 32
+        },
+        "gpt-6.3-astra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 32
+        },
+        "gpt-6.2-sol": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 32
+        }
+      },
+      "usage": {
+        "calls": 16,
+        "input_tokens": 302678,
+        "cached_input_tokens": 61056,
+        "output_tokens": 1988,
+        "uncached_input": 241622,
+        "total_tokens": 304666
+      },
+      "common_usage": {
+        "calls": 12,
+        "input_tokens": 226826,
+        "cached_input_tokens": 61056,
+        "output_tokens": 1474,
+        "uncached_input": 165770,
+        "total_tokens": 228300
+      },
+      "modes": {
+        "hybrid": 128
+      }
+    },
+    "U": {
+      "full": {
+        "items": 128,
+        "correct": 124,
+        "options": 60,
+        "needed": 64,
+        "joint": 124,
+        "failed": 0,
+        "generated": 92
+      },
+      "agreed": {
+        "items": 124,
+        "correct": 124,
+        "options": 60,
+        "needed": 60,
+        "joint": 124,
+        "failed": 0,
+        "generated": 88
+      },
+      "common": {
+        "items": 96,
+        "correct": 92,
+        "options": 44,
+        "needed": 48,
+        "joint": 92,
+        "failed": 0,
+        "generated": 64
+      },
+      "by_profile": {
+        "gpt-6-luna": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 23
+        },
+        "gpt-6.1-terra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 23
+        },
+        "gpt-6.3-astra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 23
+        },
+        "gpt-6.2-sol": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 23
+        }
+      },
+      "usage": {
+        "calls": 16,
+        "input_tokens": 296487,
+        "cached_input_tokens": 0,
+        "output_tokens": 1508,
+        "uncached_input": 296487,
+        "total_tokens": 297995
+      },
+      "common_usage": {
+        "calls": 12,
+        "input_tokens": 221326,
+        "cached_input_tokens": 0,
+        "output_tokens": 1046,
+        "uncached_input": 221326,
+        "total_tokens": 222372
+      },
+      "modes": {
+        "graph": 28,
+        "hybrid": 92,
+        "abstain": 8
+      }
+    },
+    "A": {
+      "full": {
+        "items": 128,
+        "correct": 124,
+        "options": 60,
+        "needed": 64,
+        "joint": 124,
+        "failed": 0,
+        "generated": 113
+      },
+      "agreed": {
+        "items": 124,
+        "correct": 124,
+        "options": 60,
+        "needed": 60,
+        "joint": 124,
+        "failed": 0,
+        "generated": 109
+      },
+      "common": {
+        "items": 96,
+        "correct": 92,
+        "options": 44,
+        "needed": 48,
+        "joint": 92,
+        "failed": 0,
+        "generated": 85
+      },
+      "by_profile": {
+        "gpt-6-luna": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 23
+        },
+        "gpt-6.1-terra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 30
+        },
+        "gpt-6.3-astra": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 30
+        },
+        "gpt-6.2-sol": {
+          "items": 32,
+          "correct": 31,
+          "options": 15,
+          "needed": 16,
+          "joint": 31,
+          "failed": 0,
+          "generated": 30
+        }
+      },
+      "usage": {
+        "calls": 16,
+        "input_tokens": 300181,
+        "cached_input_tokens": 14976,
+        "output_tokens": 1797,
+        "uncached_input": 285205,
+        "total_tokens": 301978
+      },
+      "common_usage": {
+        "calls": 12,
+        "input_tokens": 224917,
+        "cached_input_tokens": 14976,
+        "output_tokens": 1335,
+        "uncached_input": 209941,
+        "total_tokens": 226252
+      },
+      "modes": {
+        "graph": 7,
+        "hybrid": 77,
+        "abstain": 8,
+        "text": 36
+      }
+    },
+    "B": {
+      "full": {
+        "items": 96,
+        "correct": 87,
+        "options": 40,
+        "needed": 48,
+        "joint": 87,
+        "failed": 5,
+        "generated": 84
+      },
+      "agreed": {
+        "items": 92,
+        "correct": 87,
+        "options": 40,
+        "needed": 44,
+        "joint": 87,
+        "failed": 5,
+        "generated": 80
+      },
+      "common": {
+        "items": 96,
+        "correct": 87,
+        "options": 40,
+        "needed": 48,
+        "joint": 87,
+        "failed": 5,
+        "generated": 84
+      },
+      "by_profile": {
+        "gpt-6-luna": {
+          "items": 24,
+          "correct": 21,
+          "options": 10,
+          "needed": 12,
+          "joint": 21,
+          "failed": 2,
+          "generated": 15
+        },
+        "gpt-6.1-terra": {
+          "items": 24,
+          "correct": 22,
+          "options": 10,
+          "needed": 12,
+          "joint": 22,
+          "failed": 1,
+          "generated": 23
+        },
+        "gpt-6.3-astra": {
+          "items": 24,
+          "correct": 22,
+          "options": 10,
+          "needed": 12,
+          "joint": 22,
+          "failed": 1,
+          "generated": 23
+        },
+        "gpt-6.2-sol": {
+          "items": 24,
+          "correct": 22,
+          "options": 10,
+          "needed": 12,
+          "joint": 22,
+          "failed": 1,
+          "generated": 23
+        }
+      },
+      "usage": {
+        "calls": 12,
+        "input_tokens": 223661,
+        "cached_input_tokens": 29952,
+        "output_tokens": 1322,
+        "uncached_input": 193709,
+        "total_tokens": 224983
+      },
+      "common_usage": {
+        "calls": 12,
+        "input_tokens": 223661,
+        "cached_input_tokens": 29952,
+        "output_tokens": 1322,
+        "uncached_input": 193709,
+        "total_tokens": 224983
+      },
+      "modes": {
+        "graph": 8,
+        "hybrid": 52,
+        "text": 36
+      }
+    }
+  },
+  "paired": {
+    "G": {
+      "wins": 0,
+      "ties": 128,
+      "losses": 0
+    },
+    "T": {
+      "wins": 2,
+      "ties": 125,
+      "losses": 1
+    },
+    "H": {
+      "wins": 0,
+      "ties": 128,
+      "losses": 0
+    },
+    "U": {
+      "wins": 0,
+      "ties": 128,
+      "losses": 0
+    },
+    "B": {
+      "wins": 5,
+      "ties": 91,
+      "losses": 0
+    }
+  }
+}

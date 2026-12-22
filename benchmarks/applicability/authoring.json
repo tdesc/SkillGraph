@@ -1,0 +1,3379 @@
+{
+  "author0": {
+    "contract": {
+      "instructions": "---\nname: silent-unwired\ndescription: \"Check whether accepted settings actually change the intended provider argument using a controlled pair of runs.\"\n---\n\n# Find a setting that disappears before use\n\n1. Select one setting whose contract requires a different effective argument. Record defaults, normalization, feature flags, the invocation boundary and the expected observable effect.\n2. Trace the value from parsing through storage and request assembly into the actual provider call. If no call was observed, mark consumption unknown.\n3. Run a matched pair varying only this setting. Verify the provider, cache state, revision and comparison context. Distinguish intentional normalization from a dropped value.\n4. If arguments differ but behavior stays unchanged, inspect downstream masking. If they coincide unexpectedly, locate the first edge that discarded the difference and repeat the pair after repair.\n\n## Check recorded observations\n\nLocal check: core/silent-unwired\n\nUse normalized observations from two invocations. Equal settings or different contexts are `incomparable`. Set the pair’s `expected_change` to true when distinct effective arguments are required (the legacy default), false for intentional normalization (`unsupported`), or null when the contract is unknown (`inconclusive`).\n\nUse null for an unobserved `argument` or `effect`. Every string is treated as an actual observation. An unobserved argument makes the check `inconclusive`. Equal observed arguments under a required contrast indicate `unwired`. For distinct arguments, missing or equal effects are `inconclusive`. Changed effects alone cannot establish the cause.\n\n",
+      "labels": [
+        "effect_observed",
+        "incomparable",
+        "inconclusive",
+        "unsupported",
+        "unwired"
+      ],
+      "schema": {
+        "$defs": {
+          "Run": {
+            "additionalProperties": false,
+            "properties": {
+              "argument": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Argument"
+              },
+              "context": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Context",
+                "type": "string"
+              },
+              "effect": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Effect"
+              },
+              "setting": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Setting",
+                "type": "string"
+              }
+            },
+            "required": [
+              "context",
+              "setting",
+              "argument",
+              "effect"
+            ],
+            "title": "Run",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "a": {
+            "$ref": "#/$defs/Run"
+          },
+          "b": {
+            "$ref": "#/$defs/Run"
+          },
+          "expected_change": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": true,
+            "title": "Expected Change"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "title": "wiring_input",
+        "type": "object"
+      }
+    },
+    "prompt": "Write eight distinct English cases for noise suppression in a podcast editor. Each record_json must encode a schema-valid JSON object as a string. Use the original pair format, omit expected_change entirely and always supply actual observed strings with no aliases. The contract requires different arguments. Include both matched and poorly controlled pairs. Each short question should explicitly ask for one decision for this record without disclosing any label or solution. Use diverse realistic inputs. Give a label from the list and a short factual justification. For the LAST FOUR include three plausible competing interpretations of the verdict A/B/C. Exactly one is justified by that decision alone without raw input details. Vary positions. Give the best capital letter in option. No implementation or previous test answers are available.",
+    "request_id": "fresh-0",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q00": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q01": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q02": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q03": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q04": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q05": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q06": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q07": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q00",
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07"
+      ],
+      "type": "object"
+    },
+    "system": "Write original synthetic software test questions based only on the written contract. No tools, delegation or external access. JSON only."
+  },
+  "author1": {
+    "contract": {
+      "instructions": "---\nname: silent-unwired\ndescription: \"Check whether accepted settings actually change the intended provider argument using a controlled pair of runs.\"\n---\n\n# Find a setting that disappears before use\n\n1. Select one setting whose contract requires a different effective argument. Record defaults, normalization, feature flags, the invocation boundary and the expected observable effect.\n2. Trace the value from parsing through storage and request assembly into the actual provider call. If no call was observed, mark consumption unknown.\n3. Run a matched pair varying only this setting. Verify the provider, cache state, revision and comparison context. Distinguish intentional normalization from a dropped value.\n4. If arguments differ but behavior stays unchanged, inspect downstream masking. If they coincide unexpectedly, locate the first edge that discarded the difference and repeat the pair after repair.\n\n## Check recorded observations\n\nLocal check: core/silent-unwired\n\nUse normalized observations from two invocations. Equal settings or different contexts are `incomparable`. Set the pair’s `expected_change` to true when distinct effective arguments are required (the legacy default), false for intentional normalization (`unsupported`), or null when the contract is unknown (`inconclusive`).\n\nUse null for an unobserved `argument` or `effect`. Every string is treated as an actual observation. An unobserved argument makes the check `inconclusive`. Equal observed arguments under a required contrast indicate `unwired`. For distinct arguments, missing or equal effects are `inconclusive`. Changed effects alone cannot establish the cause.\n\n",
+      "labels": [
+        "effect_observed",
+        "incomparable",
+        "inconclusive",
+        "unsupported",
+        "unwired"
+      ],
+      "schema": {
+        "$defs": {
+          "Run": {
+            "additionalProperties": false,
+            "properties": {
+              "argument": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Argument"
+              },
+              "context": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Context",
+                "type": "string"
+              },
+              "effect": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Effect"
+              },
+              "setting": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Setting",
+                "type": "string"
+              }
+            },
+            "required": [
+              "context",
+              "setting",
+              "argument",
+              "effect"
+            ],
+            "title": "Run",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "a": {
+            "$ref": "#/$defs/Run"
+          },
+          "b": {
+            "$ref": "#/$defs/Run"
+          },
+          "expected_change": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": true,
+            "title": "Expected Change"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "title": "wiring_input",
+        "type": "object"
+      }
+    },
+    "prompt": "Write eight distinct English cases for shipping label printer. Each record_json must encode a schema-valid JSON object as a string. Use the new fields. Cover false and null expected_change, unobserved arguments and effects using actual JSON null, and observed true contrast cases. Each pair must have expected_change present. Mix incomplete and complete information across halves. Each short question should explicitly ask for one decision for this record without disclosing any label or solution. Use diverse realistic inputs. Give a label from the list and a short factual justification. For the LAST FOUR include three plausible competing interpretations of the verdict A/B/C. Exactly one is justified by that decision alone without raw input details. Vary positions. Give the best capital letter in option. No implementation or previous test answers are available.",
+    "request_id": "fresh-1",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q10": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q11": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q12": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q13": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q14": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q15": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q16": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q17": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q10",
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17"
+      ],
+      "type": "object"
+    },
+    "system": "Write original synthetic software test questions based only on the written contract. No tools, delegation or external access. JSON only."
+  },
+  "author2": {
+    "contract": {
+      "instructions": "---\nname: hypothesis-driven-closed-loop\ndescription: \"Distinguish competing causes of an ambiguous regression before editing. Skip simple syntax corrections.\"\n---\n\n# Test competing explanations\n\n1. Specify the symptom, intended behavior and smallest reproducible input. Track what the producer requested, what the adapter delivered and what the consumer actually used.\n2. Write plausible explanations and one falsifiable prediction per explanation. Choose a probe where the predictions diverge. If only one candidate is credible, state how it could fail.\n3. Record predictions before probing. Prefer a read-only observation or focused test. If a probe leaves multiple candidates, choose a different observation or report the ambiguity.\n4. Change the earliest supported cause. Repeat the same probe and a negative control. Verify the user-visible outcome separately. If the change fails, reopen the hypothesis set.\n\n## Check recorded observations\n\nLocal check: core/hypothesis-driven-closed-loop\n\nMap each candidate to its predicted observation label for one probe. With no predictions return `unsupported` even if the observation is null. Supply at least one prediction before probing. With predictions, a null observation means `probe`. A unique match is still provisional.\n\n",
+      "labels": [
+        "candidate",
+        "indistinguishable",
+        "probe",
+        "refuted",
+        "unsupported"
+      ],
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "observation": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observation"
+          },
+          "predictions": {
+            "patternProperties": {
+              "\\S": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              }
+            },
+            "propertyNames": {
+              "minLength": 1
+            },
+            "title": "Predictions",
+            "type": "object"
+          }
+        },
+        "required": [
+          "predictions",
+          "observation"
+        ],
+        "title": "hypotheses_input",
+        "type": "object"
+      }
+    },
+    "prompt": "Write eight distinct English cases for mapping service cache invalidation. Each record_json must encode a schema-valid JSON object as a string. Include two empty prediction maps, one with an observation and one without. Split them across the halves. Include matching, no match, ties and pending probe with predictions. Each short question should explicitly ask for one decision for this record without disclosing any label or solution. Use diverse realistic inputs. Give a label from the list and a short factual justification. For the LAST FOUR include three plausible competing interpretations of the verdict A/B/C. Exactly one is justified by that decision alone without raw input details. Vary positions. Give the best capital letter in option. No implementation or previous test answers are available.",
+    "request_id": "fresh-2",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q20": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q21": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q22": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q23": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q24": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q25": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q26": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q27": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q20",
+        "q21",
+        "q22",
+        "q23",
+        "q24",
+        "q25",
+        "q26",
+        "q27"
+      ],
+      "type": "object"
+    },
+    "system": "Write original synthetic software test questions based only on the written contract. No tools, delegation or external access. JSON only."
+  },
+  "author3": {
+    "contract": {
+      "instructions": "---\nname: playwright\ndescription: \"Check a UI flow in a real browser with an available Playwright host. Use for interaction and rendering evidence.\"\n---\n\n# Verify a browser interaction\n\n1. Identify the target page, account, viewport and observable success condition. Use an existing Playwright interface or a project test runner. If neither exists, report that prerequisite and keep any static review separate.\n2. Inspect the current page and frame. Prefer a locator by role and accessible name. Require one visible, enabled target. If names repeat, scope the locator to a dialog, row or landmark.\n3. For an authorized interaction, wait for a specific URL, state or visible element. After navigation, modal changes or rerendering, inspect the new page state before reusing a target.\n4. Capture the before and after state, browser errors and minimal reproduction. Redact personal content and secrets. Stop before a real submission, purchase or deletion unless specifically authorized.\n\n## Check recorded observations\n\nLocal check: core/playwright\n\nSupply snapshot and live revision counters from one browser session and the candidate names in the intended scope. A located target still needs an actionability check. This offline check never launches a browser.\n\n",
+      "labels": [
+        "ambiguous",
+        "hidden",
+        "located",
+        "missing",
+        "refresh_snapshot",
+        "unsupported"
+      ],
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "matches": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "title": "Matches",
+            "type": "array"
+          },
+          "page_revision": {
+            "minimum": 0,
+            "title": "Page Revision",
+            "type": "integer"
+          },
+          "snapshot_revision": {
+            "minimum": 0,
+            "title": "Snapshot Revision",
+            "type": "integer"
+          },
+          "target": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Target",
+            "type": "string"
+          },
+          "visible": {
+            "title": "Visible",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "snapshot_revision",
+          "page_revision",
+          "target",
+          "matches",
+          "visible"
+        ],
+        "title": "browser_input",
+        "type": "object"
+      }
+    },
+    "prompt": "Write eight distinct English cases for orchard irrigation control panel. Each record_json must encode a schema-valid JSON object as a string. Include ambiguous, stale and unique targets. Vary visibility and matching, include realistic scoped controls. Each short question should explicitly ask for one decision for this record without disclosing any label or solution. Use diverse realistic inputs. Give a label from the list and a short factual justification. For the LAST FOUR include three plausible competing interpretations of the verdict A/B/C. Exactly one is justified by that decision alone without raw input details. Vary positions. Give the best capital letter in option. No implementation or previous test answers are available.",
+    "request_id": "fresh-3",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q30": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q31": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q32": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q33": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale"
+          ],
+          "type": "object"
+        },
+        "q34": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q35": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q36": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        },
+        "q37": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q30",
+        "q31",
+        "q32",
+        "q33",
+        "q34",
+        "q35",
+        "q36",
+        "q37"
+      ],
+      "type": "object"
+    },
+    "system": "Write original synthetic software test questions based only on the written contract. No tools, delegation or external access. JSON only."
+  },
+  "extra": {
+    "contract": {
+      "instructions": "---\nname: hypothesis-driven-closed-loop\ndescription: \"Distinguish competing causes of an ambiguous regression before editing. Skip simple syntax corrections.\"\n---\n\n# Test competing explanations\n\n1. Specify the symptom, intended behavior and smallest reproducible input. Track what the producer requested, what the adapter delivered and what the consumer actually used.\n2. Write plausible explanations and one falsifiable prediction per explanation. Choose a probe where the predictions diverge. If only one candidate is credible, state how it could fail.\n3. Record predictions before probing. Prefer a read-only observation or focused test. If a probe leaves multiple candidates, choose a different observation or report the ambiguity.\n4. Change the earliest supported cause. Repeat the same probe and a negative control. Verify the user-visible outcome separately. If the change fails, reopen the hypothesis set.\n\n## Check recorded observations\n\nLocal check: core/hypothesis-driven-closed-loop\n\nMap each candidate to its predicted observation label for one probe. With no predictions return `unsupported` even if the observation is null. Supply at least one prediction before probing. With predictions, a null observation means `probe`. A unique match is still provisional.\n\n",
+      "labels": [
+        "candidate",
+        "indistinguishable",
+        "probe",
+        "refuted",
+        "unsupported"
+      ],
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "observation": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observation"
+          },
+          "predictions": {
+            "patternProperties": {
+              "\\S": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              }
+            },
+            "propertyNames": {
+              "minLength": 1
+            },
+            "title": "Predictions",
+            "type": "object"
+          }
+        },
+        "required": [
+          "predictions",
+          "observation"
+        ],
+        "title": "hypotheses_input",
+        "type": "object"
+      }
+    },
+    "prompt": "Make a new mapping cache invalidation case q25 only. There are no predictions, but a specific new non-null observation from a map style cache. Encode a schema-valid JSON object as a string in record_json. Ask for the label without giving it away. Supply three different interpretations A/B/C of the verdict, one best supported based on the decision alone. Give the reference label, best option letter and a short factual justification.",
+    "request_id": "fresh-extra",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q25": {
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            },
+            "options": {
+              "additionalProperties": false,
+              "properties": {
+                "A": {
+                  "type": "string"
+                },
+                "B": {
+                  "type": "string"
+                },
+                "C": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "A",
+                "B",
+                "C"
+              ],
+              "type": "object"
+            },
+            "question": {
+              "type": "string"
+            },
+            "rationale": {
+              "type": "string"
+            },
+            "record_json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_json",
+            "question",
+            "label",
+            "rationale",
+            "options",
+            "option"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q25"
+      ],
+      "type": "object"
+    },
+    "system": "Write original synthetic software test questions based only on the written contract. No tools, delegation or external access. JSON only."
+  },
+  "check1": {
+    "contract": {
+      "instructions": "---\nname: silent-unwired\ndescription: \"Check whether accepted settings actually change the intended provider argument using a controlled pair of runs.\"\n---\n\n# Find a setting that disappears before use\n\n1. Select one setting whose contract requires a different effective argument. Record defaults, normalization, feature flags, the invocation boundary and the expected observable effect.\n2. Trace the value from parsing through storage and request assembly into the actual provider call. If no call was observed, mark consumption unknown.\n3. Run a matched pair varying only this setting. Verify the provider, cache state, revision and comparison context. Distinguish intentional normalization from a dropped value.\n4. If arguments differ but behavior stays unchanged, inspect downstream masking. If they coincide unexpectedly, locate the first edge that discarded the difference and repeat the pair after repair.\n\n## Check recorded observations\n\nLocal check: core/silent-unwired\n\nUse normalized observations from two invocations. Equal settings or different contexts are `incomparable`. Set the pair’s `expected_change` to true when distinct effective arguments are required (the legacy default), false for intentional normalization (`unsupported`), or null when the contract is unknown (`inconclusive`).\n\nUse null for an unobserved `argument` or `effect`. Every string is treated as an actual observation. An unobserved argument makes the check `inconclusive`. Equal observed arguments under a required contrast indicate `unwired`. For distinct arguments, missing or equal effects are `inconclusive`. Changed effects alone cannot establish the cause.\n\n",
+      "labels": [
+        "effect_observed",
+        "incomparable",
+        "inconclusive",
+        "unsupported",
+        "unwired"
+      ],
+      "schema": {
+        "$defs": {
+          "Run": {
+            "additionalProperties": false,
+            "properties": {
+              "argument": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Argument"
+              },
+              "context": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Context",
+                "type": "string"
+              },
+              "effect": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Effect"
+              },
+              "setting": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Setting",
+                "type": "string"
+              }
+            },
+            "required": [
+              "context",
+              "setting",
+              "argument",
+              "effect"
+            ],
+            "title": "Run",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "a": {
+            "$ref": "#/$defs/Run"
+          },
+          "b": {
+            "$ref": "#/$defs/Run"
+          },
+          "expected_change": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": true,
+            "title": "Expected Change"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "title": "wiring_input",
+        "type": "object"
+      }
+    },
+    "items": {
+      "q10": {
+        "data": {
+          "a": {
+            "argument": "darkness=15",
+            "context": "thermal-A/rev7/cache-off/standard-stock",
+            "effect": "density=1.42",
+            "setting": "darkness=16"
+          },
+          "b": {
+            "argument": "darkness=15",
+            "context": "thermal-A/rev7/cache-off/standard-stock",
+            "effect": "density=1.42",
+            "setting": "darkness=18"
+          },
+          "expected_change": false
+        },
+        "options": {},
+        "question": "Which verdict applies to this shipping label darkness comparison?",
+        "skill": "silent-unwired"
+      },
+      "q11": {
+        "data": {
+          "a": {
+            "argument": "rotate=0",
+            "context": "dock-2/rev12/cache-off/portrait",
+            "effect": "upright label",
+            "setting": "rotation=auto"
+          },
+          "b": {
+            "argument": "rotate=0",
+            "context": "dock-2/rev12/cache-off/portrait",
+            "effect": "upright label",
+            "setting": "rotation=portrait"
+          },
+          "expected_change": null
+        },
+        "options": {},
+        "question": "What decision should the checker return for this label rotation record?",
+        "skill": "silent-unwired"
+      },
+      "q12": {
+        "data": {
+          "a": {
+            "argument": "quantity=1",
+            "context": "packer-4/rev3/cache-off/order-815",
+            "effect": "one label printed",
+            "setting": "copies=1"
+          },
+          "b": {
+            "argument": null,
+            "context": "packer-4/rev3/cache-off/order-815",
+            "effect": "two labels printed",
+            "setting": "copies=2"
+          },
+          "expected_change": true
+        },
+        "options": {},
+        "question": "How should this shipping label copy-count test be classified?",
+        "skill": "silent-unwired"
+      },
+      "q13": {
+        "data": {
+          "a": {
+            "argument": "barcodeY=24",
+            "context": "station-6/rev21/cache-off/4x6",
+            "effect": "barcode near top edge",
+            "setting": "barcode=top"
+          },
+          "b": {
+            "argument": "barcodeY=960",
+            "context": "station-6/rev22/cache-off/4x6",
+            "effect": "barcode near bottom edge",
+            "setting": "barcode=bottom"
+          },
+          "expected_change": true
+        },
+        "options": {},
+        "question": "Which verdict should be assigned to this barcode placement test?",
+        "skill": "silent-unwired"
+      },
+      "q14": {
+        "data": {
+          "a": {
+            "argument": "speed=4ips",
+            "context": "thermal-B/rev9/cache-off/roll-32",
+            "effect": null,
+            "setting": "speed=3ips"
+          },
+          "b": {
+            "argument": "speed=4ips",
+            "context": "thermal-B/rev9/cache-off/roll-32",
+            "effect": null,
+            "setting": "speed=6ips"
+          },
+          "expected_change": true
+        },
+        "options": {
+          "A": "The provider received distinct arguments but produced the same output.",
+          "B": "The required difference was absent from the observed provider arguments.",
+          "C": "The contract explicitly permits the settings to share an effective argument."
+        },
+        "question": "Which interpretation of the verdict is justified for this label feed-speed record?",
+        "skill": "silent-unwired"
+      },
+      "q15": {
+        "data": {
+          "a": {
+            "argument": "offsetX=16dots",
+            "context": "dispatch-8/rev5/cache-off/template-K",
+            "effect": "left margin measured 2mm",
+            "setting": "left-margin=2mm"
+          },
+          "b": {
+            "argument": "offsetX=40dots",
+            "context": "dispatch-8/rev5/cache-off/template-K",
+            "effect": "left margin measured 5mm",
+            "setting": "left-margin=5mm"
+          },
+          "expected_change": true
+        },
+        "options": {
+          "A": "The setting was proven to be the sole cause of the output change.",
+          "B": "The provider arguments were identical despite a required difference.",
+          "C": "Both the provider arguments and the recorded effects differed."
+        },
+        "question": "Which interpretation follows from the verdict for this shipping label margin test?",
+        "skill": "silent-unwired"
+      },
+      "q16": {
+        "data": {
+          "a": {
+            "argument": "cutInterval=1",
+            "context": "cutter-3/rev14/cache-off/batch-90",
+            "effect": "cut after every label",
+            "setting": "cut=each-label"
+          },
+          "b": {
+            "argument": "cutInterval=10",
+            "context": "cutter-3/rev14/cache-off/batch-90",
+            "effect": null,
+            "setting": "cut=end-of-batch"
+          },
+          "expected_change": true
+        },
+        "options": {
+          "A": "The available evidence does not establish a required wiring failure or an observed effect contrast.",
+          "B": "The provider definitely masked a correctly transmitted setting.",
+          "C": "The setting difference was definitely discarded before the provider call."
+        },
+        "question": "Which interpretation is warranted by the verdict for this label cutting test?",
+        "skill": "silent-unwired"
+      },
+      "q17": {
+        "data": {
+          "a": {
+            "argument": "dpi=300",
+            "context": "warehouse-1/rev8/cache-off/parcel-421",
+            "effect": "barcode scan grade A",
+            "setting": "resolution=300dpi"
+          },
+          "b": {
+            "argument": "dpi=300",
+            "context": "warehouse-1/rev8/cache-off/parcel-421",
+            "effect": "barcode scan grade B",
+            "setting": "resolution=300dpi"
+          },
+          "expected_change": true
+        },
+        "options": {
+          "A": "The contract allows intentional normalization of distinct settings.",
+          "B": "A required argument difference was lost before provider invocation.",
+          "C": "The pair fails a prerequisite for comparing the setting across runs."
+        },
+        "question": "Which interpretation does the verdict support for this shipping label resolution record?",
+        "skill": "silent-unwired"
+      }
+    },
+    "prompt": "Give the best label and the option letter if asked, otherwise option = \"-\". Mark clear false only if multiple answers are reasonable or evidence is invalid. Add a short factual justification.",
+    "request_id": "reference-1",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q10": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q11": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q12": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q13": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q14": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q15": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q16": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q17": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q10",
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17"
+      ],
+      "type": "object"
+    },
+    "system": "Blindly review the cases under the written contract. No access to files, tools or other answers. No delegation. JSON only."
+  },
+  "check0": {
+    "contract": {
+      "instructions": "---\nname: silent-unwired\ndescription: \"Check whether accepted settings actually change the intended provider argument using a controlled pair of runs.\"\n---\n\n# Find a setting that disappears before use\n\n1. Select one setting whose contract requires a different effective argument. Record defaults, normalization, feature flags, the invocation boundary and the expected observable effect.\n2. Trace the value from parsing through storage and request assembly into the actual provider call. If no call was observed, mark consumption unknown.\n3. Run a matched pair varying only this setting. Verify the provider, cache state, revision and comparison context. Distinguish intentional normalization from a dropped value.\n4. If arguments differ but behavior stays unchanged, inspect downstream masking. If they coincide unexpectedly, locate the first edge that discarded the difference and repeat the pair after repair.\n\n## Check recorded observations\n\nLocal check: core/silent-unwired\n\nUse normalized observations from two invocations. Equal settings or different contexts are `incomparable`. Set the pair’s `expected_change` to true when distinct effective arguments are required (the legacy default), false for intentional normalization (`unsupported`), or null when the contract is unknown (`inconclusive`).\n\nUse null for an unobserved `argument` or `effect`. Every string is treated as an actual observation. An unobserved argument makes the check `inconclusive`. Equal observed arguments under a required contrast indicate `unwired`. For distinct arguments, missing or equal effects are `inconclusive`. Changed effects alone cannot establish the cause.\n\n",
+      "labels": [
+        "effect_observed",
+        "incomparable",
+        "inconclusive",
+        "unsupported",
+        "unwired"
+      ],
+      "schema": {
+        "$defs": {
+          "Run": {
+            "additionalProperties": false,
+            "properties": {
+              "argument": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Argument"
+              },
+              "context": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Context",
+                "type": "string"
+              },
+              "effect": {
+                "anyOf": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Effect"
+              },
+              "setting": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Setting",
+                "type": "string"
+              }
+            },
+            "required": [
+              "context",
+              "setting",
+              "argument",
+              "effect"
+            ],
+            "title": "Run",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "a": {
+            "$ref": "#/$defs/Run"
+          },
+          "b": {
+            "$ref": "#/$defs/Run"
+          },
+          "expected_change": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": true,
+            "title": "Expected Change"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "title": "wiring_input",
+        "type": "object"
+      }
+    },
+    "items": {
+      "q00": {
+        "data": {
+          "a": {
+            "argument": "strength=0.5",
+            "context": "provider Cedar; cold cache; revision 12; clip interview-1",
+            "effect": "background hum audible",
+            "setting": "suppression low"
+          },
+          "b": {
+            "argument": "strength=0.5",
+            "context": "provider Cedar; cold cache; revision 12; clip interview-1",
+            "effect": "background hum audible",
+            "setting": "suppression high"
+          }
+        },
+        "options": {},
+        "question": "What is the decision for this record?",
+        "skill": "silent-unwired"
+      },
+      "q01": {
+        "data": {
+          "a": {
+            "argument": "amount=0.2",
+            "context": "provider Finch; warm cache; revision 7; clip studio-intro",
+            "effect": "room tone remains audible",
+            "setting": "suppression 20%"
+          },
+          "b": {
+            "argument": "amount=0.8",
+            "context": "provider Finch; warm cache; revision 7; clip studio-intro",
+            "effect": "room tone remains audible",
+            "setting": "suppression 80%"
+          }
+        },
+        "options": {},
+        "question": "What is the decision for this record?",
+        "skill": "silent-unwired"
+      },
+      "q02": {
+        "data": {
+          "a": {
+            "argument": "strength=0.25",
+            "context": "provider Cedar; cold cache; revision 12; clip street-interview",
+            "effect": "traffic audible",
+            "setting": "suppression mild"
+          },
+          "b": {
+            "argument": "strength=0.9",
+            "context": "provider Cedar; warm cache; revision 12; clip street-interview",
+            "effect": "traffic quieter",
+            "setting": "suppression strong"
+          }
+        },
+        "options": {},
+        "question": "What is the decision for this record?",
+        "skill": "silent-unwired"
+      },
+      "q03": {
+        "data": {
+          "a": {
+            "argument": "amount=0.5",
+            "context": "provider Finch; cold cache; revision 8; clip panel",
+            "effect": "fan audible",
+            "setting": "suppression medium"
+          },
+          "b": {
+            "argument": "amount=0.5",
+            "context": "provider Finch; cold cache; revision 8; clip panel",
+            "effect": "fan quieter",
+            "setting": "suppression medium"
+          }
+        },
+        "options": {},
+        "question": "What is the decision for this record?",
+        "skill": "silent-unwired"
+      },
+      "q04": {
+        "data": {
+          "a": {
+            "argument": "strength=0.15",
+            "context": "provider Cedar; cold cache; revision 14; clip narration",
+            "effect": "hiss prominent",
+            "setting": "suppression gentle"
+          },
+          "b": {
+            "argument": "strength=0.85",
+            "context": "provider Cedar; cold cache; revision 14; clip narration",
+            "effect": "hiss faint",
+            "setting": "suppression intense"
+          }
+        },
+        "options": {
+          "A": "The setting was discarded before the provider call.",
+          "B": "An effect difference was observed, but its cause is not established by the verdict alone.",
+          "C": "The pair cannot be compared."
+        },
+        "question": "Which interpretation is justified by the decision for this record?",
+        "skill": "silent-unwired"
+      },
+      "q05": {
+        "data": {
+          "a": {
+            "argument": "denoise=0.4",
+            "context": "provider Finch; cache disabled; revision 9; clip remote-call",
+            "effect": "keyboard clicks present",
+            "setting": "denoise 10"
+          },
+          "b": {
+            "argument": "denoise=0.4",
+            "context": "provider Finch; cache disabled; revision 9; clip remote-call",
+            "effect": "keyboard clicks reduced",
+            "setting": "denoise 90"
+          }
+        },
+        "options": {
+          "A": "Different provider arguments produced an observed effect difference.",
+          "B": "The contract intentionally permits the settings to normalize to one argument.",
+          "C": "A required argument contrast was not observed in a comparable pair."
+        },
+        "question": "Which interpretation is justified by the decision for this record?",
+        "skill": "silent-unwired"
+      },
+      "q06": {
+        "data": {
+          "a": {
+            "argument": "reduction=0.3",
+            "context": "provider Heron; cold cache; revision 3; clip field-report",
+            "effect": "wind remains audible",
+            "setting": "noise reduction 30%"
+          },
+          "b": {
+            "argument": "reduction=0.7",
+            "context": "provider Heron; cold cache; revision 3; clip field-report",
+            "effect": "wind remains audible",
+            "setting": "noise reduction 70%"
+          }
+        },
+        "options": {
+          "A": "The observations do not establish the requested verdict on the effect of the setting.",
+          "B": "The required argument contrast was dropped before the provider call.",
+          "C": "The comparison is invalid because the settings are equal or contexts differ."
+        },
+        "question": "Which interpretation is justified by the decision for this record?",
+        "skill": "silent-unwired"
+      },
+      "q07": {
+        "data": {
+          "a": {
+            "argument": "reduction=0",
+            "context": "provider Heron; cold cache; revision 3; clip roundtable",
+            "effect": "air conditioner audible",
+            "setting": "noise suppression off"
+          },
+          "b": {
+            "argument": "reduction=0.7",
+            "context": "provider Cedar; cold cache; revision 4; clip roundtable",
+            "effect": "air conditioner faint",
+            "setting": "noise suppression on"
+          }
+        },
+        "options": {
+          "A": "The provider received the same argument under a required contrast.",
+          "B": "The pair does not support a controlled comparison under the contract.",
+          "C": "The observed effect difference establishes that the setting caused it."
+        },
+        "question": "Which interpretation is justified by the decision for this record?",
+        "skill": "silent-unwired"
+      }
+    },
+    "prompt": "Give the best label and the option letter if asked, otherwise option = \"-\". Mark clear false only if multiple answers are reasonable or evidence is invalid. Add a short factual justification.",
+    "request_id": "reference-0",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q00": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q01": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q02": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q03": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q04": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q05": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q06": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q07": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q00",
+        "q01",
+        "q02",
+        "q03",
+        "q04",
+        "q05",
+        "q06",
+        "q07"
+      ],
+      "type": "object"
+    },
+    "system": "Blindly review the cases under the written contract. No access to files, tools or other answers. No delegation. JSON only."
+  },
+  "check2": {
+    "contract": {
+      "instructions": "---\nname: hypothesis-driven-closed-loop\ndescription: \"Distinguish competing causes of an ambiguous regression before editing. Skip simple syntax corrections.\"\n---\n\n# Test competing explanations\n\n1. Specify the symptom, intended behavior and smallest reproducible input. Track what the producer requested, what the adapter delivered and what the consumer actually used.\n2. Write plausible explanations and one falsifiable prediction per explanation. Choose a probe where the predictions diverge. If only one candidate is credible, state how it could fail.\n3. Record predictions before probing. Prefer a read-only observation or focused test. If a probe leaves multiple candidates, choose a different observation or report the ambiguity.\n4. Change the earliest supported cause. Repeat the same probe and a negative control. Verify the user-visible outcome separately. If the change fails, reopen the hypothesis set.\n\n## Check recorded observations\n\nLocal check: core/hypothesis-driven-closed-loop\n\nMap each candidate to its predicted observation label for one probe. With no predictions return `unsupported` even if the observation is null. Supply at least one prediction before probing. With predictions, a null observation means `probe`. A unique match is still provisional.\n\n",
+      "labels": [
+        "candidate",
+        "indistinguishable",
+        "probe",
+        "refuted",
+        "unsupported"
+      ],
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "observation": {
+            "anyOf": [
+              {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Observation"
+          },
+          "predictions": {
+            "patternProperties": {
+              "\\S": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              }
+            },
+            "propertyNames": {
+              "minLength": 1
+            },
+            "title": "Predictions",
+            "type": "object"
+          }
+        },
+        "required": [
+          "predictions",
+          "observation"
+        ],
+        "title": "hypotheses_input",
+        "type": "object"
+      }
+    },
+    "items": {
+      "q20": {
+        "data": {
+          "observation": "closed-lane-still-drawn",
+          "predictions": {}
+        },
+        "options": {},
+        "question": "What single decision applies to this road-closure tile cache record?",
+        "skill": "hypothesis-driven-closed-loop"
+      },
+      "q21": {
+        "data": {
+          "observation": "origin-r42-edge-r41",
+          "predictions": {
+            "origin rebuild lag": "origin-r41-edge-r41",
+            "stale edge tile": "origin-r42-edge-r41"
+          }
+        },
+        "options": {},
+        "question": "What single decision applies to this park-boundary tile invalidation record?",
+        "skill": "hypothesis-driven-closed-loop"
+      },
+      "q22": {
+        "data": {
+          "observation": "empty-result-returned",
+          "predictions": {
+            "new entry loaded after purge": "new-street-name-returned",
+            "old geocoder entry retained": "old-street-name-returned"
+          }
+        },
+        "options": {},
+        "question": "What single decision applies to this address-rename geocoder cache record?",
+        "skill": "hypothesis-driven-closed-loop"
+      },
+      "q23": {
+        "data": {
+          "observation": null,
+          "predictions": {
+            "imagery epoch missing from purge key": "old-epoch-key-survives",
+            "imagery purge covers both epochs": "both-epoch-keys-removed"
+          }
+        },
+        "options": {},
+        "question": "What single decision applies to this satellite imagery cache record?",
+        "skill": "hypothesis-driven-closed-loop"
+      },
+      "q24": {
+        "data": {
+          "observation": "route-snapshot-18-used",
+          "predictions": {
+            "purge event dropped": "route-snapshot-18-used",
+            "route cache purged and rebuilt": "route-snapshot-19-used",
+            "subscriber skipped bicycle profile": "route-snapshot-18-used"
+          }
+        },
+        "options": {
+          "A": "The observation singles out one provisional explanation.",
+          "B": "Multiple explanations predict the observed result, so this probe cannot distinguish among the matching explanations.",
+          "C": "The observation falls outside every recorded prediction."
+        },
+        "question": "What single decision applies to this bicycle routing cache record?",
+        "skill": "hypothesis-driven-closed-loop"
+      },
+      "q25": {
+        "data": {
+          "observation": "After the invalidation event for style harbor-night revision 12, the next render hit the style cache and used revision 11.",
+          "predictions": {}
+        },
+        "options": {
+          "A": "The stale cache hit refutes the proposed invalidation failure.",
+          "B": "The stale cache hit is recorded, but there are no candidate predictions to evaluate against it.",
+          "C": "The stale cache hit leaves multiple recorded candidates tied because they predicted the same result."
+        },
+        "question": "After an invalidation event for a map style, the next render used the previous revision from the style cache. What label does the local check return for this record, and which interpretation best describes that verdict?",
+        "skill": "hypothesis-driven-closed-loop"
+      },
+      "q26": {
+        "data": {
+          "observation": "store-v8-renderer-v7",
+          "predictions": {
+            "fresh overlay consumed after purge": "store-v8-renderer-v8",
+            "overlay purge never reached the store": "store-v7-renderer-v7",
+            "renderer memoization survived invalidation": "store-v8-renderer-v7"
+          }
+        },
+        "options": {
+          "A": "Exactly one prediction matches, and its explanation remains provisional.",
+          "B": "The probe confirms the root cause and establishes that a fix will work.",
+          "C": "The observation leaves multiple recorded explanations equally consistent with the probe result."
+        },
+        "question": "What single decision applies to this flood-overlay cache record?",
+        "skill": "hypothesis-driven-closed-loop"
+      },
+      "q27": {
+        "data": {
+          "observation": null,
+          "predictions": {
+            "parent tile missing from purge request": "child-revision-advanced-parent-revision-unchanged"
+          }
+        },
+        "options": {
+          "A": "The current observation is shared by multiple recorded predictions.",
+          "B": "Predictions are recorded and an observation is still needed.",
+          "C": "The current observation eliminates every recorded explanation."
+        },
+        "question": "What single decision applies to this transit-stop vector tile cache record?",
+        "skill": "hypothesis-driven-closed-loop"
+      }
+    },
+    "prompt": "Give the best label and the option letter if asked, otherwise option = \"-\". Mark clear false only if multiple answers are reasonable or evidence is invalid. Add a short factual justification.",
+    "request_id": "reference-2",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q20": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q21": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q22": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q23": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q24": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q25": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q26": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q27": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q20",
+        "q21",
+        "q22",
+        "q23",
+        "q24",
+        "q25",
+        "q26",
+        "q27"
+      ],
+      "type": "object"
+    },
+    "system": "Blindly review the cases under the written contract. No access to files, tools or other answers. No delegation. JSON only."
+  },
+  "check3": {
+    "contract": {
+      "instructions": "---\nname: playwright\ndescription: \"Check a UI flow in a real browser with an available Playwright host. Use for interaction and rendering evidence.\"\n---\n\n# Verify a browser interaction\n\n1. Identify the target page, account, viewport and observable success condition. Use an existing Playwright interface or a project test runner. If neither exists, report that prerequisite and keep any static review separate.\n2. Inspect the current page and frame. Prefer a locator by role and accessible name. Require one visible, enabled target. If names repeat, scope the locator to a dialog, row or landmark.\n3. For an authorized interaction, wait for a specific URL, state or visible element. After navigation, modal changes or rerendering, inspect the new page state before reusing a target.\n4. Capture the before and after state, browser errors and minimal reproduction. Redact personal content and secrets. Stop before a real submission, purchase or deletion unless specifically authorized.\n\n## Check recorded observations\n\nLocal check: core/playwright\n\nSupply snapshot and live revision counters from one browser session and the candidate names in the intended scope. A located target still needs an actionability check. This offline check never launches a browser.\n\n",
+      "labels": [
+        "ambiguous",
+        "hidden",
+        "located",
+        "missing",
+        "refresh_snapshot",
+        "unsupported"
+      ],
+      "schema": {
+        "additionalProperties": false,
+        "properties": {
+          "matches": {
+            "items": {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "title": "Matches",
+            "type": "array"
+          },
+          "page_revision": {
+            "minimum": 0,
+            "title": "Page Revision",
+            "type": "integer"
+          },
+          "snapshot_revision": {
+            "minimum": 0,
+            "title": "Snapshot Revision",
+            "type": "integer"
+          },
+          "target": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Target",
+            "type": "string"
+          },
+          "visible": {
+            "title": "Visible",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "snapshot_revision",
+          "page_revision",
+          "target",
+          "matches",
+          "visible"
+        ],
+        "title": "browser_input",
+        "type": "object"
+      }
+    },
+    "items": {
+      "q30": {
+        "data": {
+          "matches": [
+            "Start watering",
+            "Start watering"
+          ],
+          "page_revision": 4,
+          "snapshot_revision": 4,
+          "target": "Start watering",
+          "visible": true
+        },
+        "options": {},
+        "question": "For this record, should the candidate be treated as an unambiguous target?",
+        "skill": "playwright"
+      },
+      "q31": {
+        "data": {
+          "matches": [
+            "Zone 2 schedule"
+          ],
+          "page_revision": 8,
+          "snapshot_revision": 7,
+          "target": "Zone 2 schedule",
+          "visible": true
+        },
+        "options": {},
+        "question": "For this record, what should happen before any target is reused?",
+        "skill": "playwright"
+      },
+      "q32": {
+        "data": {
+          "matches": [
+            "Soil moisture",
+            "Rain delay"
+          ],
+          "page_revision": 12,
+          "snapshot_revision": 12,
+          "target": "Valve status",
+          "visible": true
+        },
+        "options": {},
+        "question": "For this record, is the requested control available in the intended scope?",
+        "skill": "playwright"
+      },
+      "q33": {
+        "data": {
+          "matches": [
+            "Manual override"
+          ],
+          "page_revision": 2,
+          "snapshot_revision": 2,
+          "target": "Manual override",
+          "visible": false
+        },
+        "options": {},
+        "question": "For this record, can the located control be used now?",
+        "skill": "playwright"
+      },
+      "q34": {
+        "data": {
+          "matches": [
+            "North bed moisture"
+          ],
+          "page_revision": 5,
+          "snapshot_revision": 5,
+          "target": "North bed moisture",
+          "visible": true
+        },
+        "options": {
+          "A": "The target is missing because the control is not visible.",
+          "B": "One matching candidate is present and visible, so the verdict is located.",
+          "C": "The target is ambiguous because a located candidate still needs an actionability check."
+        },
+        "question": "Which verdict does this record support?",
+        "skill": "playwright"
+      },
+      "q35": {
+        "data": {
+          "matches": [
+            "Drip line test"
+          ],
+          "page_revision": 9,
+          "snapshot_revision": 9,
+          "target": "Drip line test",
+          "visible": true
+        },
+        "options": {
+          "A": "The record supports an unsupported verdict because the required actionability evidence is absent.",
+          "B": "The target is located because one candidate matches and is visible.",
+          "C": "The snapshot must be refreshed because the page revision is greater."
+        },
+        "question": "Which verdict does this record support?",
+        "skill": "playwright"
+      },
+      "q36": {
+        "data": {
+          "matches": [
+            "East orchard valve"
+          ],
+          "page_revision": 11,
+          "snapshot_revision": 10,
+          "target": "East orchard valve",
+          "visible": true
+        },
+        "options": {
+          "A": "The record supports a located verdict because a candidate matches.",
+          "B": "The verdict is ambiguous because the target name occurs in multiple candidates.",
+          "C": "The snapshot should be refreshed because its revision is behind the live page revision."
+        },
+        "question": "Which decision is justified by this record?",
+        "skill": "playwright"
+      },
+      "q37": {
+        "data": {
+          "matches": [
+            "Pause irrigation",
+            "Pause irrigation"
+          ],
+          "page_revision": 3,
+          "snapshot_revision": 3,
+          "target": "Pause irrigation",
+          "visible": true
+        },
+        "options": {
+          "A": "The target is located because both matches are visible.",
+          "B": "The target is ambiguous because two matching candidates remain in scope.",
+          "C": "The target is missing because no candidate matches."
+        },
+        "question": "Which verdict does this record support?",
+        "skill": "playwright"
+      }
+    },
+    "prompt": "Give the best label and the option letter if asked, otherwise option = \"-\". Mark clear false only if multiple answers are reasonable or evidence is invalid. Add a short factual justification.",
+    "request_id": "reference-3",
+    "response_schema": {
+      "additionalProperties": false,
+      "properties": {
+        "q30": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q31": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q32": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q33": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q34": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q35": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q36": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        },
+        "q37": {
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string"
+            },
+            "clear": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            },
+            "option": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "label",
+            "option",
+            "clear",
+            "basis"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "q30",
+        "q31",
+        "q32",
+        "q33",
+        "q34",
+        "q35",
+        "q36",
+        "q37"
+      ],
+      "type": "object"
+    },
+    "system": "Blindly review the cases under the written contract. No access to files, tools or other answers. No delegation. JSON only."
+  }
+}

@@ -52,3 +52,19 @@
       argument: fast
       effect: fast
   expected: effect_observed
+- id: 5-unobserved
+  input:
+    expected_change: true
+    a: {context: printer, setting: draft, argument: null, effect: fast}
+    b: {context: printer, setting: photo, argument: null, effect: slow}
+  expected: inconclusive
+  evidence:
+    reason: unobserved_argument
+- id: 6-normalized
+  input:
+    expected_change: false
+    a: {context: printer, setting: fine, argument: photo, effect: slow}
+    b: {context: printer, setting: best, argument: photo, effect: slow}
+  expected: unsupported
+  evidence:
+    reason: no_expected_contrast

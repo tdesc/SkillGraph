@@ -27,6 +27,8 @@ skillgraph route examples/v4/request.yaml --plan examples/v4/plan.yaml --execute
 skillgraph adaptive examples/adaptive/request.yaml --plan examples/adaptive/selection.yaml --execute
 ```
 
+[Represent missing evidence](ADAPTIVE.md#evidence-limits) · [Compare modes on 32 new cases](benchmarks/applicability/README.md)
+
 ## Start with the 23 engineering skills
 
 Use Python 3.11+ in a virtual environment. From this checkout run the following.

@@ -1,0 +1,9 @@
+question: Did the print setting reach the driver and which cause is supported?
+records:
+  printer:
+    expected_change: true
+    a: {context: driver-2, setting: draft, argument: null, effect: fast}
+    b: {context: driver-2, setting: photo, argument: null, effect: slow}
+  probe:
+    predictions: {}
+    observation: slow

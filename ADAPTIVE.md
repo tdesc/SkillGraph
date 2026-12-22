@@ -33,7 +33,29 @@ guides: [coordinate-agent-tests]
 unanswered: false
 ```
 
-### Model access
+## Evidence limits
+
+A valid record can still lack the evidence needed for a conclusion. To see the difference, run this example locally. The command returns JSON and exits with code 1.
+
+```sh
+skillgraph adaptive examples/adaptive/evidence.yaml --plan examples/adaptive/evidence-plan.yaml --execute
+```
+
+The printer ran at different speeds, but neither driver argument was captured. The wiring result is `inconclusive` with `reason: unobserved_argument`. The second record has no predictions to test. Its result is `unsupported` with `reason: no_predictions`. The overall status is `partial` and `unanswered` becomes true.
+
+| Observation | How to encode it | Result for a controlled pair |
+|---|---|---|
+| The effective arguments must differ | `expected_change: true` or omit it for legacy inputs | Equal observed arguments yield `unwired` |
+| Intentional normalization | `expected_change: false` | `unsupported` |
+| The required contrast is unknown | `expected_change: null` | `inconclusive` |
+| An argument was never observed | `argument: null` in that run | `inconclusive` under a required contrast |
+| Distinct arguments, unknown effect | `effect: null` in that run | `inconclusive` |
+
+Migrate string placeholders at the point that captures the observations. A string such as `"unavailable"` may be a real provider value. The runtime treats strings literally and never extracts contract flags from free text. For an empty `predictions` map, supply at least one candidate with a falsifiable prediction. A pending observation with actual predictions still returns `probe`.
+
+Explicit evidence gaps take precedence over a text preference from model history. On execution, an unsupported check cannot satisfy dependencies or contribute a claim. A standalone unsupported decision abstains. An explicit explanation may use the procedure and the recorded reason to explain the gap. It cannot change the status or authorize a dependent step. A standalone Core run reports the label in `facts.result`. Compose and adaptive delivery also reflect it in the step status.
+
+## Model access
 
 With an explicitly configured chat-completions endpoint the CLI can select a plan and write the response. Only use a trusted destination. Without a local plan, preview sends the question, all records and the catalog for selection. With `--plan`, the selector never contacts the endpoint. Execution can make one further generation for text or hybrid delivery. The text stage receives the question, selected instructions and relevant observations or graph results. The provider may receive sensitive data. No automatic remote retry or model substitution takes place.
 
@@ -54,7 +76,7 @@ skillgraph adaptive examples/adaptive/decision.yaml --plan examples/adaptive/che
 
 Try `gpt-6-luna` on the same input. The first profile favors text, the second favors the graph. The returned `prior` identifies the exact profile, population and counts used. The policy compares aggregate T and V accuracy for one-record Core or three-record composition. Equal scores favor fewer total tokens when both counts are available, otherwise the graph. No question IDs, answers or stored completions enter selection. An unmatched model or another record count defaults to the graph.
 
-This preference applies only to independent factual checks. A dependency, shared claim, repeated record or declared gap keeps the graph. An explanation or additional procedure keeps both sources. These historical scores cover closed-choice tasks, whereas the new text stage returns prose. The prior is optional and its effect on future accuracy is unmeasured. Use `skillgraph route` for mandatory machine-readable verdicts. If a historical preference requires a text answer without an available model, execution returns `model_required` with instructions.
+This preference applies only to independent factual checks. A dependency, shared claim, repeated record or declared gap keeps the graph. An explanation or additional procedure keeps both sources. These historical scores cover closed-choice tasks, whereas the new text stage returns prose. The [paired study](benchmarks/applicability/README.md) compares both policies on a small targeted sample. Recheck the preference for your own workload. Use `skillgraph route` for mandatory machine-readable verdicts. If a historical preference requires a text answer without an available model, execution returns `model_required` with instructions.
 
 ## Python API
 

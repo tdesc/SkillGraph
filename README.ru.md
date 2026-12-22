@@ -14,6 +14,8 @@ SkillGraph превращает пошаговую инструкцию из `SK
 
 [Адаптивный режим](ADAPTIVE.md) подбирает инструкцию для вопроса о процедуре, запускает граф для проверки факта и объединяет оба источника для разбора результата. Если граф обнаружил противоречие, его метки сохраняются отдельно от пояснений. Для сравнения профилей можно явно подключить историю SkillBench.
 
+В `silent-unwired` укажите `null` для аргумента, который не удалось наблюдать. Если две настройки намеренно приводятся к одному значению, передайте `expected_change: false`. Для пустого набора гипотез граф вернёт `unsupported` и укажет причину. Зависимые шаги не выполнятся. [Пример входа](examples/adaptive/evidence.yaml) · [Сравнение на 32 новых задачах](benchmarks/applicability/README.ru.md)
+
 ```sh
 python -m pip install .
 skillgraph adaptive examples/adaptive/request.yaml --plan examples/adaptive/selection.yaml --execute
