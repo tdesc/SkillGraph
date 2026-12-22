@@ -29,3 +29,10 @@
       adapter: missing
     observation: missing
   expected: indistinguishable
+- id: 5-no-predictions
+  input:
+    predictions: {}
+    observation: null
+  expected: unsupported
+  evidence:
+    reason: no_predictions

@@ -16,6 +16,8 @@ Use a host with SkillGraph v4 installed. The CLI runs bundled read-only checks o
 
 Use `skillgraph adaptive request.yaml --plan selection.yaml --execute`. Start from the v4 plan and add `explain: true` for interpretation or `guides: [why-is-that]` for procedural advice. Use an empty step list for a how-to alone. Keep `unanswered: true` for facts the observations cannot establish. Check the returned `mode` and `reason` after execution. An ambiguous check can switch to hybrid delivery. Preserve the authoritative labels even if `model_text` disagrees. Use a model endpoint only when the user has authorized disclosure of the submitted data.
 
+For `silent-unwired` use null for missing arguments or effects. Declare `expected_change` on the pair, using false for intentional normalization or null for an unknown contract. Pass strings only for observed values. For `hypothesis-driven-closed-loop` supply falsifiable predictions. If a check returns `unsupported`, report the reason and keep dependent steps blocked.
+
 ## Example
 
 For example, the following plan checks field transmission and the evidence trail independently. A pair of provider calls matters only when the field survived transmission.

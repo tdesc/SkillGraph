@@ -1,0 +1,6 @@
+version: 4
+steps:
+  - {id: argument, record: printer, skill: silent-unwired}
+  - {id: diagnosis, record: probe, skill: hypothesis-driven-closed-loop}
+explain: true
+unanswered: false

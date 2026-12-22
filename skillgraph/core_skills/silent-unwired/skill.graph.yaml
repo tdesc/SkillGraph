@@ -47,7 +47,7 @@ nodes:
     op: stop
     routes:
       done: END
-source_sha256: 9c1dbb7141e2bb13024db9865ca37275980ceb3161e2af518c5ef30cea6c2d74
+source_sha256: cf6ad32d9c780a61ca07293b0e879d2f7f97ac9ba179fbc28c20227b771b361a
 ir:
   sections:
   - title: Find a setting that disappears before use
@@ -56,7 +56,7 @@ ir:
     mode: verify
   - title: Check recorded observations
     first: 13
-    last: 25
+    last: 27
     mode: verify
   bindings:
   - kind: core/silent-unwired
@@ -70,7 +70,9 @@ ir:
   rules:
   - 8
   - 10
+  - 17
   - 19
+  - 21
   limits: {}
   external_mentions: []
   model_only_sections:
@@ -80,7 +82,9 @@ ir:
     protected_lines:
     - 8
     - 10
+    - 17
     - 19
+    - 21
     optional_context_target: 18
     retry_scope: unresolved_items
 repairs: []

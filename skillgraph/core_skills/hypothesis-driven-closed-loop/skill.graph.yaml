@@ -62,7 +62,7 @@ nodes:
     op: stop
     routes:
       done: END
-source_sha256: 62390ca0ddd6264609d67ad20376e0849ecae43b2fe415e107efc9f26fc8675c
+source_sha256: 49d1fb23b4b13294747041ad1c9b13da7c7ac4bb83c60676f1fac0d47ce5b443
 ir:
   sections:
   - title: Test competing explanations

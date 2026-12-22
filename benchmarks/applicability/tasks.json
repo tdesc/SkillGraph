@@ -1,0 +1,584 @@
+{
+  "q00": {
+    "skill": "silent-unwired",
+    "question": "What is the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Cedar; cold cache; revision 12; clip interview-1",
+        "setting": "suppression low",
+        "argument": "strength=0.5",
+        "effect": "background hum audible"
+      },
+      "b": {
+        "context": "provider Cedar; cold cache; revision 12; clip interview-1",
+        "setting": "suppression high",
+        "argument": "strength=0.5",
+        "effect": "background hum audible"
+      }
+    },
+    "options": {}
+  },
+  "q01": {
+    "skill": "silent-unwired",
+    "question": "What is the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Finch; warm cache; revision 7; clip studio-intro",
+        "setting": "suppression 20%",
+        "argument": "amount=0.2",
+        "effect": "room tone remains audible"
+      },
+      "b": {
+        "context": "provider Finch; warm cache; revision 7; clip studio-intro",
+        "setting": "suppression 80%",
+        "argument": "amount=0.8",
+        "effect": "room tone remains audible"
+      }
+    },
+    "options": {}
+  },
+  "q02": {
+    "skill": "silent-unwired",
+    "question": "What is the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Cedar; cold cache; revision 12; clip street-interview",
+        "setting": "suppression mild",
+        "argument": "strength=0.25",
+        "effect": "traffic audible"
+      },
+      "b": {
+        "context": "provider Cedar; warm cache; revision 12; clip street-interview",
+        "setting": "suppression strong",
+        "argument": "strength=0.9",
+        "effect": "traffic quieter"
+      }
+    },
+    "options": {}
+  },
+  "q03": {
+    "skill": "silent-unwired",
+    "question": "What is the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Finch; cold cache; revision 8; clip panel",
+        "setting": "suppression medium",
+        "argument": "amount=0.5",
+        "effect": "fan audible"
+      },
+      "b": {
+        "context": "provider Finch; cold cache; revision 8; clip panel",
+        "setting": "suppression medium",
+        "argument": "amount=0.5",
+        "effect": "fan quieter"
+      }
+    },
+    "options": {}
+  },
+  "q04": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation is justified by the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Cedar; cold cache; revision 14; clip narration",
+        "setting": "suppression gentle",
+        "argument": "strength=0.15",
+        "effect": "hiss prominent"
+      },
+      "b": {
+        "context": "provider Cedar; cold cache; revision 14; clip narration",
+        "setting": "suppression intense",
+        "argument": "strength=0.85",
+        "effect": "hiss faint"
+      }
+    },
+    "options": {
+      "A": "The setting was discarded before the provider call.",
+      "B": "An effect difference was observed, but its cause is not established by the verdict alone.",
+      "C": "The pair cannot be compared."
+    }
+  },
+  "q05": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation is justified by the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Finch; cache disabled; revision 9; clip remote-call",
+        "setting": "denoise 10",
+        "argument": "denoise=0.4",
+        "effect": "keyboard clicks present"
+      },
+      "b": {
+        "context": "provider Finch; cache disabled; revision 9; clip remote-call",
+        "setting": "denoise 90",
+        "argument": "denoise=0.4",
+        "effect": "keyboard clicks reduced"
+      }
+    },
+    "options": {
+      "A": "Different provider arguments produced an observed effect difference.",
+      "B": "The contract intentionally permits the settings to normalize to one argument.",
+      "C": "A required argument contrast was not observed in a comparable pair."
+    }
+  },
+  "q06": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation is justified by the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Heron; cold cache; revision 3; clip field-report",
+        "setting": "noise reduction 30%",
+        "argument": "reduction=0.3",
+        "effect": "wind remains audible"
+      },
+      "b": {
+        "context": "provider Heron; cold cache; revision 3; clip field-report",
+        "setting": "noise reduction 70%",
+        "argument": "reduction=0.7",
+        "effect": "wind remains audible"
+      }
+    },
+    "options": {
+      "A": "The observations do not establish the requested verdict on the effect of the setting.",
+      "B": "The required argument contrast was dropped before the provider call.",
+      "C": "The comparison is invalid because the settings are equal or contexts differ."
+    }
+  },
+  "q07": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation is justified by the decision for this record?",
+    "data": {
+      "a": {
+        "context": "provider Heron; cold cache; revision 3; clip roundtable",
+        "setting": "noise suppression off",
+        "argument": "reduction=0",
+        "effect": "air conditioner audible"
+      },
+      "b": {
+        "context": "provider Cedar; cold cache; revision 4; clip roundtable",
+        "setting": "noise suppression on",
+        "argument": "reduction=0.7",
+        "effect": "air conditioner faint"
+      }
+    },
+    "options": {
+      "A": "The provider received the same argument under a required contrast.",
+      "B": "The pair does not support a controlled comparison under the contract.",
+      "C": "The observed effect difference establishes that the setting caused it."
+    }
+  },
+  "q10": {
+    "skill": "silent-unwired",
+    "question": "Which verdict applies to this shipping label darkness comparison?",
+    "data": {
+      "a": {
+        "context": "thermal-A/rev7/cache-off/standard-stock",
+        "setting": "darkness=16",
+        "argument": "darkness=15",
+        "effect": "density=1.42"
+      },
+      "b": {
+        "context": "thermal-A/rev7/cache-off/standard-stock",
+        "setting": "darkness=18",
+        "argument": "darkness=15",
+        "effect": "density=1.42"
+      },
+      "expected_change": false
+    },
+    "options": {}
+  },
+  "q11": {
+    "skill": "silent-unwired",
+    "question": "What decision should the checker return for this label rotation record?",
+    "data": {
+      "a": {
+        "context": "dock-2/rev12/cache-off/portrait",
+        "setting": "rotation=auto",
+        "argument": "rotate=0",
+        "effect": "upright label"
+      },
+      "b": {
+        "context": "dock-2/rev12/cache-off/portrait",
+        "setting": "rotation=portrait",
+        "argument": "rotate=0",
+        "effect": "upright label"
+      },
+      "expected_change": null
+    },
+    "options": {}
+  },
+  "q12": {
+    "skill": "silent-unwired",
+    "question": "How should this shipping label copy-count test be classified?",
+    "data": {
+      "a": {
+        "context": "packer-4/rev3/cache-off/order-815",
+        "setting": "copies=1",
+        "argument": "quantity=1",
+        "effect": "one label printed"
+      },
+      "b": {
+        "context": "packer-4/rev3/cache-off/order-815",
+        "setting": "copies=2",
+        "argument": null,
+        "effect": "two labels printed"
+      },
+      "expected_change": true
+    },
+    "options": {}
+  },
+  "q13": {
+    "skill": "silent-unwired",
+    "question": "Which verdict should be assigned to this barcode placement test?",
+    "data": {
+      "a": {
+        "context": "station-6/rev21/cache-off/4x6",
+        "setting": "barcode=top",
+        "argument": "barcodeY=24",
+        "effect": "barcode near top edge"
+      },
+      "b": {
+        "context": "station-6/rev22/cache-off/4x6",
+        "setting": "barcode=bottom",
+        "argument": "barcodeY=960",
+        "effect": "barcode near bottom edge"
+      },
+      "expected_change": true
+    },
+    "options": {}
+  },
+  "q14": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation of the verdict is justified for this label feed-speed record?",
+    "data": {
+      "a": {
+        "context": "thermal-B/rev9/cache-off/roll-32",
+        "setting": "speed=3ips",
+        "argument": "speed=4ips",
+        "effect": null
+      },
+      "b": {
+        "context": "thermal-B/rev9/cache-off/roll-32",
+        "setting": "speed=6ips",
+        "argument": "speed=4ips",
+        "effect": null
+      },
+      "expected_change": true
+    },
+    "options": {
+      "A": "The provider received distinct arguments but produced the same output.",
+      "B": "The required difference was absent from the observed provider arguments.",
+      "C": "The contract explicitly permits the settings to share an effective argument."
+    }
+  },
+  "q15": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation follows from the verdict for this shipping label margin test?",
+    "data": {
+      "a": {
+        "context": "dispatch-8/rev5/cache-off/template-K",
+        "setting": "left-margin=2mm",
+        "argument": "offsetX=16dots",
+        "effect": "left margin measured 2mm"
+      },
+      "b": {
+        "context": "dispatch-8/rev5/cache-off/template-K",
+        "setting": "left-margin=5mm",
+        "argument": "offsetX=40dots",
+        "effect": "left margin measured 5mm"
+      },
+      "expected_change": true
+    },
+    "options": {
+      "A": "The setting was proven to be the sole cause of the output change.",
+      "B": "The provider arguments were identical despite a required difference.",
+      "C": "Both the provider arguments and the recorded effects differed."
+    }
+  },
+  "q16": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation is warranted by the verdict for this label cutting test?",
+    "data": {
+      "a": {
+        "context": "cutter-3/rev14/cache-off/batch-90",
+        "setting": "cut=each-label",
+        "argument": "cutInterval=1",
+        "effect": "cut after every label"
+      },
+      "b": {
+        "context": "cutter-3/rev14/cache-off/batch-90",
+        "setting": "cut=end-of-batch",
+        "argument": "cutInterval=10",
+        "effect": null
+      },
+      "expected_change": true
+    },
+    "options": {
+      "A": "The available evidence does not establish a required wiring failure or an observed effect contrast.",
+      "B": "The provider definitely masked a correctly transmitted setting.",
+      "C": "The setting difference was definitely discarded before the provider call."
+    }
+  },
+  "q17": {
+    "skill": "silent-unwired",
+    "question": "Which interpretation does the verdict support for this shipping label resolution record?",
+    "data": {
+      "a": {
+        "context": "warehouse-1/rev8/cache-off/parcel-421",
+        "setting": "resolution=300dpi",
+        "argument": "dpi=300",
+        "effect": "barcode scan grade A"
+      },
+      "b": {
+        "context": "warehouse-1/rev8/cache-off/parcel-421",
+        "setting": "resolution=300dpi",
+        "argument": "dpi=300",
+        "effect": "barcode scan grade B"
+      },
+      "expected_change": true
+    },
+    "options": {
+      "A": "The contract allows intentional normalization of distinct settings.",
+      "B": "A required argument difference was lost before provider invocation.",
+      "C": "The pair fails a prerequisite for comparing the setting across runs."
+    }
+  },
+  "q20": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "What single decision applies to this road-closure tile cache record?",
+    "data": {
+      "predictions": {},
+      "observation": "closed-lane-still-drawn"
+    },
+    "options": {}
+  },
+  "q21": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "What single decision applies to this park-boundary tile invalidation record?",
+    "data": {
+      "predictions": {
+        "stale edge tile": "origin-r42-edge-r41",
+        "origin rebuild lag": "origin-r41-edge-r41"
+      },
+      "observation": "origin-r42-edge-r41"
+    },
+    "options": {}
+  },
+  "q22": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "What single decision applies to this address-rename geocoder cache record?",
+    "data": {
+      "predictions": {
+        "old geocoder entry retained": "old-street-name-returned",
+        "new entry loaded after purge": "new-street-name-returned"
+      },
+      "observation": "empty-result-returned"
+    },
+    "options": {}
+  },
+  "q23": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "What single decision applies to this satellite imagery cache record?",
+    "data": {
+      "predictions": {
+        "imagery epoch missing from purge key": "old-epoch-key-survives",
+        "imagery purge covers both epochs": "both-epoch-keys-removed"
+      },
+      "observation": null
+    },
+    "options": {}
+  },
+  "q24": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "What single decision applies to this bicycle routing cache record?",
+    "data": {
+      "predictions": {
+        "purge event dropped": "route-snapshot-18-used",
+        "subscriber skipped bicycle profile": "route-snapshot-18-used",
+        "route cache purged and rebuilt": "route-snapshot-19-used"
+      },
+      "observation": "route-snapshot-18-used"
+    },
+    "options": {
+      "A": "The observation singles out one provisional explanation.",
+      "B": "Multiple explanations predict the observed result, so this probe cannot distinguish among the matching explanations.",
+      "C": "The observation falls outside every recorded prediction."
+    }
+  },
+  "q25": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "After an invalidation event for a map style, the next render used the previous revision from the style cache. What label does the local check return for this record, and which interpretation best describes that verdict?",
+    "data": {
+      "predictions": {},
+      "observation": "After the invalidation event for style harbor-night revision 12, the next render hit the style cache and used revision 11."
+    },
+    "options": {
+      "A": "The stale cache hit refutes the proposed invalidation failure.",
+      "B": "The stale cache hit is recorded, but there are no candidate predictions to evaluate against it.",
+      "C": "The stale cache hit leaves multiple recorded candidates tied because they predicted the same result."
+    }
+  },
+  "q26": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "What single decision applies to this flood-overlay cache record?",
+    "data": {
+      "predictions": {
+        "renderer memoization survived invalidation": "store-v8-renderer-v7",
+        "overlay purge never reached the store": "store-v7-renderer-v7",
+        "fresh overlay consumed after purge": "store-v8-renderer-v8"
+      },
+      "observation": "store-v8-renderer-v7"
+    },
+    "options": {
+      "A": "Exactly one prediction matches, and its explanation remains provisional.",
+      "B": "The probe confirms the root cause and establishes that a fix will work.",
+      "C": "The observation leaves multiple recorded explanations equally consistent with the probe result."
+    }
+  },
+  "q27": {
+    "skill": "hypothesis-driven-closed-loop",
+    "question": "What single decision applies to this transit-stop vector tile cache record?",
+    "data": {
+      "predictions": {
+        "parent tile missing from purge request": "child-revision-advanced-parent-revision-unchanged"
+      },
+      "observation": null
+    },
+    "options": {
+      "A": "The current observation is shared by multiple recorded predictions.",
+      "B": "Predictions are recorded and an observation is still needed.",
+      "C": "The current observation eliminates every recorded explanation."
+    }
+  },
+  "q30": {
+    "skill": "playwright",
+    "question": "For this record, should the candidate be treated as an unambiguous target?",
+    "data": {
+      "snapshot_revision": 4,
+      "page_revision": 4,
+      "target": "Start watering",
+      "matches": [
+        "Start watering",
+        "Start watering"
+      ],
+      "visible": true
+    },
+    "options": {}
+  },
+  "q31": {
+    "skill": "playwright",
+    "question": "For this record, what should happen before any target is reused?",
+    "data": {
+      "snapshot_revision": 7,
+      "page_revision": 8,
+      "target": "Zone 2 schedule",
+      "matches": [
+        "Zone 2 schedule"
+      ],
+      "visible": true
+    },
+    "options": {}
+  },
+  "q32": {
+    "skill": "playwright",
+    "question": "For this record, is the requested control available in the intended scope?",
+    "data": {
+      "snapshot_revision": 12,
+      "page_revision": 12,
+      "target": "Valve status",
+      "matches": [
+        "Soil moisture",
+        "Rain delay"
+      ],
+      "visible": true
+    },
+    "options": {}
+  },
+  "q33": {
+    "skill": "playwright",
+    "question": "For this record, can the located control be used now?",
+    "data": {
+      "snapshot_revision": 2,
+      "page_revision": 2,
+      "target": "Manual override",
+      "matches": [
+        "Manual override"
+      ],
+      "visible": false
+    },
+    "options": {}
+  },
+  "q34": {
+    "skill": "playwright",
+    "question": "Which verdict does this record support?",
+    "data": {
+      "snapshot_revision": 5,
+      "page_revision": 5,
+      "target": "North bed moisture",
+      "matches": [
+        "North bed moisture"
+      ],
+      "visible": true
+    },
+    "options": {
+      "A": "The target is missing because the control is not visible.",
+      "B": "One matching candidate is present and visible, so the verdict is located.",
+      "C": "The target is ambiguous because a located candidate still needs an actionability check."
+    }
+  },
+  "q35": {
+    "skill": "playwright",
+    "question": "Which verdict does this record support?",
+    "data": {
+      "snapshot_revision": 9,
+      "page_revision": 9,
+      "target": "Drip line test",
+      "matches": [
+        "Drip line test"
+      ],
+      "visible": true
+    },
+    "options": {
+      "A": "The record supports an unsupported verdict because the required actionability evidence is absent.",
+      "B": "The target is located because one candidate matches and is visible.",
+      "C": "The snapshot must be refreshed because the page revision is greater."
+    }
+  },
+  "q36": {
+    "skill": "playwright",
+    "question": "Which decision is justified by this record?",
+    "data": {
+      "snapshot_revision": 10,
+      "page_revision": 11,
+      "target": "East orchard valve",
+      "matches": [
+        "East orchard valve"
+      ],
+      "visible": true
+    },
+    "options": {
+      "A": "The record supports a located verdict because a candidate matches.",
+      "B": "The verdict is ambiguous because the target name occurs in multiple candidates.",
+      "C": "The snapshot should be refreshed because its revision is behind the live page revision."
+    }
+  },
+  "q37": {
+    "skill": "playwright",
+    "question": "Which verdict does this record support?",
+    "data": {
+      "snapshot_revision": 3,
+      "page_revision": 3,
+      "target": "Pause irrigation",
+      "matches": [
+        "Pause irrigation",
+        "Pause irrigation"
+      ],
+      "visible": true
+    },
+    "options": {
+      "A": "The target is located because both matches are visible.",
+      "B": "The target is ambiguous because two matching candidates remain in scope.",
+      "C": "The target is missing because no candidate matches."
+    }
+  }
+}

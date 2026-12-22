@@ -184,7 +184,11 @@ def extract(md, *, version=2):
                     dict(
                         kind=name,
                         lines=[i],
-                        inputs=list(schema.model_fields),
+                        inputs=[
+                            k
+                            for k, field in schema.model_fields.items()
+                            if field.is_required()
+                        ],
                         ops=["engineering"],
                     )
                 )
