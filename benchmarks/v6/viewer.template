@@ -1,0 +1,46 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillBench 6 · 200 инцидентов</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 4%;max-width:1260px;background:#f5f6f1;color:#182b31;font:16px/1.5 system-ui}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.04em;margin:8px 0}h2{font-size:20px;margin-top:0}header{font-weight:750;color:#09675e;letter-spacing:.12em;font-size:13px}p{max-width:82ch}section{border:1px solid #d5dfda;border-radius:14px;background:white;padding:20px;margin:18px 0;overflow:auto}select,button{padding:9px 12px;border:1px solid #aebeb8;border-radius:8px;background:white;color:inherit;font:inherit;max-width:100%;margin:4px}button{cursor:pointer}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid #e7ecec}th{font-size:13px;color:#49616d}td{font-variant-numeric:tabular-nums}td:first-child{font-weight:580}tr:nth-child(5){background:#e8f7ef}progress{accent-color:#078574;width:clamp(70px,16vw,225px);margin-right:12px}.yes{color:#006452}.no{color:#a0391e}small,#summary{color:#485f67}#question{font-size:19px;max-width:78ch}#key{color:#076b62;font-weight:650}footer{font-size:14px;color:#49616d}
+</style>
+<header>SKILLGRAPH / SKILLBENCH 06</header>
+<h1>Как опыт меняет маршрут</h1>
+<p>200 инцидентов, пять возможных причин и только две проверки на задачу. Все режимы с Sol начинают с одной и той же рекомендации. Два локальных режима обходятся без модели.</p>
+<label>Выборка <select id="phase"><option value="transfer">Перенос · 80</option><option value="shift">Смена условий · 20</option><option value="held">Все новые · 100</option><option value="train">Обучение · 100</option></select></label>
+<section><h2>Верные диагнозы</h2><table><thead><tr><th>Режим</th><th>Решено</th><th>Сразу попали в цель</th><th>Чтений</th></tr></thead><tbody id="metrics"></tbody></table>
+<p id="summary"></p><small>Считаем обращения за данными. Для каждого режима указан итог на всей выбранной группе.</small></section>
+<section><h2>Разбор инцидента</h2>
+<select id="filter" aria-label="Фильтр"><option value="all">Все случаи</option><option value="diff">Изменился исход с памятью Sol</option><option value="nc">Neocortex и автономный режим разошлись</option></select>
+<select id="ticket" aria-label="Инцидент"></select><button id="next">Следующий →</button>
+<p id="question"></p><p id="key"></p><table><thead><tr><th>Режим</th><th>Порядок проверок</th><th>Диагноз</th><th>Запись</th></tr></thead><tbody id="caseRows"></tbody></table>
+<p><small>Звёздочка означает, что память изменила первый выбор. Записывается только диагноз в изолированное хранилище. Отказ в записи не меняет точность диагноза. У текстового режима этапа записи нет.</small></p></section>
+<footer>Все данные встроены в файл. Отложенные задачи используют новые отрасли и те же пять установок. В последней группе частая неисправность смещена.</footer>
+<script>
+const data=/*DATA*/;
+const modes=['Текст · Sol','Фиксированный граф','Фиксированный + опыт','Динамический','Динамический + опыт','Neocortex','Локальный','Локальный + опыт'];
+const names=['Проверка утверждений','NLA','Версии данных','Схема','Порядок событий'];
+const el=id=>document.getElementById(id);
+function row(id,values){const tr=el(id).insertRow();for(const x of values){const td=tr.insertCell(); if(typeof x==='string'||typeof x==='number')td.textContent=x;else td.append(...x)}return tr}
+let cases=[];
+function update(){
+const phase=el('phase').value, filter=el('filter').value;
+const rows=data.items.filter(x=>phase==='held'?x[3]!=='train':x[3]===phase);
+el('metrics').replaceChildren();
+modes.forEach((name,i)=>{
+const n=rows.reduce((s,x)=>s+x[5][i][0],0);
+const p=document.createElement('progress');p.max=rows.length;p.value=n;
+row('metrics',[name,[p,n+' / '+rows.length],rows.filter(x=>x[5][i][1][0]===x[4]).length,rows.reduce((s,x)=>s+x[5][i][1].length,0)])});
+const delta=rows.map(x=>x[5][4][0]-x[5][3][0]);
+el('summary').textContent='Автономная память с Sol улучшила итог в '+delta.filter(x=>x>0).length+' случаях, ухудшила в '+delta.filter(x=>x<0).length+', без изменения — '+delta.filter(x=>!x).length+'.';
+cases=rows.filter(x=>filter==='all'||x[5][4][0]!==x[5][filter==='diff'?3:5][0]);
+el('ticket').replaceChildren(...cases.map(x=>new Option(x[0]+' · '+x[2],x[0])));detail()}
+function detail(){
+const x=cases[el('ticket').selectedIndex];el('caseRows').replaceChildren();el('next').disabled=!x;
+el('question').textContent=x?x[1]:'Нет расхождений в этой группе';
+el('key').textContent=x?'Причина по ключу — '+data.names[x[4]]:'';
+if(x)x[5].forEach(([ok,path,status,override],i)=>{
+const tr=row('caseRows',[modes[i],(override?'* ':'')+path.map(n=>names[n]).join(' → '),ok?'Верно':'Промах',({completed:'Подтверждена',blocked:'Запрещена',abstained:'Нет диагноза'})[status]||'—']);
+tr.cells[2].className=ok?'yes':'no'})}
+el('phase').onchange=el('filter').onchange=update;el('ticket').onchange=detail;
+el('next').onclick=()=>{el('ticket').selectedIndex=(el('ticket').selectedIndex+1)%cases.length;detail()};update()
+</script></html>

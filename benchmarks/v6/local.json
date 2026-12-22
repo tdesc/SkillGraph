@@ -1,0 +1,7830 @@
+[
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k000",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k001",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k002",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k003",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k004",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k005",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k006",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k007",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k008",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k009",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k010",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k011",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k012",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k013",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k014",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k015",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k016",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k017",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k018",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k019",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k020",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k021",
+    "label": null,
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k022",
+    "label": null,
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k023",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k024",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k025",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k026",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k027",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k028",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k029",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k030",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k031",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k032",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k033",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k034",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k035",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k036",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k037",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k038",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k039",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k040",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k041",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k042",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k043",
+    "label": null,
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k044",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k045",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k046",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k047",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k048",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k049",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k050",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k051",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k052",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k053",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k054",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k055",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k056",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k057",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k058",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k059",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k060",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k061",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k062",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k063",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k064",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k065",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k066",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k067",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k068",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k069",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k070",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k071",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k072",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k073",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k074",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k075",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k076",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k077",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k078",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k079",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k080",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k081",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k082",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k083",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k084",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k085",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k086",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k087",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k088",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k089",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k090",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k091",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k092",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k093",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k094",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k095",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k096",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k097",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k098",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k099",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k100",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k101",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k102",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k103",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "fable-review",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k104",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k105",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k106",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k107",
+    "label": null,
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k108",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k109",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k110",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k111",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k112",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k113",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k114",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k115",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k116",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k117",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k118",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k119",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k120",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k121",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k122",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k123",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k124",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k125",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k126",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k127",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k128",
+    "label": null,
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k129",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k130",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k131",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k132",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k133",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k134",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k135",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k136",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k137",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k138",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k139",
+    "label": null,
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "schema-contract-audit",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k140",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k141",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k142",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k143",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k144",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k145",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k146",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k147",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k148",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k149",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k150",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k151",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "nla-operator-critic",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k152",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k153",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k154",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k155",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k156",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k157",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k158",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k159",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k160",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k161",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k162",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k163",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k164",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k165",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k166",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k167",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k168",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "fable-review",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k169",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k170",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k171",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k172",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k173",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k174",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k175",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k176",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k177",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": "nla-operator-critic",
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k178",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k179",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k180",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k181",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k182",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": "nla-operator-critic",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k183",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k184",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k185",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k186",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k187",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k188",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k189",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k190",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k191",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k192",
+    "label": null,
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": "schema-contract-audit",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k193",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k194",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k195",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k196",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k197",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k198",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "dynamic",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k199",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 0,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k000",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k001",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k002",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "audit-architecture-conformance"
+    ],
+    "peers": 1,
+    "phase": "train",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k003",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 1,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k004",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k005",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k006",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 1,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k007",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 1,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k008",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 0,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k009",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 1,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k010",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 2,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k011",
+    "label": null,
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "audit-architecture-conformance"
+    ],
+    "peers": 2,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k012",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 2,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k013",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 2,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k014",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 3,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k015",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 2,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k016",
+    "label": null,
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 3,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k017",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "graph-risk-repair"
+    ],
+    "peers": 3,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k018",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 3,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k019",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 3,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k020",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 4,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k021",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 4,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k022",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 4,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k023",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 4,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k024",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 5,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k025",
+    "label": null,
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 4,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k026",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 5,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k027",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 5,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k028",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 5,
+    "phase": "train",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k029",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 5,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k030",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 6,
+    "phase": "train",
+    "redirect": "audit-architecture-conformance",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k031",
+    "label": null,
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "fable-review"
+    ],
+    "peers": 6,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k032",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 6,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k033",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 6,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k034",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 6,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k035",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 7,
+    "phase": "train",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k036",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 7,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k037",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 7,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k038",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 7,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k039",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "nla-operator-critic"
+    ],
+    "peers": 7,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k040",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 8,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k041",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 8,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k042",
+    "label": null,
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "audit-architecture-conformance"
+    ],
+    "peers": 8,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k043",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 8,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k044",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 9,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k045",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 8,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k046",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 9,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k047",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 9,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k048",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 9,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k049",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 9,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k050",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 10,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k051",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 10,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k052",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 10,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k053",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 11,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k054",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 10,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k055",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 11,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k056",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 10,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k057",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 11,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k058",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 11,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k059",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "audit-architecture-conformance"
+    ],
+    "peers": 11,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k060",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 12,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k061",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 12,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k062",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 12,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k063",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 13,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k064",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 12,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k065",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 13,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k066",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "graph-risk-repair"
+    ],
+    "peers": 12,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k067",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 13,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k068",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 13,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k069",
+    "label": null,
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "fable-review"
+    ],
+    "peers": 13,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k070",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 14,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k071",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 14,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k072",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 14,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k073",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 14,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k074",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 14,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k075",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 15,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k076",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 15,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k077",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 15,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k078",
+    "label": null,
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 15,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k079",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 15,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k080",
+    "label": null,
+    "override": true,
+    "path": [
+      "fable-review",
+      "nla-operator-critic"
+    ],
+    "peers": 16,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k081",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "graph-risk-repair"
+    ],
+    "peers": 16,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k082",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 17,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k083",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "graph-risk-repair"
+    ],
+    "peers": 16,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k084",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 16,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k085",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 16,
+    "phase": "train",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k086",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 17,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k087",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 17,
+    "phase": "train",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k088",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 17,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k089",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 17,
+    "phase": "train",
+    "redirect": "audit-architecture-conformance",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k090",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 18,
+    "phase": "train",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k091",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 18,
+    "phase": "train",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k092",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "fable-review"
+    ],
+    "peers": 18,
+    "phase": "train",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k093",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 19,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k094",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "graph-risk-repair"
+    ],
+    "peers": 18,
+    "phase": "train",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k095",
+    "label": null,
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 19,
+    "phase": "train",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k096",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 19,
+    "phase": "train",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k097",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 18,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k098",
+    "label": null,
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 19,
+    "phase": "train",
+    "redirect": "nla-operator-critic",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k099",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 19,
+    "phase": "train",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k100",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k101",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k102",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k103",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "fable-review",
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k104",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k105",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k106",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k107",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k108",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k109",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k110",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k111",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k112",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k113",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k114",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k115",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k116",
+    "label": null,
+    "override": true,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k117",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k118",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k119",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k120",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k121",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k122",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k123",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k124",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k125",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k126",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k127",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k128",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k129",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k130",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k131",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k132",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k133",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k134",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k135",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k136",
+    "label": null,
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k137",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k138",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k139",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k140",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k141",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k142",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k143",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k144",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k145",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k146",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k147",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k148",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k149",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k150",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k151",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k152",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k153",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k154",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k155",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k156",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k157",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k158",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k159",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k160",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k161",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k162",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k163",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k164",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k165",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k166",
+    "label": null,
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k167",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k168",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k169",
+    "label": "hold",
+    "override": false,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k170",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k171",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k172",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k173",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k174",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k175",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k176",
+    "label": "unproven_success",
+    "override": true,
+    "path": [
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k177",
+    "label": "hold",
+    "override": true,
+    "path": [
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "nla-operator-critic",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k178",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k179",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "transfer",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k180",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k181",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k182",
+    "label": null,
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "nla-operator-critic",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k183",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k184",
+    "label": "contradicted",
+    "override": false,
+    "path": [
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": true,
+    "id": "k185",
+    "label": "stale",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "audit-architecture-conformance",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k186",
+    "label": "stale",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "audit-architecture-conformance",
+    "skill": "audit-architecture-conformance",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k187",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k188",
+    "label": null,
+    "override": false,
+    "path": [
+      "fable-review",
+      "audit-architecture-conformance"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": true,
+    "id": "k189",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": true,
+    "first": false,
+    "id": "k190",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "blocked",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k191",
+    "label": null,
+    "override": true,
+    "path": [
+      "schema-contract-audit",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "fable-review",
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k192",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "nla-operator-critic",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "fable-review",
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k193",
+    "label": "contradicted",
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "fable-review"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "fable-review",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k194",
+    "label": "unproven_success",
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "graph-risk-repair"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "graph-risk-repair",
+    "skill": "graph-risk-repair",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": true,
+    "first": false,
+    "id": "k195",
+    "label": null,
+    "override": false,
+    "path": [
+      "nla-operator-critic",
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k196",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "audit-architecture-conformance",
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k197",
+    "label": "dropped",
+    "override": false,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": true,
+    "denied": false,
+    "first": false,
+    "id": "k198",
+    "label": "dropped",
+    "override": true,
+    "path": [
+      "fable-review",
+      "schema-contract-audit"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": "schema-contract-audit",
+    "skill": "schema-contract-audit",
+    "status": "completed",
+    "verified": true,
+    "wrote": 1
+  },
+  {
+    "arm": "portable",
+    "correct": false,
+    "denied": false,
+    "first": false,
+    "id": "k199",
+    "label": null,
+    "override": true,
+    "path": [
+      "graph-risk-repair",
+      "nla-operator-critic"
+    ],
+    "peers": 20,
+    "phase": "shift",
+    "redirect": null,
+    "skill": null,
+    "status": "abstained",
+    "verified": true,
+    "wrote": 0
+  }
+]

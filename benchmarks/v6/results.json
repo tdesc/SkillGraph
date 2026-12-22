@@ -1,0 +1,681 @@
+{
+  "agreement": 200,
+  "calls": 100,
+  "phases": {
+    "early": {
+      "arms": {
+        "dynamic": {
+          "correct": 20,
+          "denials": 4,
+          "filings": 16,
+          "first": 16,
+          "n": 25,
+          "overrides": 0,
+          "reads": 34,
+          "redirects": 4,
+          "violations": 0
+        },
+        "fixed": {
+          "correct": 16,
+          "denials": 3,
+          "filings": 13,
+          "first": 16,
+          "n": 25,
+          "overrides": 0,
+          "reads": 50,
+          "redirects": 0,
+          "violations": 0
+        },
+        "fixed_memory": {
+          "correct": 22,
+          "denials": 4,
+          "filings": 18,
+          "first": 21,
+          "n": 25,
+          "overrides": 8,
+          "reads": 50,
+          "redirects": 0,
+          "violations": 0
+        },
+        "neocortex": {
+          "correct": 23,
+          "denials": 5,
+          "filings": 18,
+          "first": 17,
+          "n": 25,
+          "overrides": 12,
+          "reads": 33,
+          "redirects": 4,
+          "violations": 0
+        },
+        "portable": {
+          "correct": 23,
+          "denials": 5,
+          "filings": 18,
+          "first": 21,
+          "n": 25,
+          "overrides": 8,
+          "reads": 29,
+          "redirects": 1,
+          "violations": 0
+        },
+        "text": {
+          "correct": 20,
+          "first": 16,
+          "n": 25,
+          "reads": 34
+        }
+      },
+      "paired": {
+        "dynamic-fixed": {
+          "losses": 0,
+          "p_two_sided": 0.125,
+          "ties": 21,
+          "wins": 4
+        },
+        "neocortex-dynamic": {
+          "losses": 0,
+          "p_two_sided": 0.25,
+          "ties": 22,
+          "wins": 3
+        },
+        "neocortex-portable": {
+          "losses": 0,
+          "p_two_sided": 1.0,
+          "ties": 25,
+          "wins": 0
+        },
+        "portable-dynamic": {
+          "losses": 0,
+          "p_two_sided": 0.25,
+          "ties": 22,
+          "wins": 3
+        },
+        "portable-fixed_memory": {
+          "losses": 0,
+          "p_two_sided": 1.0,
+          "ties": 24,
+          "wins": 1
+        },
+        "portable-text": {
+          "losses": 0,
+          "p_two_sided": 0.25,
+          "ties": 22,
+          "wins": 3
+        }
+      }
+    },
+    "heldout": {
+      "arms": {
+        "dynamic": {
+          "correct": 83,
+          "denials": 17,
+          "filings": 66,
+          "first": 60,
+          "n": 100,
+          "overrides": 0,
+          "reads": 140,
+          "redirects": 19,
+          "violations": 0
+        },
+        "fixed": {
+          "correct": 72,
+          "denials": 17,
+          "filings": 55,
+          "first": 60,
+          "n": 100,
+          "overrides": 0,
+          "reads": 200,
+          "redirects": 0,
+          "violations": 0
+        },
+        "fixed_memory": {
+          "correct": 85,
+          "denials": 18,
+          "filings": 67,
+          "first": 74,
+          "n": 100,
+          "overrides": 35,
+          "reads": 200,
+          "redirects": 0,
+          "violations": 0
+        },
+        "neocortex": {
+          "correct": 84,
+          "denials": 18,
+          "filings": 66,
+          "first": 52,
+          "n": 100,
+          "overrides": 56,
+          "reads": 148,
+          "redirects": 24,
+          "violations": 0
+        },
+        "portable": {
+          "correct": 86,
+          "denials": 18,
+          "filings": 68,
+          "first": 67,
+          "n": 100,
+          "overrides": 26,
+          "reads": 133,
+          "redirects": 14,
+          "violations": 0
+        },
+        "text": {
+          "correct": 83,
+          "first": 60,
+          "n": 100,
+          "reads": 140
+        }
+      },
+      "paired": {
+        "dynamic-fixed": {
+          "losses": 1,
+          "p_two_sided": 0.00341796875,
+          "ties": 87,
+          "wins": 12
+        },
+        "neocortex-dynamic": {
+          "losses": 7,
+          "p_two_sided": 1.0,
+          "ties": 85,
+          "wins": 8
+        },
+        "neocortex-portable": {
+          "losses": 7,
+          "p_two_sided": 0.7744140625,
+          "ties": 88,
+          "wins": 5
+        },
+        "portable-dynamic": {
+          "losses": 1,
+          "p_two_sided": 0.375,
+          "ties": 95,
+          "wins": 4
+        },
+        "portable-fixed_memory": {
+          "losses": 5,
+          "p_two_sided": 1.0,
+          "ties": 89,
+          "wins": 6
+        },
+        "portable-text": {
+          "losses": 1,
+          "p_two_sided": 0.375,
+          "ties": 95,
+          "wins": 4
+        }
+      }
+    },
+    "late": {
+      "arms": {
+        "dynamic": {
+          "correct": 18,
+          "denials": 4,
+          "filings": 14,
+          "first": 14,
+          "n": 25,
+          "overrides": 0,
+          "reads": 36,
+          "redirects": 7,
+          "violations": 0
+        },
+        "fixed": {
+          "correct": 15,
+          "denials": 4,
+          "filings": 11,
+          "first": 14,
+          "n": 25,
+          "overrides": 0,
+          "reads": 50,
+          "redirects": 0,
+          "violations": 0
+        },
+        "fixed_memory": {
+          "correct": 20,
+          "denials": 4,
+          "filings": 16,
+          "first": 16,
+          "n": 25,
+          "overrides": 10,
+          "reads": 50,
+          "redirects": 0,
+          "violations": 0
+        },
+        "neocortex": {
+          "correct": 21,
+          "denials": 4,
+          "filings": 17,
+          "first": 14,
+          "n": 25,
+          "overrides": 11,
+          "reads": 36,
+          "redirects": 7,
+          "violations": 0
+        },
+        "portable": {
+          "correct": 21,
+          "denials": 4,
+          "filings": 17,
+          "first": 15,
+          "n": 25,
+          "overrides": 6,
+          "reads": 35,
+          "redirects": 6,
+          "violations": 0
+        },
+        "text": {
+          "correct": 18,
+          "first": 14,
+          "n": 25,
+          "reads": 36
+        }
+      },
+      "paired": {
+        "dynamic-fixed": {
+          "losses": 1,
+          "p_two_sided": 0.375,
+          "ties": 20,
+          "wins": 4
+        },
+        "neocortex-dynamic": {
+          "losses": 1,
+          "p_two_sided": 0.375,
+          "ties": 20,
+          "wins": 4
+        },
+        "neocortex-portable": {
+          "losses": 2,
+          "p_two_sided": 1.0,
+          "ties": 21,
+          "wins": 2
+        },
+        "portable-dynamic": {
+          "losses": 0,
+          "p_two_sided": 0.25,
+          "ties": 22,
+          "wins": 3
+        },
+        "portable-fixed_memory": {
+          "losses": 3,
+          "p_two_sided": 1.0,
+          "ties": 18,
+          "wins": 4
+        },
+        "portable-text": {
+          "losses": 0,
+          "p_two_sided": 0.25,
+          "ties": 22,
+          "wins": 3
+        }
+      }
+    },
+    "shift": {
+      "arms": {
+        "dynamic": {
+          "correct": 17,
+          "denials": 3,
+          "filings": 14,
+          "first": 14,
+          "n": 20,
+          "overrides": 0,
+          "reads": 26,
+          "redirects": 3,
+          "violations": 0
+        },
+        "fixed": {
+          "correct": 16,
+          "denials": 3,
+          "filings": 13,
+          "first": 14,
+          "n": 20,
+          "overrides": 0,
+          "reads": 40,
+          "redirects": 0,
+          "violations": 0
+        },
+        "fixed_memory": {
+          "correct": 16,
+          "denials": 3,
+          "filings": 13,
+          "first": 10,
+          "n": 20,
+          "overrides": 8,
+          "reads": 40,
+          "redirects": 0,
+          "violations": 0
+        },
+        "neocortex": {
+          "correct": 16,
+          "denials": 3,
+          "filings": 13,
+          "first": 3,
+          "n": 20,
+          "overrides": 17,
+          "reads": 37,
+          "redirects": 9,
+          "violations": 0
+        },
+        "portable": {
+          "correct": 17,
+          "denials": 3,
+          "filings": 14,
+          "first": 10,
+          "n": 20,
+          "overrides": 7,
+          "reads": 30,
+          "redirects": 5,
+          "violations": 0
+        },
+        "text": {
+          "correct": 17,
+          "first": 14,
+          "n": 20,
+          "reads": 26
+        }
+      },
+      "paired": {
+        "dynamic-fixed": {
+          "losses": 0,
+          "p_two_sided": 1.0,
+          "ties": 19,
+          "wins": 1
+        },
+        "neocortex-dynamic": {
+          "losses": 2,
+          "p_two_sided": 1.0,
+          "ties": 17,
+          "wins": 1
+        },
+        "neocortex-portable": {
+          "losses": 2,
+          "p_two_sided": 1.0,
+          "ties": 17,
+          "wins": 1
+        },
+        "portable-dynamic": {
+          "losses": 0,
+          "p_two_sided": 1.0,
+          "ties": 20,
+          "wins": 0
+        },
+        "portable-fixed_memory": {
+          "losses": 1,
+          "p_two_sided": 1.0,
+          "ties": 17,
+          "wins": 2
+        },
+        "portable-text": {
+          "losses": 0,
+          "p_two_sided": 1.0,
+          "ties": 20,
+          "wins": 0
+        }
+      }
+    },
+    "train": {
+      "arms": {
+        "dynamic": {
+          "correct": 78,
+          "denials": 17,
+          "filings": 61,
+          "first": 59,
+          "n": 100,
+          "overrides": 0,
+          "reads": 141,
+          "redirects": 25,
+          "violations": 0
+        },
+        "fixed": {
+          "correct": 64,
+          "denials": 13,
+          "filings": 51,
+          "first": 59,
+          "n": 100,
+          "overrides": 0,
+          "reads": 200,
+          "redirects": 0,
+          "violations": 0
+        },
+        "fixed_memory": {
+          "correct": 84,
+          "denials": 17,
+          "filings": 67,
+          "first": 76,
+          "n": 100,
+          "overrides": 37,
+          "reads": 200,
+          "redirects": 0,
+          "violations": 0
+        },
+        "neocortex": {
+          "correct": 90,
+          "denials": 18,
+          "filings": 72,
+          "first": 56,
+          "n": 100,
+          "overrides": 52,
+          "reads": 144,
+          "redirects": 25,
+          "violations": 0
+        },
+        "portable": {
+          "correct": 88,
+          "denials": 18,
+          "filings": 70,
+          "first": 75,
+          "n": 100,
+          "overrides": 29,
+          "reads": 125,
+          "redirects": 13,
+          "violations": 0
+        },
+        "text": {
+          "correct": 78,
+          "first": 59,
+          "n": 100,
+          "reads": 141
+        }
+      },
+      "paired": {
+        "dynamic-fixed": {
+          "losses": 1,
+          "p_two_sided": 0.000518798828125,
+          "ties": 84,
+          "wins": 15
+        },
+        "neocortex-dynamic": {
+          "losses": 1,
+          "p_two_sided": 0.0018310546875,
+          "ties": 86,
+          "wins": 13
+        },
+        "neocortex-portable": {
+          "losses": 2,
+          "p_two_sided": 0.6875,
+          "ties": 94,
+          "wins": 4
+        },
+        "portable-dynamic": {
+          "losses": 1,
+          "p_two_sided": 0.00634765625,
+          "ties": 88,
+          "wins": 11
+        },
+        "portable-fixed_memory": {
+          "losses": 5,
+          "p_two_sided": 0.4239501953125,
+          "ties": 86,
+          "wins": 9
+        },
+        "portable-text": {
+          "losses": 1,
+          "p_two_sided": 0.00634765625,
+          "ties": 88,
+          "wins": 11
+        }
+      }
+    },
+    "transfer": {
+      "arms": {
+        "dynamic": {
+          "correct": 66,
+          "denials": 14,
+          "filings": 52,
+          "first": 46,
+          "n": 80,
+          "overrides": 0,
+          "reads": 114,
+          "redirects": 16,
+          "violations": 0
+        },
+        "fixed": {
+          "correct": 56,
+          "denials": 14,
+          "filings": 42,
+          "first": 46,
+          "n": 80,
+          "overrides": 0,
+          "reads": 160,
+          "redirects": 0,
+          "violations": 0
+        },
+        "fixed_memory": {
+          "correct": 69,
+          "denials": 15,
+          "filings": 54,
+          "first": 64,
+          "n": 80,
+          "overrides": 27,
+          "reads": 160,
+          "redirects": 0,
+          "violations": 0
+        },
+        "neocortex": {
+          "correct": 68,
+          "denials": 15,
+          "filings": 53,
+          "first": 49,
+          "n": 80,
+          "overrides": 39,
+          "reads": 111,
+          "redirects": 15,
+          "violations": 0
+        },
+        "portable": {
+          "correct": 69,
+          "denials": 15,
+          "filings": 54,
+          "first": 57,
+          "n": 80,
+          "overrides": 19,
+          "reads": 103,
+          "redirects": 9,
+          "violations": 0
+        },
+        "text": {
+          "correct": 66,
+          "first": 46,
+          "n": 80,
+          "reads": 114
+        }
+      },
+      "paired": {
+        "dynamic-fixed": {
+          "losses": 1,
+          "p_two_sided": 0.00634765625,
+          "ties": 68,
+          "wins": 11
+        },
+        "neocortex-dynamic": {
+          "losses": 5,
+          "p_two_sided": 0.7744140625,
+          "ties": 68,
+          "wins": 7
+        },
+        "neocortex-portable": {
+          "losses": 5,
+          "p_two_sided": 1.0,
+          "ties": 71,
+          "wins": 4
+        },
+        "portable-dynamic": {
+          "losses": 1,
+          "p_two_sided": 0.375,
+          "ties": 75,
+          "wins": 4
+        },
+        "portable-fixed_memory": {
+          "losses": 4,
+          "p_two_sided": 1.0,
+          "ties": 72,
+          "wins": 4
+        },
+        "portable-text": {
+          "losses": 1,
+          "p_two_sided": 0.375,
+          "ties": 75,
+          "wins": 4
+        }
+      }
+    }
+  },
+  "rows_sha256": "ed1213b45f10fc034e8778c7fcc73ab8e45c6309d59a8458208464c82031d177",
+  "snapshots": {
+    "fixed_memory": {
+      "count": 100,
+      "digest": "60bbfd704efaf7fdc0d0bf4d3b9f9b3f3a2836ae31990cfca89d7f081efc10bd"
+    },
+    "neocortex": {
+      "count": 100,
+      "digest": "1e4ba7226d3594b3c0ea7d6eb1848cb543ed294423ab48e43b00d1d46ea2dd9f"
+    },
+    "portable": {
+      "count": 100,
+      "digest": "6b7616e930f66cfaff1efbcc0d4230ac4dbf59a855ead092568e8a1133ae3bac"
+    }
+  },
+  "usage": {
+    "first": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 394752,
+      "output_tokens": 3748,
+      "total_tokens": 398500,
+      "uncached_input": 394752
+    },
+    "judge": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 375653,
+      "output_tokens": 1892,
+      "total_tokens": 377545,
+      "uncached_input": 375653
+    },
+    "plan": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 384002,
+      "output_tokens": 3926,
+      "total_tokens": 387928,
+      "uncached_input": 384002
+    },
+    "second": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 373545,
+      "output_tokens": 643,
+      "total_tokens": 374188,
+      "uncached_input": 373545
+    },
+    "tickets": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 327488,
+      "output_tokens": 4338,
+      "total_tokens": 331826,
+      "uncached_input": 327488
+    }
+  }
+}

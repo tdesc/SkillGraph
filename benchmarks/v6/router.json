@@ -1,0 +1,1177 @@
+{
+  "actions_sha256": "59a2c22db5e563d6f6f278d5edcffc8f5daed5fd6ecff3c98bfa103bd1b71244",
+  "queries": {
+    "k002": {
+      "choice": "graph-risk-repair",
+      "peer": null,
+      "pool": 1,
+      "source": "stratified_memory_router:fallback"
+    },
+    "k003": {
+      "choice": "nla-operator-critic",
+      "peer": null,
+      "pool": 1,
+      "source": "stratified_memory_router:fallback"
+    },
+    "k006": {
+      "choice": "fable-review",
+      "peer": null,
+      "pool": 1,
+      "source": "stratified_memory_router:fallback"
+    },
+    "k007": {
+      "choice": "graph-risk-repair",
+      "peer": null,
+      "pool": 1,
+      "source": "stratified_memory_router:fallback"
+    },
+    "k009": {
+      "choice": "schema-contract-audit",
+      "peer": null,
+      "pool": 1,
+      "source": "stratified_memory_router:fallback"
+    },
+    "k010": {
+      "choice": "audit-architecture-conformance",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k011": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k012": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k013": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k014": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k015": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k016": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k017": {
+      "choice": "graph-risk-repair",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k018": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k019": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k020": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k021": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k022": {
+      "choice": "fable-review",
+      "peer": 1,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k023": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k024": {
+      "choice": "nla-operator-critic",
+      "peer": 1,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k025": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k026": {
+      "choice": "schema-contract-audit",
+      "peer": 1,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k027": {
+      "choice": "graph-risk-repair",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k028": {
+      "choice": "graph-risk-repair",
+      "peer": 0,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k029": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k030": {
+      "choice": "graph-risk-repair",
+      "peer": 0,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k031": {
+      "choice": "graph-risk-repair",
+      "peer": 2,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k032": {
+      "choice": "fable-review",
+      "peer": 1,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k033": {
+      "choice": "nla-operator-critic",
+      "peer": 2,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k034": {
+      "choice": "audit-architecture-conformance",
+      "peer": 2,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k035": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 1,
+      "source": "stratified_memory_router"
+    },
+    "k036": {
+      "choice": "graph-risk-repair",
+      "peer": 1,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k037": {
+      "choice": "nla-operator-critic",
+      "peer": 1,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k038": {
+      "choice": "fable-review",
+      "peer": 1,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k039": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k040": {
+      "choice": "audit-architecture-conformance",
+      "peer": 0,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k041": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k042": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k043": {
+      "choice": "nla-operator-critic",
+      "peer": 1,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k044": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k045": {
+      "choice": "schema-contract-audit",
+      "peer": 2,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k046": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k047": {
+      "choice": "nla-operator-critic",
+      "peer": 2,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k048": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k049": {
+      "choice": "graph-risk-repair",
+      "peer": 0,
+      "pool": 2,
+      "source": "stratified_memory_router"
+    },
+    "k050": {
+      "choice": "graph-risk-repair",
+      "peer": 1,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k051": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k052": {
+      "choice": "graph-risk-repair",
+      "peer": 2,
+      "pool": 3,
+      "source": "stratified_memory_router"
+    },
+    "k053": {
+      "choice": "fable-review",
+      "peer": 3,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k054": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k055": {
+      "choice": "audit-architecture-conformance",
+      "peer": 2,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k056": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k057": {
+      "choice": "nla-operator-critic",
+      "peer": 3,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k058": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k059": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k060": {
+      "choice": "nla-operator-critic",
+      "peer": 3,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k061": {
+      "choice": "fable-review",
+      "peer": 4,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k062": {
+      "choice": "graph-risk-repair",
+      "peer": 2,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k063": {
+      "choice": "fable-review",
+      "peer": 3,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k064": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k065": {
+      "choice": "fable-review",
+      "peer": 2,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k066": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k067": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k068": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k069": {
+      "choice": "nla-operator-critic",
+      "peer": 2,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k070": {
+      "choice": "nla-operator-critic",
+      "peer": 5,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k071": {
+      "choice": "fable-review",
+      "peer": 3,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k072": {
+      "choice": "schema-contract-audit",
+      "peer": 5,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k073": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k074": {
+      "choice": "graph-risk-repair",
+      "peer": 5,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k075": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k076": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k077": {
+      "choice": "graph-risk-repair",
+      "peer": 3,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k078": {
+      "choice": "nla-operator-critic",
+      "peer": 2,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k079": {
+      "choice": "schema-contract-audit",
+      "peer": 5,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k080": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 4,
+      "source": "stratified_memory_router"
+    },
+    "k081": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k082": {
+      "choice": "audit-architecture-conformance",
+      "peer": 0,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k083": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k084": {
+      "choice": "fable-review",
+      "peer": 4,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k085": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k086": {
+      "choice": "schema-contract-audit",
+      "peer": 5,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k087": {
+      "choice": "nla-operator-critic",
+      "peer": 5,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k088": {
+      "choice": "schema-contract-audit",
+      "peer": 3,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k089": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k090": {
+      "choice": "schema-contract-audit",
+      "peer": 2,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k091": {
+      "choice": "fable-review",
+      "peer": 3,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k092": {
+      "choice": "audit-architecture-conformance",
+      "peer": 0,
+      "pool": 5,
+      "source": "stratified_memory_router"
+    },
+    "k093": {
+      "choice": "audit-architecture-conformance",
+      "peer": 0,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k094": {
+      "choice": "nla-operator-critic",
+      "peer": 3,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k095": {
+      "choice": "nla-operator-critic",
+      "peer": 1,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k096": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k097": {
+      "choice": "schema-contract-audit",
+      "peer": 2,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k098": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k099": {
+      "choice": "graph-risk-repair",
+      "peer": 2,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k100": {
+      "choice": "nla-operator-critic",
+      "peer": 6,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k101": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k102": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k103": {
+      "choice": "fable-review",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k104": {
+      "choice": "schema-contract-audit",
+      "peer": 8,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k105": {
+      "choice": "graph-risk-repair",
+      "peer": 7,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k106": {
+      "choice": "audit-architecture-conformance",
+      "peer": 0,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k107": {
+      "choice": "nla-operator-critic",
+      "peer": 7,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k108": {
+      "choice": "schema-contract-audit",
+      "peer": 1,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k109": {
+      "choice": "graph-risk-repair",
+      "peer": 4,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k110": {
+      "choice": "audit-architecture-conformance",
+      "peer": 8,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k111": {
+      "choice": "nla-operator-critic",
+      "peer": 6,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k112": {
+      "choice": "schema-contract-audit",
+      "peer": 8,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k113": {
+      "choice": "schema-contract-audit",
+      "peer": 6,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k114": {
+      "choice": "fable-review",
+      "peer": 8,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k115": {
+      "choice": "nla-operator-critic",
+      "peer": 5,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k116": {
+      "choice": "fable-review",
+      "peer": 7,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k117": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k118": {
+      "choice": "graph-risk-repair",
+      "peer": 4,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k119": {
+      "choice": "graph-risk-repair",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k120": {
+      "choice": "nla-operator-critic",
+      "peer": 3,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k121": {
+      "choice": "audit-architecture-conformance",
+      "peer": 8,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k122": {
+      "choice": "graph-risk-repair",
+      "peer": 5,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k123": {
+      "choice": "graph-risk-repair",
+      "peer": 7,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k124": {
+      "choice": "graph-risk-repair",
+      "peer": 5,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k125": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k126": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k127": {
+      "choice": "schema-contract-audit",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k128": {
+      "choice": "fable-review",
+      "peer": 4,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k129": {
+      "choice": "fable-review",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k130": {
+      "choice": "audit-architecture-conformance",
+      "peer": 8,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k131": {
+      "choice": "graph-risk-repair",
+      "peer": 4,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k132": {
+      "choice": "graph-risk-repair",
+      "peer": 1,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k133": {
+      "choice": "graph-risk-repair",
+      "peer": 2,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k134": {
+      "choice": "graph-risk-repair",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k135": {
+      "choice": "fable-review",
+      "peer": 8,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k136": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k137": {
+      "choice": "graph-risk-repair",
+      "peer": 7,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k138": {
+      "choice": "nla-operator-critic",
+      "peer": 7,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k139": {
+      "choice": "fable-review",
+      "peer": 2,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k140": {
+      "choice": "schema-contract-audit",
+      "peer": 0,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k141": {
+      "choice": "fable-review",
+      "peer": 2,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k142": {
+      "choice": "fable-review",
+      "peer": 6,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k143": {
+      "choice": "schema-contract-audit",
+      "peer": 5,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k144": {
+      "choice": "schema-contract-audit",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k145": {
+      "choice": "schema-contract-audit",
+      "peer": 5,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k146": {
+      "choice": "nla-operator-critic",
+      "peer": 6,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k147": {
+      "choice": "graph-risk-repair",
+      "peer": 5,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k148": {
+      "choice": "audit-architecture-conformance",
+      "peer": 8,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k149": {
+      "choice": "graph-risk-repair",
+      "peer": 7,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k150": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k151": {
+      "choice": "fable-review",
+      "peer": 4,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k152": {
+      "choice": "nla-operator-critic",
+      "peer": 7,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k153": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k154": {
+      "choice": "nla-operator-critic",
+      "peer": 6,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k155": {
+      "choice": "fable-review",
+      "peer": 6,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k156": {
+      "choice": "nla-operator-critic",
+      "peer": 3,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k157": {
+      "choice": "fable-review",
+      "peer": 6,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k158": {
+      "choice": "fable-review",
+      "peer": 8,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k159": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k160": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k161": {
+      "choice": "schema-contract-audit",
+      "peer": 8,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k162": {
+      "choice": "graph-risk-repair",
+      "peer": 5,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k163": {
+      "choice": "fable-review",
+      "peer": 4,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k164": {
+      "choice": "nla-operator-critic",
+      "peer": 6,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k165": {
+      "choice": "audit-architecture-conformance",
+      "peer": 2,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k166": {
+      "choice": "nla-operator-critic",
+      "peer": 5,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k167": {
+      "choice": "audit-architecture-conformance",
+      "peer": 1,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k168": {
+      "choice": "schema-contract-audit",
+      "peer": 3,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k169": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k170": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k171": {
+      "choice": "fable-review",
+      "peer": 6,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k172": {
+      "choice": "graph-risk-repair",
+      "peer": 5,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k173": {
+      "choice": "schema-contract-audit",
+      "peer": 8,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k174": {
+      "choice": "fable-review",
+      "peer": 2,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k175": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k176": {
+      "choice": "graph-risk-repair",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k177": {
+      "choice": "nla-operator-critic",
+      "peer": 0,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k178": {
+      "choice": "graph-risk-repair",
+      "peer": 4,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k179": {
+      "choice": "audit-architecture-conformance",
+      "peer": 8,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k180": {
+      "choice": "fable-review",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k181": {
+      "choice": "schema-contract-audit",
+      "peer": 5,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k182": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k183": {
+      "choice": "graph-risk-repair",
+      "peer": 5,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    },
+    "k184": {
+      "choice": "fable-review",
+      "peer": 7,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k185": {
+      "choice": "audit-architecture-conformance",
+      "peer": 8,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k186": {
+      "choice": "schema-contract-audit",
+      "peer": 2,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k187": {
+      "choice": "schema-contract-audit",
+      "peer": 3,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k188": {
+      "choice": "fable-review",
+      "peer": 3,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k189": {
+      "choice": "schema-contract-audit",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k190": {
+      "choice": "schema-contract-audit",
+      "peer": 4,
+      "pool": 8,
+      "source": "stratified_memory_router"
+    },
+    "k191": {
+      "choice": "schema-contract-audit",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k192": {
+      "choice": "nla-operator-critic",
+      "peer": 6,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k193": {
+      "choice": "audit-architecture-conformance",
+      "peer": 4,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k194": {
+      "choice": "fable-review",
+      "peer": 9,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k195": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 10,
+      "source": "stratified_memory_router"
+    },
+    "k196": {
+      "choice": "audit-architecture-conformance",
+      "peer": 8,
+      "pool": 11,
+      "source": "stratified_memory_router"
+    },
+    "k197": {
+      "choice": "fable-review",
+      "peer": 0,
+      "pool": 6,
+      "source": "stratified_memory_router"
+    },
+    "k198": {
+      "choice": "audit-architecture-conformance",
+      "peer": 0,
+      "pool": 9,
+      "source": "stratified_memory_router"
+    },
+    "k199": {
+      "choice": "nla-operator-critic",
+      "peer": 4,
+      "pool": 7,
+      "source": "stratified_memory_router"
+    }
+  },
+  "snapshot": "1e4ba7226d3594b3c0ea7d6eb1848cb543ed294423ab48e43b00d1d46ea2dd9f",
+  "source_sha256": "0c9ae28d4e1ec3bf109b246cb5d9b63dd6873bf5e2dba3650c6ee00db7e8fced"
+}

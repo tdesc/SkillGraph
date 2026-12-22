@@ -49,6 +49,29 @@ def check(p):
 
 
 def execute(args):
+    if args.cmd == "v6":
+        from . import v6, local_planner
+
+        data = load_yaml(read(args.mission))
+        memory = (
+            v6.Memory.model_validate_json(args.memory.read_bytes())
+            if args.memory
+            else v6.Memory()
+        )
+        result = v6.execute(
+            data["mission"],
+            (lambda _: data["proposal"])
+            if "proposal" in data
+            else local_planner.propose,
+            lambda name: data["observations"][name],
+            memory=memory,
+            learn=args.learn_to is not None,
+        )
+        if args.learn_to and result["status"] != "blocked":
+            with args.learn_to.open("x", encoding="utf-8") as file:
+                file.write(memory.model_dump_json(indent=2) + "\n")
+        return result
+
     if args.cmd == "v5":
         from . import v5
 
@@ -157,6 +180,14 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="cmd", required=True)
     compose_cli.register(sub)
     p = sub.add_parser(
+        "v6", help="Synthesize read-only probes with optional local feedback"
+    )
+    p.add_argument("mission", type=Path)
+    p.add_argument("--memory", type=Path, help="Load a trusted prior JSON snapshot")
+    p.add_argument(
+        "--learn-to", type=Path, help="Write the next snapshot to a new file"
+    )
+    p = sub.add_parser(
         "v5", help="Run mandatory checks only. Effects require an explicit Python host."
     )
     p.add_argument("contract", type=Path)
@@ -223,6 +254,7 @@ def main(argv=None):
             result.get("passed") is False
             or result.get("status", "ok")
             in {
+                "abstained",
                 "limit",
                 "blocked",
                 "unknown",
