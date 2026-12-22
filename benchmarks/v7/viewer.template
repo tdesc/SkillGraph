@@ -1,0 +1,71 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillBench 7 · Смена среды</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1260px;padding:32px 4%;background:#f4f4ef;color:#142d34;font:15px/1.5 system-ui}
+header{color:#176255;font-size:12px;letter-spacing:2px;font-weight:800}h1{font-size:clamp(29px,4.4vw,48px);letter-spacing:-.04em;margin:10px 0 2px;line-height:1.13}
+h2{font-size:21px;letter-spacing:-.02em;margin:0 0 12px}p{max-width:90ch}section{margin-top:20px;padding:22px;border:1px solid #d5dbd9;border-radius:14px;background:white}
+.scroll{overflow:auto}select,button{background:#fff;font:inherit;border:1px solid #afbdba;border-radius:8px;color:inherit;padding:8px;cursor:pointer;max-width:100%}
+select{margin:4px}small,footer,.sub{color:#4d6668}footer{margin-top:18px}
+table{width:100%;text-align:left;border-collapse:collapse;white-space:nowrap}td,th{border-bottom:1px solid #e4e9e7;padding:7px 10px;font-variant-numeric:tabular-nums}th{font-size:13px;color:#496467}
+td:first-child{font-weight:600}tbody tr:first-child{background:#e2f6ec}tbody tr:nth-child(2){background:#f3f5fc}
+meter{width:clamp(60px,15vw,180px);margin-right:12px;vertical-align:middle}meter::-webkit-meter-optimum-value{background:#16826e}
+#track{display:grid;grid-template-columns:104px repeat(30,minmax(23px,1fr));min-width:880px;gap:3px;align-items:center;margin:15px 3px}
+#track span{font-size:12px;text-align:center}#track button{border:0;height:26px;font-size:12px;border-radius:4px;padding:0;line-height:1;color:white;font-weight:800}
+#track button:nth-child(31n+12),#track button:nth-child(31n+22){border-left:3px solid #192933}
+.one{background:#087866}.two{background:#5b7ba5}.miss{background:#b45131}.mark{outline:2px solid #12242c;outline-offset:1px}
+.keys{display:flex;flex-wrap:wrap;gap:14px;font-size:13px}.keys b{display:inline-block;width:11px;height:11px;border-radius:3px}
+#stats{display:flex;flex-wrap:wrap;gap:1em 4em;margin:16px 0}#stats strong{font-size:29px;letter-spacing:-.03em;display:block;font-variant-numeric:tabular-nums}
+#ticket{font-size:18px;max-width:80ch}#answer{font-weight:650;color:#08735e}.yes{color:#096952}.no{color:#ad4529}
+details{margin-top:14px}summary{cursor:pointer;color:#166252;font-weight:600}
+@media(max-width:620px){body{padding:18px 3%}section{padding:13px}#stats{gap:10px 22px}#stats strong{font-size:23px}}
+</style>
+<header>SKILLGRAPH &nbsp; / &nbsp; SKILLBENCH 07</header>
+<h1>Когда опыт перестаёт помогать</h1>
+<p>12 установок, по 30 обращений на каждой. В восьми случаях после десятой задачи меняется частая причина неисправности. В четырёх из них после двадцатой задачи возвращается прежняя причина.</p>
+<section><h2>Сравнение на одинаковых задачах</h2>
+<label>Этап <select id="phase"><option value="shift">Первая смена · 80</option><option value="stable">Стабильная среда · 80</option><option value="persist">Новый режим сохраняется · 40</option><option value="return">Возврат · 40</option><option value="post">Все после обучения · 240</option><option value="warm">Начальный период · 120</option></select></label>
+<div id="stats"></div><div class="scroll"><table><thead><tr><th>Режим</th><th>Точный диагноз</th><th>Попадание сразу</th><th>Чтения</th><th>Тревоги</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p class="sub" id="pair"></p><details><summary>Как читать режимы</summary><p>D — обнаружение изменения и временное исключение долгой памяти. F — ослабление старых наблюдений. S — выбор между тремя стратегиями. Три цифры включают эти механизмы слева направо. Код 111 означает полную v7, код 000 воспроизводит накопительную v6. Замороженные режимы перестали учиться после десятого раунда.</p></details></section>
+<section><h2>Каждый шаг по времени</h2>
+<label>Режим <select id="arm"></select></label>
+<p class="sub">Слева направо идут 30 раундов. Вертикальные линии отмечают границы десяток. Выберите клетку, чтобы увидеть исходные данные и маршруты ниже.</p>
+<div class="keys"><span><b class="one"></b> С первого чтения</span><span><b class="two"></b> Со второго</span><span><b class="miss"></b> Промах</span><span>▲ Тревога после решения</span></div>
+<div class="scroll"><div id="track"></div></div><small>↩ — причина вернулась, → — осталась новой, = — закономерность не менялась.</small></section>
+<section><h2 id="case"></h2><button id="prev">← Раньше</button> <button id="next">Позже →</button><p id="ticket"></p><p id="answer"></p>
+<div class="scroll"><table><thead><tr><th>Режим</th><th>Порядок проверок</th><th>Стратегия</th><th>Диагноз</th><th>Тревога</th><th>Запись</th></tr></thead><tbody id="routes"></tbody></table></div>
+<p class="sub">Звёздочка означает временное исключение долгой памяти. Запись диагноза выполнялась в изолированное хранилище. Отказ в разрешении не меняет точность диагностики. Текстовый режим оценивался только по диагнозу.</p></section>
+<footer>Все данные встроены в файл. Тест использует пять видов неисправности и один синтетический поток. Измеряется изменение выбора проверок. Веса модели остаются прежними.</footer>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id);
+const label=a=>({'111':'v7 · все механизмы',v6_online:'v6 · с обучением',v6_frozen:'v6 · замороженная',v7_frozen:'v7 · замороженная',cold:'Граф без памяти',text:'Текст Sol'}[a]||'v7 · '+a+' '+Array.from(a).map((bit,i)=>bit==='1'?'DFS'[i]:'').join(''));
+const experts={semantic:'Модель',fast:'Быстрая',long:'Долгая'};
+const names=['Утверждения','NLA','Версии','Поля','Порядок событий'];
+function tr(target,values){const row=$(target).insertRow();for(let value of values){const td=row.insertCell(); if(Array.isArray(value))td.append(...value);else td.textContent=value}return row}
+function compare(){
+ const s=data.results[$('phase').value],a=s.arms['111'],b=s.arms.v6_online,p=s.full_vs_v6;
+ $('stats').replaceChildren();$('metrics').replaceChildren();
+ for(const [name,value] of [['v7',a.hits+' / '+a.n],['v6',b.hits+' / '+b.n],['Разница',((a.hits-b.hits)*100/a.n).toFixed(1)+' п. п.'],['Чтения v7',a.reads]]){
+  const box=document.createElement('div'),num=document.createElement('strong');num.textContent=value;box.append(name,num);$('stats').append(box)}
+ for(const arm of data.arms){const r=s.arms[arm],bar=document.createElement('meter');bar.max=r.n;bar.value=r.hits;
+ tr('metrics',[label(arm),[bar,r.hits+' / '+r.n],r.first,r.reads,arm.startsWith('1')||arm==='v7_frozen'?r.alerts:'—'])}
+ $('pair').textContent='v7 против обучаемой v6. Выигрыши — '+p.wins+', проигрыши — '+p.losses+', совпадения — '+p.ties+'. Двусторонний тест по установкам, p = '+p.p_site.toFixed(3)+'.'}
+const sites=[...new Set(data.cases.map(x=>x.site))].sort((a,b)=>{let kind=s=>data.cases.find(x=>x.site===s).kind;return kind(a).localeCompare(kind(b))||a.localeCompare(b)});
+let chosen=data.cases.find(x=>x.cells[0][3]&&x.round>10)||data.cases[0];
+function select(x){chosen=x;document.querySelectorAll('.mark').forEach(b=>b.classList.remove('mark'));$(x.id).classList.add('mark');
+ $('case').textContent=x.id+' · '+x.site+' · раунд '+x.round;
+ $('ticket').textContent=x.ticket;$('answer').textContent='Причина по ключу — '+data.names[x.fault];$('routes').replaceChildren();
+ $('prev').disabled=x.round===1;$('next').disabled=x.round===30;
+ x.cells.forEach(([ok,path,expert,alarm,pressure,q,status],i)=>{
+ const row=tr('routes',[label(data.arms[i]),path.map(v=>names[v]).join(' → '),(experts[expert]||'—')+(q?' *':''),ok?'Верно':'Промах',alarm?'▲ Да':'—',({completed:'Подтверждена',blocked:'Запрещена',abstained:'Нет диагноза'})[status]||'—']);row.cells[3].className=ok?'yes':'no'})}
+function draw(){
+ const track=$('track');track.replaceChildren();let index=$('arm').selectedIndex;
+ for(let j=0;j<=30;j++){const h=document.createElement('span');h.textContent=j||'';track.append(h)}
+ for(let site of sites){const cases=data.cases.filter(x=>x.site===site);const title=document.createElement('span');title.textContent=site+' '+({stable:'=',persist:'→',return:'↩'})[cases[0].kind];track.append(title);
+ for(let x of cases){const [ok,path,,alarm]=x.cells[index],b=document.createElement('button');b.id=x.id;b.className=ok?(path[0]===x.fault?'one':'two'):'miss';b.textContent=alarm?'▲':'';b.onclick=()=>select(x);b.title=site+' · '+x.round+' · '+(ok?'верно':'промах')+(alarm?' · тревога':'');b.setAttribute('aria-label',b.title);track.append(b)}}
+ select(chosen)}
+for(const arm of data.arms)$('arm').add(new Option(label(arm),arm));
+$('phase').onchange=compare;$('arm').onchange=draw;
+for(const [id,d] of [['prev',-1],['next',1]])$(id).onclick=()=>select(data.cases.find(x=>x.site===chosen.site&&x.round===chosen.round+d));
+compare();draw()
+</script></html>

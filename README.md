@@ -8,6 +8,15 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Respond to changing conditions with v7
+
+[Adaptive memory](V7.md) tracks contradictory evidence, discounts past observations and compares the planner with short and long histories. The first choice can be inspected in a fresh process without supplying any records. [Compare 13 modes on 360 new incidents](benchmarks/v7/README.md).
+
+```sh
+skillgraph v7 examples/v7/first.yaml --learn-to warehouse-v7.json
+skillgraph v7 examples/v7/unseen.yaml --memory warehouse-v7.json --choose-only
+```
+
 ## Learn which evidence to inspect with v6
 
 [Dynamic graphs](V6.md) choose a first check from a semantic ranking and optional local experience. Each observed result can end the search or redirect the next read. A separate v5 contract controls any action. [Compare eight modes on 100 training and 100 held-out incidents](benchmarks/v6/README.md).
