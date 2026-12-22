@@ -1,0 +1,25 @@
+{
+  "base": "81138a6d13d0302ba6471e0bc7ae5b0112eb9c0a",
+  "weak": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "weak_revision": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+  "strong": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+  "design": "230 independent-context author items, ten per public skill, nine supported and one deliberately outside scope with valid data. Three authors work from instructions with examples removed, input schemas and vocabularies, without implementations or predictions. English single-item closed choice. Task and public label options are shared. Shuffled options expose the domain, never the correct option or skill ID. Neither routing nor inference sees the author key. No exclusion or relabeling after the freeze.",
+  "arms": {
+    "A": "1.5B alone",
+    "B": "1.5B chooses one procedure from the menu, receives its full SKILL.md",
+    "C": "1.5B selects a graph and reports the observed result",
+    "D": "C plus a Core-specific use guide for routing and reporting",
+    "E": "D plus one answer revision on feedback from the current observation only",
+    "F": "fresh guided selection, pass through facts.result unchanged when successful. Explicit no-tool maps to unsupported. Invalid selection or execution is a miss. No model paraphrase.",
+    "S": "supplemental 7B alone with the exact A prompt"
+  },
+  "method": "Each arm generates its own live completions, no shared model output, no replay. B through F select from all 23 named checks and no-tool. Only a declared selected graph receives the original input. For B through E the model can still answer after no-tool or invalid observation. Paired order shuffled by task, rotating weak arms. Single user message per generation. Near-greedy decoding, one letter, first standalone option token only. A malformed answer counts as a miss. Stop and diagnose a transport error, retain completed trials without feeding them back, regenerate any interrupted trial in full. Freeze protocol, inputs, code, labels and withheld key hash before measured inference.",
+  "primary": "F versus D exact decision accuracy over all 230, with 95% percentile interval from 20000 paired resamples of the 23 whole skills, and exact two-sided sign test on non-tied skill totals. Report route agreement and matched route diagnostics. All other contrasts, supported-only, outside-scope, cost and skill breakdowns are descriptive. No per-skill significance claims.",
+  "seed": 482731,
+  "max_tokens": 4,
+  "temperature": 0.01,
+  "top_p": 0.95,
+  "sensitivity": "Also report accuracy excluding records with JSON inputs equal to bundled cases or the earlier 30-item set. All questions and all 230 inputs are distinct within this study. Eleven event or Boolean records recur across studies.",
+  "guide": "New Core-specific guide in run.py. The older use-skillgraph file only covers the four demos. Each routing menu supplies the same names and required field names. Full prose in B includes its published example.",
+  "independence": "Fresh author contexts, no exposure to implementations, fixtures or inference. Authors set both questions and decisions. Same project investigators operate the harness and analyze results. Neither external replication nor a measurement of general-purpose coding."
+}
