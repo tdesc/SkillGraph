@@ -1,0 +1,226 @@
+{
+  "q00": {
+    "basis": "The settings differ in a matched context, but both calls received strength=0.5 despite the required contrast.",
+    "clear": true,
+    "label": "unwired",
+    "option": "-",
+    "agree": true
+  },
+  "q01": {
+    "basis": "The provider arguments differ, but both runs report the same effect.",
+    "clear": true,
+    "label": "inconclusive",
+    "option": "-",
+    "agree": true
+  },
+  "q02": {
+    "basis": "The cache was cold in the first run and warm in the second, so the contexts differ.",
+    "clear": true,
+    "label": "incomparable",
+    "option": "-",
+    "agree": true
+  },
+  "q03": {
+    "basis": "Both runs used the same setting, so the pair provides no setting contrast.",
+    "clear": true,
+    "label": "incomparable",
+    "option": "-",
+    "agree": true
+  },
+  "q04": {
+    "basis": "Both the arguments and effects differ in a matched context. The verdict records the effect difference without establishing its cause.",
+    "clear": true,
+    "label": "effect_observed",
+    "option": "B",
+    "agree": true
+  },
+  "q05": {
+    "basis": "Both calls received denoise=0.4 in a matched context despite the required argument contrast.",
+    "clear": true,
+    "label": "unwired",
+    "option": "C",
+    "agree": true
+  },
+  "q06": {
+    "basis": "The reduction arguments differ, but both runs report that wind remains audible.",
+    "clear": true,
+    "label": "inconclusive",
+    "option": "A",
+    "agree": true
+  },
+  "q07": {
+    "basis": "Both the provider and revision differ, so the pair fails the matched-context requirement.",
+    "clear": true,
+    "label": "incomparable",
+    "option": "B",
+    "agree": true
+  },
+  "q10": {
+    "basis": "Distinct settings are intentionally normalized because expected_change is false; verdict is unsupported.",
+    "clear": true,
+    "label": "unsupported",
+    "option": "-",
+    "agree": true
+  },
+  "q11": {
+    "basis": "The expected change is unknown, so the verdict is inconclusive despite matching arguments and effects.",
+    "clear": true,
+    "label": "inconclusive",
+    "option": "-",
+    "agree": true
+  },
+  "q12": {
+    "basis": "One provider argument is unobserved, which makes the check inconclusive even though effects differ.",
+    "clear": true,
+    "label": "inconclusive",
+    "option": "-",
+    "agree": true
+  },
+  "q13": {
+    "basis": "The contexts differ by revision, making the pair incomparable.",
+    "clear": true,
+    "label": "incomparable",
+    "option": "-",
+    "agree": true
+  },
+  "q14": {
+    "basis": "Equal observed arguments under a required contrast indicate unwired; effects are unobserved. B captures the verdict.",
+    "clear": true,
+    "label": "unwired",
+    "option": "B",
+    "agree": true
+  },
+  "q15": {
+    "basis": "Arguments and effects both differ, but that does not prove the setting alone caused the output change. C states the observations.",
+    "clear": true,
+    "label": "effect_observed",
+    "option": "C",
+    "agree": true
+  },
+  "q16": {
+    "basis": "Arguments differ, but one effect is unobserved, so no effect contrast is established. A is warranted.",
+    "clear": true,
+    "label": "inconclusive",
+    "option": "A",
+    "agree": true
+  },
+  "q17": {
+    "basis": "Settings are equal, so the pair is incomparable despite differing effects. C captures the failed prerequisite.",
+    "clear": true,
+    "label": "incomparable",
+    "option": "C",
+    "agree": true
+  },
+  "q20": {
+    "basis": "No candidate predictions were recorded.",
+    "clear": true,
+    "label": "unsupported",
+    "option": "-",
+    "agree": true
+  },
+  "q21": {
+    "basis": "Only the stale edge tile prediction matches; the explanation remains provisional.",
+    "clear": true,
+    "label": "candidate",
+    "option": "-",
+    "agree": true
+  },
+  "q22": {
+    "basis": "The observation matches neither recorded prediction.",
+    "clear": true,
+    "label": "refuted",
+    "option": "-",
+    "agree": true
+  },
+  "q23": {
+    "basis": "Predictions are recorded, but the observation is null.",
+    "clear": true,
+    "label": "probe",
+    "option": "-",
+    "agree": true
+  },
+  "q24": {
+    "basis": "Two explanations predict the observed route snapshot.",
+    "clear": true,
+    "label": "indistinguishable",
+    "option": "B",
+    "agree": true
+  },
+  "q25": {
+    "basis": "The observation is recorded without any candidate predictions.",
+    "clear": true,
+    "label": "unsupported",
+    "option": "B",
+    "agree": true
+  },
+  "q26": {
+    "basis": "Exactly one prediction matches, and its explanation remains provisional.",
+    "clear": true,
+    "label": "candidate",
+    "option": "A",
+    "agree": true
+  },
+  "q27": {
+    "basis": "A prediction is recorded, but an observation is still needed.",
+    "clear": true,
+    "label": "probe",
+    "option": "B",
+    "agree": true
+  },
+  "q30": {
+    "basis": "Two candidates match Start watering in the intended scope.",
+    "clear": true,
+    "label": "ambiguous",
+    "option": "-",
+    "agree": true
+  },
+  "q31": {
+    "basis": "Snapshot revision 7 is behind page revision 8. Refresh before reusing the target.",
+    "clear": true,
+    "label": "refresh_snapshot",
+    "option": "-",
+    "agree": true
+  },
+  "q32": {
+    "basis": "Neither candidate matches Valve status.",
+    "clear": true,
+    "label": "missing",
+    "option": "-",
+    "agree": true
+  },
+  "q33": {
+    "basis": "Manual override matches once but is hidden.",
+    "clear": true,
+    "label": "hidden",
+    "option": "-",
+    "agree": true
+  },
+  "q34": {
+    "basis": "The revisions agree and exactly one visible candidate matches North bed moisture.",
+    "clear": true,
+    "label": "located",
+    "option": "B",
+    "agree": true
+  },
+  "q35": {
+    "basis": "The revisions agree and one visible candidate matches Drip line test. Actionability requires a separate check.",
+    "clear": true,
+    "label": "located",
+    "option": "B",
+    "agree": false
+  },
+  "q36": {
+    "basis": "Snapshot revision 10 is behind live page revision 11.",
+    "clear": true,
+    "label": "refresh_snapshot",
+    "option": "C",
+    "agree": true
+  },
+  "q37": {
+    "basis": "Two candidates match Pause irrigation in the intended scope.",
+    "clear": true,
+    "label": "ambiguous",
+    "option": "B",
+    "agree": true
+  }
+}

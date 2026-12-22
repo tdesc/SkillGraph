@@ -14,7 +14,7 @@ description: "Distinguish competing causes of an ambiguous regression before edi
 
 Local check: core/hypothesis-driven-closed-loop
 
-Map each candidate to its predicted observation label for one probe. A unique match is still provisional. Null means the probe has not yielded a result.
+Map each candidate to its predicted observation label for one probe. With no predictions return `unsupported` even if the observation is null. Supply at least one prediction before probing. With predictions, a null observation means `probe`. A unique match is still provisional.
 
 Use the bundled name below with observed data as one JSON argument. When running this folder by path instead, add `--operation core/hypothesis-driven-closed-loop`. Never invent a missing observation.
 

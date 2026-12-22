@@ -14,7 +14,9 @@ description: "Check whether accepted settings actually change the intended provi
 
 Local check: core/silent-unwired
 
-Use normalized string observations from two invocations. Equal settings or different contexts are incomparable. Changed effects alone cannot establish the cause.
+Use normalized observations from two invocations. Equal settings or different contexts are `incomparable`. Set the pair’s `expected_change` to true when distinct effective arguments are required (the legacy default), false for intentional normalization (`unsupported`), or null when the contract is unknown (`inconclusive`).
+
+Use null for an unobserved `argument` or `effect`. Every string is treated as an actual observation. An unobserved argument makes the check `inconclusive`. Equal observed arguments under a required contrast indicate `unwired`. For distinct arguments, missing or equal effects are `inconclusive`. Changed effects alone cannot establish the cause.
 
 Use the bundled name below with observed data as one JSON argument. When running this folder by path instead, add `--operation core/silent-unwired`. Never invent a missing observation.
 

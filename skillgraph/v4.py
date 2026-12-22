@@ -70,11 +70,17 @@ def _descriptions():
 
 def menu(names=None):
     """Expose contracts, never graph decisions or bundled examples."""
-    return {
-        name: dict(description=_descriptions()[name], fields=list(schema.model_fields))
-        for name, (schema, _) in sorted(CHECKS.items())
-        if names is None or name in names
-    }
+    entries = {}
+    for name, (schema, _) in sorted(CHECKS.items()):
+        if names is not None and name not in names:
+            continue
+        fields = schema.model_fields
+        entry = dict(description=_descriptions()[name], fields=list(fields))
+        optional = [k for k, field in fields.items() if not field.is_required()]
+        if optional:
+            entry["optional"] = optional
+        entries[name] = entry
+    return entries
 
 
 def candidates(records):
@@ -83,7 +89,7 @@ def candidates(records):
     for key, data in records.items():
         matches = []
         for name, (schema, _) in sorted(CHECKS.items()):
-            if set(data) != set(schema.model_fields):
+            if not data.keys() <= schema.model_fields.keys():
                 continue
             try:
                 schema.model_validate(data)
@@ -160,9 +166,10 @@ def _node(step):
             except ValueError:
                 row.update(status="invalid_input")
             else:
+                label = child["facts"]["result"]
                 row.update(
-                    status=child["status"],
-                    result=child["facts"]["result"],
+                    status="unsupported" if label == "unsupported" else child["status"],
+                    result=label,
                     evidence=child["facts"]["evidence"],
                 )
         return {"results": {step.id: row}}
@@ -174,6 +181,7 @@ def _finish(plan, state):
     rows = state.get("results", {})
     claims = {}
     complete = 0
+    unsupported = False
     failed = False
     for s in plan.steps:
         row = rows[s.id]
@@ -181,16 +189,19 @@ def _finish(plan, state):
             complete += 1
             if s.claim:
                 claims.setdefault(s.claim, {})[s.id] = row["result"]
-        elif row["status"] != "skipped":
+        elif row["status"] == "unsupported":
+            unsupported = True
+        elif row["status"] not in ("skipped", "blocked"):
             failed = True
     conflicts = {k: v for k, v in claims.items() if len(set(v.values())) > 1}
+    unanswered = plan.unanswered or unsupported
     if conflicts:
         status = "conflict"
     elif not complete:
         status = "failed" if failed else "unsupported"
     else:
-        status = "partial" if failed or plan.unanswered else "ok"
-    return dict(status=status, conflicts=conflicts, unanswered=plan.unanswered)
+        status = "partial" if failed or unanswered else "ok"
+    return dict(status=status, conflicts=conflicts, unanswered=unanswered)
 
 
 def compile_plan(spec):

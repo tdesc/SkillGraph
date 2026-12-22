@@ -1,0 +1,60 @@
+{
+  "core": {
+    "gpt-6-luna": {
+      "arms": {
+        "T": {
+          "correct": 183,
+          "items": 230,
+          "total_tokens": 249294
+        },
+        "V": {
+          "correct": 212,
+          "items": 230,
+          "total_tokens": 191070
+        }
+      }
+    },
+    "gpt-6.1-terra": {
+      "arms": {
+        "T": {
+          "correct": 230,
+          "items": 230,
+          "total_tokens": 255547
+        },
+        "V": {
+          "correct": 228,
+          "items": 230,
+          "total_tokens": 197344
+        }
+      }
+    },
+    "gpt-6.3-astra": {
+      "arms": {
+        "T": {
+          "correct": 230,
+          "items": 230,
+          "total_tokens": 246918
+        },
+        "V": {
+          "correct": 229,
+          "items": 230,
+          "total_tokens": 188737
+        }
+      }
+    },
+    "gpt-6.2-sol": {
+      "arms": {
+        "T": {
+          "correct": 229,
+          "items": 230,
+          "total_tokens": 267575
+        },
+        "V": {
+          "correct": 226,
+          "items": 230,
+          "total_tokens": 209629
+        }
+      }
+    }
+  }
+}

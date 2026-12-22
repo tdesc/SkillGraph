@@ -1,0 +1,226 @@
+{
+  "q00": {
+    "label": "unwired",
+    "option": "-",
+    "rationale": "The settings differ in the same context, but the observed provider arguments are equal despite the required contrast.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q01": {
+    "label": "inconclusive",
+    "option": "-",
+    "rationale": "The matched runs have different arguments but the same observed effect.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q02": {
+    "label": "incomparable",
+    "option": "-",
+    "rationale": "The cache states differ, so the comparison contexts do not match.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q03": {
+    "label": "incomparable",
+    "option": "-",
+    "rationale": "The settings are equal, so the pair does not provide the required contrast.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q04": {
+    "label": "effect_observed",
+    "option": "B",
+    "rationale": "The contexts match, settings and arguments differ, and the observed effects differ; that observation alone does not establish cause.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q05": {
+    "label": "unwired",
+    "option": "C",
+    "rationale": "The matched runs use distinct settings but the same observed argument, contrary to the required contrast.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q06": {
+    "label": "inconclusive",
+    "option": "A",
+    "rationale": "The matched runs have distinct observed arguments but identical observed effects.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q07": {
+    "label": "incomparable",
+    "option": "B",
+    "rationale": "The provider and revision differ between the comparison contexts.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q10": {
+    "label": "unsupported",
+    "option": "-",
+    "rationale": "The contract permits both darkness settings to normalize to the same effective argument.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q11": {
+    "label": "inconclusive",
+    "option": "-",
+    "rationale": "The contract does not establish whether the two rotation settings require distinct arguments.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q12": {
+    "label": "inconclusive",
+    "option": "-",
+    "rationale": "The second provider argument was unobserved, so the changed print count cannot establish consumption.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q13": {
+    "label": "incomparable",
+    "option": "-",
+    "rationale": "The printer revision differs between runs, so the comparison contexts do not match.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q14": {
+    "label": "unwired",
+    "option": "B",
+    "rationale": "Both calls received the same speed argument despite a required contrast. Missing effects do not prevent this verdict.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q15": {
+    "label": "effect_observed",
+    "option": "C",
+    "rationale": "The matched runs have distinct effective offsets and distinct measured margins. The observations alone do not prove causation.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q16": {
+    "label": "inconclusive",
+    "option": "A",
+    "rationale": "The provider arguments differ, but the second cutting effect was unobserved.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q17": {
+    "label": "incomparable",
+    "option": "C",
+    "rationale": "Both runs use the same resolution setting, so the pair lacks a setting contrast even though the recorded effects differ.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q20": {
+    "label": "unsupported",
+    "option": "-",
+    "rationale": "The prediction map is empty, so the recorded observation cannot support a candidate.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q21": {
+    "label": "candidate",
+    "option": "-",
+    "rationale": "Only the stale edge tile hypothesis predicts the observed revision pair, so it remains provisional.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q22": {
+    "label": "refuted",
+    "option": "-",
+    "rationale": "The observed empty result matches neither prediction.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q23": {
+    "label": "probe",
+    "option": "-",
+    "rationale": "The record contains predictions and the observation is null.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q24": {
+    "label": "indistinguishable",
+    "option": "B",
+    "rationale": "Two hypotheses predict the observed stale route snapshot.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q25": {
+    "label": "unsupported",
+    "option": "B",
+    "rationale": "An empty predictions object yields unsupported even when the record contains a concrete observation.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q26": {
+    "label": "candidate",
+    "option": "A",
+    "rationale": "The observed revision pair matches only the renderer memoization hypothesis.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q27": {
+    "label": "probe",
+    "option": "B",
+    "rationale": "A falsifiable prediction is recorded, and the observation is null.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q30": {
+    "label": "ambiguous",
+    "option": "-",
+    "rationale": "Two visible enabled controls in the scoped row have the same accessible name, so the target is ambiguous.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q31": {
+    "label": "refresh_snapshot",
+    "option": "-",
+    "rationale": "The page revision is newer than the snapshot revision, so the snapshot must be refreshed before reuse.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q32": {
+    "label": "missing",
+    "option": "-",
+    "rationale": "No candidate names match the requested control.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q33": {
+    "label": "hidden",
+    "option": "-",
+    "rationale": "The matching control is not visible, so it is not an available visible target.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q34": {
+    "label": "located",
+    "option": "B",
+    "rationale": "There is exactly one matching candidate and it is visible; actionability still needs checking before interaction.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q35": {
+    "label": "unsupported",
+    "option": "A",
+    "rationale": "A unique visible match can be located, but the record contains no enabled or actionability evidence to establish it as actionable; the contract separates locating from actionability checking.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q36": {
+    "label": "refresh_snapshot",
+    "option": "C",
+    "rationale": "The page revision exceeds the snapshot revision, requiring a fresh snapshot before target reuse.",
+    "old_record": false,
+    "old_question": false
+  },
+  "q37": {
+    "label": "ambiguous",
+    "option": "B",
+    "rationale": "Two matching candidates are listed, so the target is ambiguous even though both are visible.",
+    "old_record": false,
+    "old_question": false
+  }
+}

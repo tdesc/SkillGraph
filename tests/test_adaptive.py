@@ -243,10 +243,11 @@ def test_offline_preview_uses_only_the_chosen_profile(tmp_path, capsys):
     assert json.loads(capsys.readouterr().out)["status"] == "model_required"
 
 
-def test_failed_check_without_evidence_cannot_be_explained():
+@pytest.mark.parametrize("observation", [None, "missing"])
+def test_empty_predictions_abstain_before_history(observation):
     req = dict(
         question="Explain the leading cause",
-        records={"obs": {"predictions": {}, "observation": "missing"}},
+        records={"obs": {"predictions": {}, "observation": observation}},
     )
     selection = dict(
         version=4,
@@ -255,12 +256,24 @@ def test_failed_check_without_evidence_cannot_be_explained():
         explain=True,
     )
     never = Mock(side_effect=AssertionError)
-    result = run(selection, req, generate=never)
-    assert (
-        result["status"] == "failed"
-        and result["results"]["cause"]["status"] == "invalid_input"
+    result = run(
+        dict(selection, explain=False),
+        req,
+        generate=never,
+        model="gpt-6.3-astra",
+        calibration=CALIBRATION,
     )
+    assert result["mode"] == "abstain" and result["unanswered"]
+    assert result["status"] == result["results"]["cause"]["status"] == "unsupported"
+    assert result["results"]["cause"]["evidence"][0]["reason"] == "no_predictions"
     never.assert_not_called()
+
+    explain = Mock(return_value="A hypothesis is confirmed.")
+    out = run(selection, req, generate=explain)
+    packet = json.loads(explain.call_args.args[0].split("\n", 1)[1])
+    assert packet["unanswered"] and "records" not in packet
+    assert out["results"] == result["results"]
+    assert out["mode"] == "hybrid" and out["status"] == "unsupported"
 
 
 def test_mixed_request_with_a_separate_guide():

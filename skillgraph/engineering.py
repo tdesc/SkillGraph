@@ -1,7 +1,7 @@
 """Pure checks on supplied observations. No filesystem, agent or service calls."""
 
 from datetime import datetime
-from inspect import signature
+from inspect import Parameter, signature
 from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, create_model
@@ -22,7 +22,10 @@ def check(name):
     """Build the CLI schema and runtime validator from the same typed arguments."""
 
     def register(fn):
-        fields = {k: (v.annotation, ...) for k, v in signature(fn).parameters.items()}
+        fields = {
+            k: (v.annotation, ... if v.default is Parameter.empty else v.default)
+            for k, v in signature(fn).parameters.items()
+        }
         schema = create_model(fn.__name__ + "_input", __base__=Observation, **fields)
         CHECKS[name] = (schema, fn)
         return fn
@@ -136,7 +139,7 @@ def architecture(
 @check("hypothesis-driven-closed-loop")
 def hypotheses(predictions: dict[Text, Text], observation: Text | None):
     if not predictions:
-        raise ValueError("supply at least one prediction")
+        return "unsupported", dict(reason="no_predictions")
     if observation is None:
         return "probe", {}
     survivors = sorted(k for k, v in predictions.items() if v == observation)
@@ -284,16 +287,25 @@ def velocity(
 class Run(Observation):
     context: Text
     setting: Text
-    argument: Text
-    effect: Text
+    argument: Text | None
+    effect: Text | None
 
 
 @check("silent-unwired")
-def wiring(a: Run, b: Run):
+def wiring(a: Run, b: Run, expected_change: bool | None = True):
+    # The original contract requires a known argument contrast when omitted.
     if a.context != b.context or a.setting == b.setting:
         return "incomparable", {}
+    if expected_change is False:
+        return "unsupported", dict(reason="no_expected_contrast")
+    if expected_change is None:
+        return "inconclusive", dict(reason="unknown_contrast")
+    if a.argument is None or b.argument is None:
+        return "inconclusive", dict(reason="unobserved_argument")
     if a.argument == b.argument:
         return "unwired", dict(boundary="argument")
+    if a.effect is None or b.effect is None:
+        return "inconclusive", dict(reason="unobserved_effect")
     return ("effect_observed" if a.effect != b.effect else "inconclusive"), dict(
         boundary="effect"
     )
