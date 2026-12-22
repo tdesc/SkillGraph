@@ -12,6 +12,12 @@ Use a host with SkillGraph v4 installed. The CLI runs bundled read-only checks o
 3. Build a plan like the example. Give each check its own ID. Use distinct steps for complementary conclusions and repeated observations. Put prerequisites in `after`. Use `when` for exact labels on prior successful steps. Leave independent checks unconnected. If a distinction cannot be made from observations, leave that part unanswered. An entirely unsupported question gets `steps: []` and `unanswered: true`.
 4. Validate and execute with `skillgraph route request.yaml --plan plan.yaml --execute`. Preserve every step's status, evidence and result. Mention skipped checks and failed prerequisites separately. Report contradictions under the same `claim` without voting. If a check fails, keep results from unrelated branches. Never infer deployment, permission or a live action from an offline result.
 
+## When a procedure or explanation is needed
+
+Use `skillgraph adaptive request.yaml --plan selection.yaml --execute`. Start from the v4 plan and add `explain: true` for interpretation or `guides: [why-is-that]` for procedural advice. Use an empty step list for a how-to alone. Keep `unanswered: true` for facts the observations cannot establish. Check the returned `mode` and `reason` after execution. An ambiguous check can switch to hybrid delivery. Preserve the authoritative labels even if `model_text` disagrees. Use a model endpoint only when the user has authorized disclosure of the submitted data.
+
+## Example
+
 For example, the following plan checks field transmission and the evidence trail independently. A pair of provider calls matters only when the field survived transmission.
 
 ```yaml

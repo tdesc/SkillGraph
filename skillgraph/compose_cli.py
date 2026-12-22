@@ -3,12 +3,35 @@
 import json
 from pathlib import Path
 
-from . import v4
+from . import adaptive, v4
 from .compiler import load_yaml, read
 from .runtime import endpoint_client
 
 
 def register(commands):
+    p = commands.add_parser(
+        "adaptive", help="Choose procedure text, Core checks or both"
+    )
+    p.add_argument("request", type=Path)
+    p.add_argument(
+        "--plan",
+        type=Path,
+        help="Local semantic selection instead of asking the model to select",
+    )
+    p.add_argument("--model")
+    p.add_argument(
+        "--endpoint", help="Opt in to remote selection and optional text generation"
+    )
+    p.add_argument(
+        "--calibration",
+        type=Path,
+        help="Optional SkillBench v4 results JSON for this model",
+    )
+    p.add_argument(
+        "--execute",
+        action="store_true",
+        help="Run the plan and generate text when needed",
+    )
     p = commands.add_parser(
         "route", help="List eligible checks or validate a selector's v4 plan"
     )
@@ -38,6 +61,8 @@ def run(args):
         if args.mermaid:
             return v4.compile_plan(plan).get_graph().draw_mermaid()
         return v4.compose(plan, load_yaml(read(args.records)))
+    if args.cmd == "adaptive":
+        return _adaptive(args, load_yaml(read(args.request)))
     if bool(args.endpoint) != bool(args.model):
         raise ValueError("use --model and --endpoint together")
     request = load_yaml(read(args.request))
@@ -66,3 +91,37 @@ def run(args):
     if not args.execute:
         return plan
     return dict(plan=plan, **v4.compose(plan, request["records"]))
+
+
+def _adaptive(args, request):
+    if args.calibration and not args.model:
+        raise ValueError("--calibration requires a --model profile")
+    if args.endpoint and not args.model:
+        raise ValueError("--endpoint requires --model")
+    if args.model and not args.endpoint and not (args.calibration and args.plan):
+        raise ValueError("offline --model requires --calibration and --plan")
+    calibration = json.loads(read(args.calibration)) if args.calibration else None
+    generate = (
+        endpoint_client(args.endpoint, args.model, max_tokens=2048)
+        if args.endpoint
+        else None
+    )
+    if args.plan:
+        reviewed = load_yaml(read(args.plan))
+
+        def selector(_):
+            return reviewed
+    elif generate:
+        selector = adaptive.model_selector(generate)
+    elif args.execute:
+        raise ValueError("--execute requires --plan or --endpoint")
+    else:
+        return adaptive.proposal(request)
+    return adaptive.adaptive(
+        request,
+        selector,
+        execute=args.execute,
+        generate=generate,
+        model=args.model,
+        calibration=calibration,
+    )

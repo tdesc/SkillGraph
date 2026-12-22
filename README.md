@@ -19,6 +19,14 @@ skillgraph route examples/v4/request.yaml --plan examples/v4/plan.yaml --execute
 
 [Install the router guide](skills/README.md) · [Compare four models on 260 tasks](benchmarks/v4/README.md)
 
+## Adaptive answers
+
+[Adaptive delivery](ADAPTIVE.md) can return a procedure, a direct graph decision or an explanation backed by graph evidence. Try the offline example below. Optional SkillBench history can inform the choice for a named model.
+
+```sh
+skillgraph adaptive examples/adaptive/request.yaml --plan examples/adaptive/selection.yaml --execute
+```
+
 ## Start with the 23 engineering skills
 
 Use Python 3.11+ in a virtual environment. From this checkout run the following.
