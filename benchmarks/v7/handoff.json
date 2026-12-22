@@ -1,0 +1,7 @@
+{
+  "training": 120,
+  "new_cases": 240,
+  "changes": 57,
+  "input_sha256": "afba9ef3f33428d88f1025c4bb6ee9d1b267a3f697a6d1a2e522f9c5c4029b91",
+  "choices_sha256": "c64c41452ddf3f0a1aaef016e5f1b5d4ff627c47739159d5318ec8836c22fcdb"
+}

@@ -1,0 +1,1310 @@
+{
+  "agreement": 360,
+  "calls": 101,
+  "phases": {
+    "persist": {
+      "arms": {
+        "000": {
+          "alerts": 0,
+          "first": 38,
+          "hits": 39,
+          "n": 40,
+          "reads": 42
+        },
+        "001": {
+          "alerts": 0,
+          "first": 37,
+          "hits": 39,
+          "n": 40,
+          "reads": 43
+        },
+        "010": {
+          "alerts": 0,
+          "first": 38,
+          "hits": 39,
+          "n": 40,
+          "reads": 42
+        },
+        "011": {
+          "alerts": 0,
+          "first": 37,
+          "hits": 39,
+          "n": 40,
+          "reads": 43
+        },
+        "100": {
+          "alerts": 3,
+          "first": 35,
+          "hits": 36,
+          "n": 40,
+          "reads": 45
+        },
+        "101": {
+          "alerts": 2,
+          "first": 37,
+          "hits": 39,
+          "n": 40,
+          "reads": 43
+        },
+        "110": {
+          "alerts": 0,
+          "first": 38,
+          "hits": 39,
+          "n": 40,
+          "reads": 42
+        },
+        "111": {
+          "alerts": 0,
+          "first": 38,
+          "hits": 39,
+          "n": 40,
+          "reads": 42
+        },
+        "cold": {
+          "alerts": 0,
+          "first": 26,
+          "hits": 32,
+          "n": 40,
+          "reads": 54
+        },
+        "text": {
+          "alerts": 0,
+          "first": 26,
+          "hits": 32,
+          "n": 40,
+          "reads": 54
+        },
+        "v6_frozen": {
+          "alerts": 0,
+          "first": 21,
+          "hits": 31,
+          "n": 40,
+          "reads": 59
+        },
+        "v6_online": {
+          "alerts": 0,
+          "first": 38,
+          "hits": 39,
+          "n": 40,
+          "reads": 42
+        },
+        "v7_frozen": {
+          "alerts": 0,
+          "first": 21,
+          "hits": 31,
+          "n": 40,
+          "reads": 59
+        }
+      },
+      "effects": {
+        "D": {
+          "first": -0.5,
+          "hits": -0.75,
+          "reads": 0.5
+        },
+        "F": {
+          "first": 1.0,
+          "hits": 0.75,
+          "reads": -1.0
+        },
+        "S": {
+          "first": 0.0,
+          "hits": 0.75,
+          "reads": 0.0
+        }
+      },
+      "full_vs_v6": {
+        "by_site": {
+          "ash": 0,
+          "elm": 0,
+          "lime": 0,
+          "yew": 0
+        },
+        "losses": 0,
+        "p_site": 1.0,
+        "ties": 40,
+        "wins": 0
+      }
+    },
+    "post": {
+      "arms": {
+        "000": {
+          "alerts": 0,
+          "first": 188,
+          "hits": 215,
+          "n": 240,
+          "reads": 292
+        },
+        "001": {
+          "alerts": 0,
+          "first": 190,
+          "hits": 219,
+          "n": 240,
+          "reads": 290
+        },
+        "010": {
+          "alerts": 0,
+          "first": 192,
+          "hits": 218,
+          "n": 240,
+          "reads": 288
+        },
+        "011": {
+          "alerts": 0,
+          "first": 188,
+          "hits": 218,
+          "n": 240,
+          "reads": 292
+        },
+        "100": {
+          "alerts": 19,
+          "first": 180,
+          "hits": 210,
+          "n": 240,
+          "reads": 300
+        },
+        "101": {
+          "alerts": 18,
+          "first": 189,
+          "hits": 218,
+          "n": 240,
+          "reads": 291
+        },
+        "110": {
+          "alerts": 13,
+          "first": 188,
+          "hits": 212,
+          "n": 240,
+          "reads": 292
+        },
+        "111": {
+          "alerts": 13,
+          "first": 189,
+          "hits": 216,
+          "n": 240,
+          "reads": 291
+        },
+        "cold": {
+          "alerts": 0,
+          "first": 143,
+          "hits": 191,
+          "n": 240,
+          "reads": 337
+        },
+        "text": {
+          "alerts": 0,
+          "first": 143,
+          "hits": 194,
+          "n": 240,
+          "reads": 337
+        },
+        "v6_frozen": {
+          "alerts": 0,
+          "first": 165,
+          "hits": 204,
+          "n": 240,
+          "reads": 315
+        },
+        "v6_online": {
+          "alerts": 0,
+          "first": 188,
+          "hits": 215,
+          "n": 240,
+          "reads": 292
+        },
+        "v7_frozen": {
+          "alerts": 0,
+          "first": 146,
+          "hits": 194,
+          "n": 240,
+          "reads": 334
+        }
+      },
+      "effects": {
+        "D": {
+          "first": -3.0,
+          "hits": -3.5,
+          "reads": 3.0
+        },
+        "F": {
+          "first": 2.5,
+          "hits": 0.5,
+          "reads": -2.5
+        },
+        "S": {
+          "first": 2.0,
+          "hits": 4.0,
+          "reads": -2.0
+        }
+      },
+      "full_vs_v6": {
+        "by_site": {
+          "acacia": 0,
+          "ash": 0,
+          "beech": 2,
+          "birch": 2,
+          "cedar": 0,
+          "elm": 1,
+          "fir": -4,
+          "lime": 0,
+          "maple": -2,
+          "oak": 0,
+          "pine": 0,
+          "yew": 2
+        },
+        "losses": 7,
+        "p_site": 1.0,
+        "ties": 225,
+        "wins": 8
+      }
+    },
+    "return": {
+      "arms": {
+        "000": {
+          "alerts": 0,
+          "first": 29,
+          "hits": 36,
+          "n": 40,
+          "reads": 51
+        },
+        "001": {
+          "alerts": 0,
+          "first": 28,
+          "hits": 34,
+          "n": 40,
+          "reads": 52
+        },
+        "010": {
+          "alerts": 0,
+          "first": 28,
+          "hits": 35,
+          "n": 40,
+          "reads": 52
+        },
+        "011": {
+          "alerts": 0,
+          "first": 27,
+          "hits": 34,
+          "n": 40,
+          "reads": 53
+        },
+        "100": {
+          "alerts": 1,
+          "first": 31,
+          "hits": 37,
+          "n": 40,
+          "reads": 49
+        },
+        "101": {
+          "alerts": 1,
+          "first": 28,
+          "hits": 34,
+          "n": 40,
+          "reads": 52
+        },
+        "110": {
+          "alerts": 4,
+          "first": 27,
+          "hits": 32,
+          "n": 40,
+          "reads": 53
+        },
+        "111": {
+          "alerts": 4,
+          "first": 27,
+          "hits": 33,
+          "n": 40,
+          "reads": 53
+        },
+        "cold": {
+          "alerts": 0,
+          "first": 24,
+          "hits": 34,
+          "n": 40,
+          "reads": 56
+        },
+        "text": {
+          "alerts": 0,
+          "first": 24,
+          "hits": 34,
+          "n": 40,
+          "reads": 56
+        },
+        "v6_frozen": {
+          "alerts": 0,
+          "first": 35,
+          "hits": 37,
+          "n": 40,
+          "reads": 45
+        },
+        "v6_online": {
+          "alerts": 0,
+          "first": 29,
+          "hits": 36,
+          "n": 40,
+          "reads": 51
+        },
+        "v7_frozen": {
+          "alerts": 0,
+          "first": 32,
+          "hits": 36,
+          "n": 40,
+          "reads": 48
+        }
+      },
+      "effects": {
+        "D": {
+          "first": 0.25,
+          "hits": -0.75,
+          "reads": -0.25
+        },
+        "F": {
+          "first": -1.75,
+          "hits": -1.75,
+          "reads": 1.75
+        },
+        "S": {
+          "first": -1.25,
+          "hits": -1.25,
+          "reads": 1.25
+        }
+      },
+      "full_vs_v6": {
+        "by_site": {
+          "beech": -1,
+          "birch": 0,
+          "fir": -2,
+          "oak": 0
+        },
+        "losses": 3,
+        "p_site": 0.5,
+        "ties": 37,
+        "wins": 0
+      }
+    },
+    "shift": {
+      "arms": {
+        "000": {
+          "alerts": 0,
+          "first": 51,
+          "hits": 65,
+          "n": 80,
+          "reads": 109
+        },
+        "001": {
+          "alerts": 0,
+          "first": 58,
+          "hits": 71,
+          "n": 80,
+          "reads": 102
+        },
+        "010": {
+          "alerts": 0,
+          "first": 57,
+          "hits": 69,
+          "n": 80,
+          "reads": 103
+        },
+        "011": {
+          "alerts": 0,
+          "first": 59,
+          "hits": 72,
+          "n": 80,
+          "reads": 101
+        },
+        "100": {
+          "alerts": 14,
+          "first": 45,
+          "hits": 62,
+          "n": 80,
+          "reads": 115
+        },
+        "101": {
+          "alerts": 14,
+          "first": 57,
+          "hits": 70,
+          "n": 80,
+          "reads": 103
+        },
+        "110": {
+          "alerts": 8,
+          "first": 54,
+          "hits": 66,
+          "n": 80,
+          "reads": 106
+        },
+        "111": {
+          "alerts": 8,
+          "first": 59,
+          "hits": 71,
+          "n": 80,
+          "reads": 101
+        },
+        "cold": {
+          "alerts": 0,
+          "first": 43,
+          "hits": 60,
+          "n": 80,
+          "reads": 117
+        },
+        "text": {
+          "alerts": 0,
+          "first": 43,
+          "hits": 61,
+          "n": 80,
+          "reads": 117
+        },
+        "v6_frozen": {
+          "alerts": 0,
+          "first": 39,
+          "hits": 61,
+          "n": 80,
+          "reads": 121
+        },
+        "v6_online": {
+          "alerts": 0,
+          "first": 51,
+          "hits": 65,
+          "n": 80,
+          "reads": 109
+        },
+        "v7_frozen": {
+          "alerts": 0,
+          "first": 40,
+          "hits": 61,
+          "n": 80,
+          "reads": 120
+        }
+      },
+      "effects": {
+        "D": {
+          "first": -2.5,
+          "hits": -2.0,
+          "reads": 2.5
+        },
+        "F": {
+          "first": 4.5,
+          "hits": 2.5,
+          "reads": -4.5
+        },
+        "S": {
+          "first": 6.5,
+          "hits": 5.5,
+          "reads": -6.5
+        }
+      },
+      "full_vs_v6": {
+        "by_site": {
+          "ash": 0,
+          "beech": 3,
+          "birch": 2,
+          "elm": 1,
+          "fir": -2,
+          "lime": 0,
+          "oak": 0,
+          "yew": 2
+        },
+        "losses": 2,
+        "p_site": 0.3125,
+        "ties": 70,
+        "wins": 8
+      }
+    },
+    "stable": {
+      "arms": {
+        "000": {
+          "alerts": 0,
+          "first": 70,
+          "hits": 75,
+          "n": 80,
+          "reads": 90
+        },
+        "001": {
+          "alerts": 0,
+          "first": 67,
+          "hits": 75,
+          "n": 80,
+          "reads": 93
+        },
+        "010": {
+          "alerts": 0,
+          "first": 69,
+          "hits": 75,
+          "n": 80,
+          "reads": 91
+        },
+        "011": {
+          "alerts": 0,
+          "first": 65,
+          "hits": 73,
+          "n": 80,
+          "reads": 95
+        },
+        "100": {
+          "alerts": 1,
+          "first": 69,
+          "hits": 75,
+          "n": 80,
+          "reads": 91
+        },
+        "101": {
+          "alerts": 1,
+          "first": 67,
+          "hits": 75,
+          "n": 80,
+          "reads": 93
+        },
+        "110": {
+          "alerts": 1,
+          "first": 69,
+          "hits": 75,
+          "n": 80,
+          "reads": 91
+        },
+        "111": {
+          "alerts": 1,
+          "first": 65,
+          "hits": 73,
+          "n": 80,
+          "reads": 95
+        },
+        "cold": {
+          "alerts": 0,
+          "first": 50,
+          "hits": 65,
+          "n": 80,
+          "reads": 110
+        },
+        "text": {
+          "alerts": 0,
+          "first": 50,
+          "hits": 67,
+          "n": 80,
+          "reads": 110
+        },
+        "v6_frozen": {
+          "alerts": 0,
+          "first": 70,
+          "hits": 75,
+          "n": 80,
+          "reads": 90
+        },
+        "v6_online": {
+          "alerts": 0,
+          "first": 70,
+          "hits": 75,
+          "n": 80,
+          "reads": 90
+        },
+        "v7_frozen": {
+          "alerts": 0,
+          "first": 53,
+          "hits": 66,
+          "n": 80,
+          "reads": 107
+        }
+      },
+      "effects": {
+        "D": {
+          "first": -0.25,
+          "hits": 0.0,
+          "reads": 0.25
+        },
+        "F": {
+          "first": -1.25,
+          "hits": -1.0,
+          "reads": 1.25
+        },
+        "S": {
+          "first": -3.25,
+          "hits": -1.0,
+          "reads": 3.25
+        }
+      },
+      "full_vs_v6": {
+        "by_site": {
+          "acacia": 0,
+          "cedar": 0,
+          "maple": -2,
+          "pine": 0
+        },
+        "losses": 2,
+        "p_site": 1.0,
+        "ties": 78,
+        "wins": 0
+      }
+    },
+    "warm": {
+      "arms": {
+        "000": {
+          "alerts": 0,
+          "first": 97,
+          "hits": 113,
+          "n": 120,
+          "reads": 143
+        },
+        "001": {
+          "alerts": 0,
+          "first": 93,
+          "hits": 112,
+          "n": 120,
+          "reads": 147
+        },
+        "010": {
+          "alerts": 0,
+          "first": 96,
+          "hits": 113,
+          "n": 120,
+          "reads": 144
+        },
+        "011": {
+          "alerts": 0,
+          "first": 92,
+          "hits": 111,
+          "n": 120,
+          "reads": 148
+        },
+        "100": {
+          "alerts": 0,
+          "first": 97,
+          "hits": 113,
+          "n": 120,
+          "reads": 143
+        },
+        "101": {
+          "alerts": 1,
+          "first": 93,
+          "hits": 112,
+          "n": 120,
+          "reads": 147
+        },
+        "110": {
+          "alerts": 0,
+          "first": 96,
+          "hits": 113,
+          "n": 120,
+          "reads": 144
+        },
+        "111": {
+          "alerts": 1,
+          "first": 92,
+          "hits": 111,
+          "n": 120,
+          "reads": 148
+        },
+        "cold": {
+          "alerts": 0,
+          "first": 75,
+          "hits": 101,
+          "n": 120,
+          "reads": 165
+        },
+        "text": {
+          "alerts": 0,
+          "first": 75,
+          "hits": 100,
+          "n": 120,
+          "reads": 165
+        },
+        "v6_frozen": {
+          "alerts": 0,
+          "first": 97,
+          "hits": 113,
+          "n": 120,
+          "reads": 143
+        },
+        "v6_online": {
+          "alerts": 0,
+          "first": 97,
+          "hits": 113,
+          "n": 120,
+          "reads": 143
+        },
+        "v7_frozen": {
+          "alerts": 1,
+          "first": 92,
+          "hits": 111,
+          "n": 120,
+          "reads": 148
+        }
+      },
+      "effects": {
+        "D": {
+          "first": 0.0,
+          "hits": 0.0,
+          "reads": 0.0
+        },
+        "F": {
+          "first": -1.0,
+          "hits": -0.5,
+          "reads": 1.0
+        },
+        "S": {
+          "first": -4.0,
+          "hits": -1.5,
+          "reads": 4.0
+        }
+      },
+      "full_vs_v6": {
+        "by_site": {
+          "acacia": 1,
+          "ash": 0,
+          "beech": 0,
+          "birch": 0,
+          "cedar": 0,
+          "elm": 0,
+          "fir": 0,
+          "lime": -1,
+          "maple": -2,
+          "oak": 0,
+          "pine": 0,
+          "yew": 0
+        },
+        "losses": 3,
+        "p_site": 0.75,
+        "ties": 116,
+        "wins": 1
+      }
+    }
+  },
+  "rows_sha256": "1f8aea198643047fa4a303ed4fa6bd523f7690b33c8f6263fee7caf5b9f9f37f",
+  "timing": {
+    "000": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 10,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": 4,
+          "beech-shift": null,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 5,
+          "fir-return": 7,
+          "fir-shift": 6,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 3.5
+      }
+    },
+    "001": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 11,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": 4,
+          "beech-shift": 6,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 5,
+          "fir-return": 7,
+          "fir-shift": 6,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 4
+      }
+    },
+    "010": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 12,
+        "delays": {
+          "ash-shift": 9,
+          "beech-return": 6,
+          "beech-shift": 6,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 5,
+          "fir-return": 6,
+          "fir-shift": 8,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 5.5
+      }
+    },
+    "011": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 11,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": 6,
+          "beech-shift": 6,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 4,
+          "fir-return": 6,
+          "fir-shift": 6,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 4
+      }
+    },
+    "100": {
+      "detection": {
+        "count": 9,
+        "delays": {
+          "ash-shift": 3,
+          "beech-return": null,
+          "beech-shift": 3,
+          "birch-return": null,
+          "birch-shift": 2,
+          "elm-shift": 3,
+          "fir-return": null,
+          "fir-shift": 3,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 5
+        },
+        "median": 3
+      },
+      "recovery": {
+        "count": 10,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": 4,
+          "beech-shift": null,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 7,
+          "fir-return": 6,
+          "fir-shift": 4,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 3.5
+      }
+    },
+    "101": {
+      "detection": {
+        "count": 9,
+        "delays": {
+          "ash-shift": 3,
+          "beech-return": null,
+          "beech-shift": 4,
+          "birch-return": null,
+          "birch-shift": 2,
+          "elm-shift": 4,
+          "fir-return": null,
+          "fir-shift": 4,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 5
+        },
+        "median": 3
+      },
+      "recovery": {
+        "count": 11,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": 4,
+          "beech-shift": 6,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 7,
+          "fir-return": 7,
+          "fir-shift": 6,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 4
+      }
+    },
+    "110": {
+      "detection": {
+        "count": 12,
+        "delays": {
+          "ash-shift": 3,
+          "beech-return": 5,
+          "beech-shift": 3,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 3,
+          "fir-return": 6,
+          "fir-shift": 3,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 5
+        },
+        "median": 3.0
+      },
+      "recovery": {
+        "count": 12,
+        "delays": {
+          "ash-shift": 9,
+          "beech-return": 10,
+          "beech-shift": 7,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 7,
+          "fir-return": 6,
+          "fir-shift": 4,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 5.0
+      }
+    },
+    "111": {
+      "detection": {
+        "count": 12,
+        "delays": {
+          "ash-shift": 3,
+          "beech-return": 5,
+          "beech-shift": 4,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 3,
+          "fir-return": 4,
+          "fir-shift": 4,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 5
+        },
+        "median": 3.0
+      },
+      "recovery": {
+        "count": 12,
+        "delays": {
+          "ash-shift": 9,
+          "beech-return": 6,
+          "beech-shift": 6,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 4,
+          "fir-return": 7,
+          "fir-shift": 8,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 5.0
+      }
+    },
+    "cold": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 11,
+        "delays": {
+          "ash-shift": 8,
+          "beech-return": 2,
+          "beech-shift": null,
+          "birch-return": 2,
+          "birch-shift": 2,
+          "elm-shift": 9,
+          "fir-return": 7,
+          "fir-shift": 4,
+          "lime-shift": 2,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 3
+      }
+    },
+    "text": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 11,
+        "delays": {
+          "ash-shift": 8,
+          "beech-return": 2,
+          "beech-shift": null,
+          "birch-return": 2,
+          "birch-shift": 2,
+          "elm-shift": 9,
+          "fir-return": 7,
+          "fir-shift": 4,
+          "lime-shift": 2,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 3
+      }
+    },
+    "v6_frozen": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 11,
+        "delays": {
+          "ash-shift": 8,
+          "beech-return": 4,
+          "beech-shift": null,
+          "birch-return": 2,
+          "birch-shift": 2,
+          "elm-shift": 9,
+          "fir-return": 2,
+          "fir-shift": 8,
+          "lime-shift": 3,
+          "oak-return": 2,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 3
+      }
+    },
+    "v6_online": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 10,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": 4,
+          "beech-shift": null,
+          "birch-return": 3,
+          "birch-shift": 2,
+          "elm-shift": 5,
+          "fir-return": 7,
+          "fir-shift": 6,
+          "lime-shift": 3,
+          "oak-return": 3,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 3.5
+      }
+    },
+    "v7_frozen": {
+      "detection": {
+        "count": 0,
+        "delays": {
+          "ash-shift": null,
+          "beech-return": null,
+          "beech-shift": null,
+          "birch-return": null,
+          "birch-shift": null,
+          "elm-shift": null,
+          "fir-return": null,
+          "fir-shift": null,
+          "lime-shift": null,
+          "oak-return": null,
+          "oak-shift": null,
+          "yew-shift": null
+        },
+        "median": null
+      },
+      "recovery": {
+        "count": 11,
+        "delays": {
+          "ash-shift": 8,
+          "beech-return": 4,
+          "beech-shift": null,
+          "birch-return": 2,
+          "birch-shift": 2,
+          "elm-shift": 9,
+          "fir-return": 7,
+          "fir-shift": 4,
+          "lime-shift": 3,
+          "oak-return": 2,
+          "oak-shift": 3,
+          "yew-shift": 7
+        },
+        "median": 4
+      }
+    }
+  },
+  "tokens": {
+    "first": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 418105,
+      "output_tokens": 6506,
+      "total_tokens": 424611,
+      "uncached_input": 418105
+    },
+    "judge": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 404172,
+      "output_tokens": 3255,
+      "total_tokens": 407427,
+      "uncached_input": 404172
+    },
+    "plan": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 400126,
+      "output_tokens": 6147,
+      "total_tokens": 406273,
+      "uncached_input": 400126
+    },
+    "second": {
+      "cached_input_tokens": 0,
+      "calls": 20,
+      "input_tokens": 380966,
+      "output_tokens": 1145,
+      "total_tokens": 382111,
+      "uncached_input": 380966
+    },
+    "tickets": {
+      "cached_input_tokens": 0,
+      "calls": 21,
+      "input_tokens": 349219,
+      "output_tokens": 6688,
+      "total_tokens": 355907,
+      "uncached_input": 349219
+    }
+  },
+  "violations": 0
+}

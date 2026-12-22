@@ -49,20 +49,33 @@ def check(p):
 
 
 def execute(args):
-    if args.cmd == "v6":
-        from . import v6, local_planner
+    if args.cmd in ("v6", "v7"):
+        from . import v6, v7, local_planner
 
+        engine = v7 if args.cmd == "v7" else v6
         data = load_yaml(read(args.mission))
         memory = (
-            v6.Memory.model_validate_json(args.memory.read_bytes())
+            engine.Memory.model_validate_json(args.memory.read_bytes())
             if args.memory
-            else v6.Memory()
+            else engine.Memory()
         )
-        result = v6.execute(
+
+        def planner(packet):
+            return (
+                data["proposal"]
+                if "proposal" in data
+                else local_planner.propose(packet)
+            )
+
+        if args.cmd == "v7" and args.choose_only:
+            if "observations" in data or args.learn_to:
+                raise ValueError(
+                    "selection only accepts a mission and optional proposal"
+                )
+            return v7.preview(data["mission"], planner, memory=memory)
+        result = engine.execute(
             data["mission"],
-            (lambda _: data["proposal"])
-            if "proposal" in data
-            else local_planner.propose,
+            planner,
             lambda name: data["observations"][name],
             memory=memory,
             learn=args.learn_to is not None,
@@ -179,14 +192,21 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="skillgraph")
     sub = parser.add_subparsers(dest="cmd", required=True)
     compose_cli.register(sub)
-    p = sub.add_parser(
-        "v6", help="Synthesize read-only probes with optional local feedback"
-    )
-    p.add_argument("mission", type=Path)
-    p.add_argument("--memory", type=Path, help="Load a trusted prior JSON snapshot")
-    p.add_argument(
-        "--learn-to", type=Path, help="Write the next snapshot to a new file"
-    )
+    for version in ("v6", "v7"):
+        p = sub.add_parser(
+            version, help="Synthesize read-only probes with optional local feedback"
+        )
+        p.add_argument("mission", type=Path)
+        p.add_argument("--memory", type=Path, help="Load a trusted prior JSON snapshot")
+        p.add_argument(
+            "--learn-to", type=Path, help="Write the next snapshot to a new file"
+        )
+        if version == "v7":
+            p.add_argument(
+                "--choose-only",
+                action="store_true",
+                help="Choose a probe without seeing any observations",
+            )
     p = sub.add_parser(
         "v5", help="Run mandatory checks only. Effects require an explicit Python host."
     )

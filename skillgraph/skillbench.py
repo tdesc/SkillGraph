@@ -135,6 +135,13 @@ def main():
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
     p = commands.add_parser(
+        "v7", help="Recompute the drift study or replay its graph trajectories"
+    )
+    p.add_argument("study", type=Path)
+    p.add_argument("--details", type=Path)
+    p.add_argument("--replay", action="store_true", help="Run every graph arm again")
+    p.set_defaults(calls=None)
+    p = commands.add_parser(
         "v6", help="Reconstruct paired train, transfer and distribution shift results"
     )
     p.add_argument("study", type=Path)
@@ -183,17 +190,21 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action in ("v4", "v5", "v6", "tokens"):
+    if args.action in ("v4", "v5", "v6", "v7", "tokens"):
         from . import study
 
         try:
             if args.action == "tokens":
                 result = study.usage(study.ledger(args.calls).values())
             else:
-                from . import study_v5, study_v6
+                from . import study_v5, study_v6, study_v7
 
-                scorer = {"v4": study, "v5": study_v5, "v6": study_v6}[args.action]
-                result, rows = scorer.score(args.study, args.calls)
+                scorer = {"v4": study, "v5": study_v5, "v6": study_v6, "v7": study_v7}[
+                    args.action
+                ]
+                result, rows = scorer.score(
+                    args.study, args.replay if args.action == "v7" else args.calls
+                )
                 if args.details:
                     with args.details.open("x", encoding="utf-8") as out:
                         for row in rows:

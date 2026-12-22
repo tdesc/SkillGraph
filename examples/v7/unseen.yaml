@@ -1,0 +1,13 @@
+mission:
+  version: 7
+  episode: report18
+  context: warehouse
+  question: Why did the packing slip show an empty line?
+  budget: 2
+  probes:
+    fable-review: [contradicted]
+    schema-contract-audit: [dropped]
+    nla-operator-critic: [hold]
+proposal:
+  order: [fable-review, nla-operator-critic, schema-contract-audit]
+  confident: false
