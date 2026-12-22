@@ -8,6 +8,14 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Guard execution with v5
+
+[v5](V5.md) runs mandatory checks before a host-owned action. Authority, a bounded critic loop and an atomic reservation precede dispatch. Only a separate consumer readback can complete it. [Compare text, graph and adaptive execution on 230 tasks](benchmarks/v5/README.md).
+
+```sh
+skillgraph v5 examples/v5/contract.yaml examples/v5/records.yaml
+```
+
 ## Route a compound task with v4
 
 [Version 4](V4.md) filters the 23 checks by the structure of each record. An agent, a reviewed plan or an explicitly connected model chooses which checks answer the question. Independent branches can run together. Later checks can depend on exact earlier results.

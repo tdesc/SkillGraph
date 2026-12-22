@@ -135,6 +135,13 @@ def main():
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
     p = commands.add_parser(
+        "v5",
+        help="Recompute execution guarantees, decisions and readback from a paired study",
+    )
+    p.add_argument("study", type=Path)
+    p.add_argument("--calls", type=Path)
+    p.add_argument("--details", type=Path)
+    p = commands.add_parser(
         "v4", help="Audit and score the paired Core and composition study offline"
     )
     p.add_argument("study", type=Path)
@@ -170,14 +177,17 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action in ("v4", "tokens"):
+    if args.action in ("v4", "v5", "tokens"):
         from . import study
 
         try:
             if args.action == "tokens":
                 result = study.usage(study.ledger(args.calls).values())
             else:
-                result, rows = study.score(args.study, args.calls)
+                from . import study_v5
+
+                scorer = study_v5 if args.action == "v5" else study
+                result, rows = scorer.score(args.study, args.calls)
                 if args.details:
                     with args.details.open("x", encoding="utf-8") as out:
                         for row in rows:

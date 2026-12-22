@@ -1,0 +1,20 @@
+version: 5
+run_id: archive-r17
+action: archive
+target: review/r17
+revision: r17
+expected: archived-r17
+question: Is the reviewed report ready for archival?
+required: [review-receipt]
+max_revisions: 2
+explain: true
+checks:
+  - id: critic
+    record: report
+    skill: nla-operator-critic
+    accept: [confirmed]
+  - id: evidence
+    record: claims
+    skill: fable-review
+    after: [critic]
+    accept: [supported]

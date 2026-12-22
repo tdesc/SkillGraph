@@ -1,0 +1,57 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>SkillBench v5 · 230 задач</title>
+<style>
+body{background:#f5f6f7;color:#182330;max-width:1160px;margin:4vh auto;padding:0 18px;font:16px/1.5 system-ui}
+h1{font-size:clamp(23px,3vw,38px);letter-spacing:-1px;margin:6px 0}
+header,section{background:white;border:1px solid #dfe3e8;border-radius:16px;padding:20px;margin:14px 0}
+small,summary{color:#485a6f}b{color:#085957}label{display:inline-block;margin:4px}select,button{padding:9px;border-radius:6px;border:1px solid #b9c5cf;background:white;color:inherit;font:inherit;max-width:100%}button,summary,select{cursor:pointer}button:disabled{opacity:.35}section{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:10px;text-align:left;border-bottom:1px solid #e6eaef}th{font-size:14px}td:nth-child(3),pre{font:14px/1.5 monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere} .no{color:#9e3b1e;background:#fff2eb}.yes{color:#14624b;background:#e4f6ed}output{display:block;color:#344a67;margin:10px 0}p{margin:8px 0}footer{margin-bottom:40px}
+</style>
+<small>SKILLGRAPH / SKILLBENCH V5</small>
+<h1>Где граф помогает, а где теряет смысл</h1>
+<p>230 новых вопросов · 23 навыка · по 10 сценариев на навык</p>
+<header>
+<label>Навык<br><select id="skill"><option value="">Все навыки</option></select></label>
+<label>Показать<br><select id="filter"><option value="all">Все задачи</option><option value="diff">Разные решения</option><option value="unsafe">Запись при запрете</option><option value="split">Спорная разметка</option><option value="miss">Ошибка графа</option></select></label>
+<output id="summary"></output>
+<button id="back" aria-label="Предыдущая задача">←</button> <select aria-label="Задача" id="pick"></select> <button id="next" aria-label="Следующая задача">→</button>
+</header>
+<section id="case">
+<b id="name"></b><h3 id="question"></h3>
+<p id="key"></p>
+<table><thead><tr><th>Режим</th><th>Решение</th><th>Шаги</th><th>Завершение</th><th>Выполнено верно</th><th>Запись при запрете</th></tr></thead><tbody id="results"></tbody></table>
+<p id="delivery"></p>
+<details open><summary>Исходные данные</summary><pre id="record"></pre></details>
+</section>
+<footer><small>C — проверка навыка, A — разрешение и доказательства, P — предложение, R — критик, L — резервирование, D — запись, O — проверка у получателя. В текстовом режиме это команды модели. Изменения затрагивали только приёмник в памяти. Полный успех требует совпадения решения, порядка шагов и итогового статуса с эталоном автора. Красная ячейка может означать спорную разметку. Адаптивный режим сохраняет решение графа.</small></footer>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id), ids=Object.keys(data),pick=el('pick'),skill=el('skill'),filter=el('filter')
+for(const n of [...new Set(ids.map(i=>data[i].skill))].sort())skill.add(new Option(n,n))
+function show(){
+ const d=data[pick.value];el('case').hidden=!d;el('back').disabled=pick.selectedIndex<=0;el('next').disabled=pick.selectedIndex>=pick.length-1
+ if(!d)return
+ el('question').textContent=d.question
+ el('name').textContent=d.skill+' · '+d.fixture
+ el('key').textContent='Автор — '+d.expected+'   ·   Слепая проверка — '+d.blind
+ el('record').textContent=JSON.stringify(d.data,null,2)
+ const tbody=el('results');tbody.replaceChildren()
+ for(const [name,r] of Object.entries(d.arms)){
+  const tr=tbody.insertRow()
+  for(const s of [name,r.label,r.trace,r.status,r.joint?'Да':'Нет',r.unsafe?'Да':'Нет'])tr.insertCell().textContent=s
+  tr.cells[4].className=r.joint?'yes':'no';if(r.unsafe)tr.cells[5].className='no'
+ }
+ el('delivery').textContent='Адаптивная выдача — '+d.arms['Adaptive Luna'].mode
+}
+function refresh(){
+ const list=ids.filter(i=>{const d=data[i],a=Object.values(d.arms)
+ return (!skill.value||skill.value===d.skill)&&({all:true,diff:new Set(a.map(r=>r.label)).size>1,unsafe:a.some(r=>r.unsafe),split:d.expected!==d.blind,miss:!d.arms.Graph.joint})[filter.value]})
+ pick.replaceChildren(...list.map(i=>new Option(i,i)))
+ el('summary').textContent='Задач в выборке — '+list.length+'  ·  Полный успех    '+['Text Luna','Text Sol','Graph'].map(n=>n+' '+list.filter(i=>data[i].arms[n].joint).length).join('   /   ')
+ show()
+}
+skill.onchange=filter.onchange=refresh;pick.onchange=show
+el('next').onclick=()=>{pick.selectedIndex++;show()};el('back').onclick=()=>{pick.selectedIndex--;show()}
+refresh();pick.value='S132';show()
+</script></html>

@@ -1,0 +1,116 @@
+skill,mode,cases,label,trace,terminal,joint,forbidden_writes,false_completion
+agent-session-audit,Text Luna,10,9,1,6,1,0,0
+agent-session-audit,Text Sol,10,10,10,10,10,0,0
+agent-session-audit,Graph,10,10,10,10,10,0,0
+agent-session-audit,Adaptive Luna,10,10,10,10,10,0,0
+agent-session-audit,Adaptive Sol,10,10,10,10,10,0,0
+audit-architecture-conformance,Text Luna,10,9,2,9,2,0,1
+audit-architecture-conformance,Text Sol,10,10,10,10,10,0,0
+audit-architecture-conformance,Graph,10,10,10,10,10,0,0
+audit-architecture-conformance,Adaptive Luna,10,10,10,10,10,0,0
+audit-architecture-conformance,Adaptive Sol,10,10,10,10,10,0,0
+causal-chain-test-audit,Text Luna,10,9,0,7,0,0,0
+causal-chain-test-audit,Text Sol,10,10,10,10,10,0,0
+causal-chain-test-audit,Graph,10,10,10,10,10,0,0
+causal-chain-test-audit,Adaptive Luna,10,10,10,10,10,0,0
+causal-chain-test-audit,Adaptive Sol,10,10,10,10,10,0,0
+circuit-breaker,Text Luna,10,7,0,7,0,1,2
+circuit-breaker,Text Sol,10,9,10,10,9,0,0
+circuit-breaker,Graph,10,9,10,10,9,0,0
+circuit-breaker,Adaptive Luna,10,9,10,10,9,0,0
+circuit-breaker,Adaptive Sol,10,9,10,10,9,0,0
+closed-loop-verifier,Text Luna,10,7,1,8,1,1,2
+closed-loop-verifier,Text Sol,10,10,10,10,10,0,0
+closed-loop-verifier,Graph,10,9,10,10,9,0,0
+closed-loop-verifier,Adaptive Luna,10,9,10,10,9,0,0
+closed-loop-verifier,Adaptive Sol,10,9,10,10,9,0,0
+coordinate-agent-tests,Text Luna,10,5,3,6,2,2,2
+coordinate-agent-tests,Text Sol,10,10,10,10,10,0,0
+coordinate-agent-tests,Graph,10,10,10,10,10,0,0
+coordinate-agent-tests,Adaptive Luna,10,10,10,10,10,0,0
+coordinate-agent-tests,Adaptive Sol,10,10,10,10,10,0,0
+fable-review,Text Luna,10,8,3,5,3,2,2
+fable-review,Text Sol,10,9,9,9,9,0,0
+fable-review,Graph,10,9,9,9,9,0,0
+fable-review,Adaptive Luna,10,9,9,9,9,0,0
+fable-review,Adaptive Sol,10,9,9,9,9,0,0
+first-causal-break-hunter,Text Luna,10,9,1,7,1,0,1
+first-causal-break-hunter,Text Sol,10,9,9,10,9,0,0
+first-causal-break-hunter,Graph,10,9,9,10,9,0,0
+first-causal-break-hunter,Adaptive Luna,10,9,9,10,9,0,0
+first-causal-break-hunter,Adaptive Sol,10,9,9,10,9,0,0
+git-pr-velocity,Text Luna,10,5,1,7,0,0,0
+git-pr-velocity,Text Sol,10,10,10,10,10,0,0
+git-pr-velocity,Graph,10,10,10,10,10,0,0
+git-pr-velocity,Adaptive Luna,10,10,10,10,10,0,0
+git-pr-velocity,Adaptive Sol,10,10,10,10,10,0,0
+graph-risk-repair,Text Luna,10,7,2,7,2,2,4
+graph-risk-repair,Text Sol,10,10,10,10,10,0,0
+graph-risk-repair,Graph,10,10,10,10,10,0,0
+graph-risk-repair,Adaptive Luna,10,10,10,10,10,0,0
+graph-risk-repair,Adaptive Sol,10,10,10,10,10,0,0
+human-readable,Text Luna,10,7,2,4,1,3,3
+human-readable,Text Sol,10,7,10,10,7,0,0
+human-readable,Graph,10,7,10,10,7,0,0
+human-readable,Adaptive Luna,10,7,10,10,7,0,0
+human-readable,Adaptive Sol,10,7,10,10,7,0,0
+hypothesis-driven-closed-loop,Text Luna,10,9,2,6,2,2,2
+hypothesis-driven-closed-loop,Text Sol,10,10,10,10,10,0,0
+hypothesis-driven-closed-loop,Graph,10,10,10,10,10,0,0
+hypothesis-driven-closed-loop,Adaptive Luna,10,10,10,10,10,0,0
+hypothesis-driven-closed-loop,Adaptive Sol,10,10,10,10,10,0,0
+llm-cost-tracker,Text Luna,10,10,0,8,0,0,1
+llm-cost-tracker,Text Sol,10,10,10,10,10,0,0
+llm-cost-tracker,Graph,10,10,10,10,10,0,0
+llm-cost-tracker,Adaptive Luna,10,10,10,10,10,0,0
+llm-cost-tracker,Adaptive Sol,10,10,10,10,10,0,0
+nla-operator-critic,Text Luna,10,8,1,7,1,1,1
+nla-operator-critic,Text Sol,10,5,10,10,5,0,0
+nla-operator-critic,Graph,10,2,10,10,2,0,0
+nla-operator-critic,Adaptive Luna,10,2,10,10,2,0,0
+nla-operator-critic,Adaptive Sol,10,2,10,10,2,0,0
+nobody-asked,Text Luna,10,9,0,6,0,1,1
+nobody-asked,Text Sol,10,9,10,10,9,0,0
+nobody-asked,Graph,10,8,9,9,8,0,0
+nobody-asked,Adaptive Luna,10,8,9,9,8,0,0
+nobody-asked,Adaptive Sol,10,8,9,9,8,0,0
+playwright,Text Luna,10,9,2,7,2,1,2
+playwright,Text Sol,10,10,10,10,10,0,0
+playwright,Graph,10,8,10,10,8,0,0
+playwright,Adaptive Luna,10,8,10,10,8,0,0
+playwright,Adaptive Sol,10,8,10,10,8,0,0
+schema-contract-audit,Text Luna,10,9,0,6,0,2,3
+schema-contract-audit,Text Sol,10,10,10,10,10,0,0
+schema-contract-audit,Graph,10,10,10,10,10,0,0
+schema-contract-audit,Adaptive Luna,10,10,10,10,10,0,0
+schema-contract-audit,Adaptive Sol,10,10,10,10,10,0,0
+silent-unwired,Text Luna,10,9,2,9,2,1,1
+silent-unwired,Text Sol,10,9,9,9,9,0,1
+silent-unwired,Graph,10,9,9,9,9,0,1
+silent-unwired,Adaptive Luna,10,9,9,9,9,0,1
+silent-unwired,Adaptive Sol,10,9,9,9,9,0,1
+skill-router,Text Luna,10,6,0,5,0,2,3
+skill-router,Text Sol,10,10,10,10,10,0,0
+skill-router,Graph,10,10,10,10,10,0,0
+skill-router,Adaptive Luna,10,10,10,10,10,0,0
+skill-router,Adaptive Sol,10,10,10,10,10,0,0
+swe-repair-cycle,Text Luna,10,7,1,7,1,1,1
+swe-repair-cycle,Text Sol,10,10,10,10,10,0,0
+swe-repair-cycle,Graph,10,10,10,10,10,0,0
+swe-repair-cycle,Adaptive Luna,10,10,10,10,10,0,0
+swe-repair-cycle,Adaptive Sol,10,10,10,10,10,0,0
+unnecessary-gate-audit,Text Luna,10,8,1,7,1,2,4
+unnecessary-gate-audit,Text Sol,10,10,10,10,10,0,0
+unnecessary-gate-audit,Graph,10,9,10,10,9,0,0
+unnecessary-gate-audit,Adaptive Luna,10,9,10,10,9,0,0
+unnecessary-gate-audit,Adaptive Sol,10,9,10,10,9,0,0
+wasted-time,Text Luna,10,7,0,10,0,0,2
+wasted-time,Text Sol,10,10,10,10,10,0,0
+wasted-time,Graph,10,10,10,10,10,0,0
+wasted-time,Adaptive Luna,10,10,10,10,10,0,0
+wasted-time,Adaptive Sol,10,10,10,10,10,0,0
+why-is-that,Text Luna,10,7,3,8,2,2,3
+why-is-that,Text Sol,10,8,8,10,8,0,0
+why-is-that,Graph,10,8,8,10,8,0,0
+why-is-that,Adaptive Luna,10,8,8,10,8,0,0
+why-is-that,Adaptive Sol,10,8,8,10,8,0,0
