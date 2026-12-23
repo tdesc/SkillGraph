@@ -135,6 +135,14 @@ def main():
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
     p = commands.add_parser(
+        "v8",
+        help="Score or replay checked revisions and independent filing confirmations",
+    )
+    p.add_argument("study", type=Path)
+    p.add_argument("--details", type=Path)
+    p.add_argument("--replay", action="store_true")
+    p.set_defaults(calls=None)
+    p = commands.add_parser(
         "v7", help="Recompute the drift study or replay its graph trajectories"
     )
     p.add_argument("study", type=Path)
@@ -171,6 +179,9 @@ def main():
     )
     p.add_argument("state", type=Path)
     p.add_argument("answer")
+    from . import cli_v8
+
+    cli_v8.register(p)
     commands.add_parser("check").add_argument("source", type=Path)
     p = commands.add_parser("compare")
     p.add_argument("source", type=Path)
@@ -190,20 +201,25 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action in ("v4", "v5", "v6", "v7", "tokens"):
+    if args.action in ("v4", "v5", "v6", "v7", "v8", "tokens"):
         from . import study
 
         try:
             if args.action == "tokens":
                 result = study.usage(study.ledger(args.calls).values())
             else:
-                from . import study_v5, study_v6, study_v7
+                from . import study_v5, study_v6, study_v7, study_v8
 
-                scorer = {"v4": study, "v5": study_v5, "v6": study_v6, "v7": study_v7}[
-                    args.action
-                ]
+                scorer = {
+                    "v4": study,
+                    "v5": study_v5,
+                    "v6": study_v6,
+                    "v7": study_v7,
+                    "v8": study_v8,
+                }[args.action]
                 result, rows = scorer.score(
-                    args.study, args.replay if args.action == "v7" else args.calls
+                    args.study,
+                    args.replay if args.action in ("v7", "v8") else args.calls,
                 )
                 if args.details:
                     with args.details.open("x", encoding="utf-8") as out:
@@ -215,8 +231,18 @@ def main():
         state = json.loads(args.state.read_text())
         if not isinstance(state, dict) or not isinstance(state.get("facts", {}), dict):
             parser.error("Expected a JSON graph state")
-        message = feedback(args.answer, state)
-        result = dict(consistent=message is None, feedback=message)
+        if (
+            args.endpoint
+            or args.model
+            or ("facts" not in state and "decision" in state)
+        ):
+            try:
+                result = cli_v8.correct(args, state)
+            except ValueError as exc:
+                parser.error(str(exc))
+        else:
+            message = feedback(args.answer, state)
+            result = dict(consistent=message is None, feedback=message)
     elif args.action == "run":
         result = evaluate(args.task, args.out, args.order, args.model, args.endpoint)
     elif args.action == "demo":

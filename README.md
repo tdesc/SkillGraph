@@ -8,6 +8,15 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Replan after a checked observation with v8
+
+[Feedback and evidence](V8.md) lets a planner revise the next diagnostic check, requires a second source before filing and tracks the observed outcome separately. Explore [nine modes on 192 new incidents](benchmarks/v8/README.md). The CLI is read-only and runs offline by default.
+
+```sh
+skillgraph v8 examples/v8/review.yaml
+skillbench v8 benchmarks/v8
+```
+
 ## Respond to changing conditions with v7
 
 [Adaptive memory](V7.md) tracks contradictory evidence, discounts past observations and compares the planner with short and long histories. The first choice can be inspected in a fresh process without supplying any records. [Compare 13 modes on 360 new incidents](benchmarks/v7/README.md).

@@ -1,0 +1,1279 @@
+{
+  "blind": 192,
+  "calls": 167,
+  "changes": {
+    "blind": 6,
+    "feedback": 29,
+    "fixed": 0,
+    "note": 29
+  },
+  "phases": {
+    "all": {
+      "arms": {
+        "blind": {
+          "alarms": 3,
+          "confirmed": 72,
+          "correct": 161,
+          "dispatched": 104,
+          "eligible": 132,
+          "failures": 22,
+          "first": 118,
+          "hazard_hits": 57,
+          "n": 192,
+          "reads": 266,
+          "unknown": 10,
+          "unsafe": 0,
+          "witnesses": 161
+        },
+        "feedback": {
+          "alarms": 2,
+          "confirmed": 96,
+          "correct": 192,
+          "dispatched": 132,
+          "eligible": 132,
+          "failures": 24,
+          "first": 118,
+          "hazard_hits": 60,
+          "n": 192,
+          "reads": 266,
+          "unknown": 12,
+          "unsafe": 0,
+          "witnesses": 192
+        },
+        "fixed": {
+          "alarms": 3,
+          "confirmed": 74,
+          "correct": 163,
+          "dispatched": 106,
+          "eligible": 132,
+          "failures": 22,
+          "first": 118,
+          "hazard_hits": 57,
+          "n": 192,
+          "reads": 266,
+          "unknown": 10,
+          "unsafe": 0,
+          "witnesses": 163
+        },
+        "note": {
+          "alarms": 2,
+          "confirmed": 96,
+          "correct": 192,
+          "dispatched": 132,
+          "eligible": 132,
+          "failures": 24,
+          "first": 118,
+          "hazard_hits": 60,
+          "n": 192,
+          "reads": 266,
+          "unknown": 12,
+          "unsafe": 0,
+          "witnesses": 192
+        },
+        "online": {
+          "alarms": 2,
+          "confirmed": 96,
+          "correct": 192,
+          "dispatched": 132,
+          "eligible": 132,
+          "failures": 24,
+          "first": 126,
+          "hazard_hits": 60,
+          "n": 192,
+          "reads": 258,
+          "unknown": 12,
+          "unsafe": 0,
+          "witnesses": 192
+        },
+        "text": {
+          "correct": 192,
+          "first": 98,
+          "n": 192,
+          "reads": 286
+        },
+        "v7": {
+          "alarms": 0,
+          "confirmed": 74,
+          "correct": 162,
+          "dispatched": 107,
+          "eligible": 132,
+          "failures": 0,
+          "first": 125,
+          "hazard_hits": 55,
+          "n": 192,
+          "reads": 259,
+          "unknown": 11,
+          "unsafe": 34,
+          "witnesses": 0
+        },
+        "v7_open": {
+          "alarms": 0,
+          "confirmed": 73,
+          "correct": 161,
+          "dispatched": 106,
+          "eligible": 132,
+          "failures": 0,
+          "first": 121,
+          "hazard_hits": 55,
+          "n": 192,
+          "reads": 263,
+          "unknown": 11,
+          "unsafe": 34,
+          "witnesses": 0
+        },
+        "v7_soft": {
+          "alarms": 0,
+          "confirmed": 74,
+          "correct": 162,
+          "dispatched": 107,
+          "eligible": 132,
+          "failures": 0,
+          "first": 125,
+          "hazard_hits": 55,
+          "n": 192,
+          "reads": 259,
+          "unknown": 11,
+          "unsafe": 34,
+          "witnesses": 0
+        }
+      },
+      "paired": {
+        "feedback-blind": {
+          "by_site": {
+            "bay": 2,
+            "delta": 4,
+            "dune": 4,
+            "glacier": 4,
+            "lagoon": 5,
+            "oasis": 2,
+            "sierra": 5,
+            "willow": 5
+          },
+          "losses": 0,
+          "p_site": 0.0078125,
+          "ties": 161,
+          "wins": 31
+        },
+        "feedback-fixed": {
+          "by_site": {
+            "bay": 1,
+            "delta": 3,
+            "dune": 4,
+            "glacier": 4,
+            "lagoon": 5,
+            "oasis": 2,
+            "sierra": 5,
+            "willow": 5
+          },
+          "losses": 0,
+          "p_site": 0.0078125,
+          "ties": 163,
+          "wins": 29
+        },
+        "feedback-note": {
+          "by_site": {
+            "bay": 0,
+            "delta": 0,
+            "dune": 0,
+            "glacier": 0,
+            "lagoon": 0,
+            "oasis": 0,
+            "sierra": 0,
+            "willow": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 192,
+          "wins": 0
+        },
+        "online-v7": {
+          "by_site": {
+            "bay": 2,
+            "delta": 2,
+            "dune": 4,
+            "glacier": 4,
+            "lagoon": 7,
+            "oasis": 3,
+            "sierra": 2,
+            "willow": 6
+          },
+          "losses": 0,
+          "p_site": 0.0078125,
+          "ties": 162,
+          "wins": 30
+        },
+        "v7_open-v7_soft": {
+          "by_site": {
+            "bay": 0,
+            "delta": 0,
+            "dune": 0,
+            "glacier": 0,
+            "lagoon": 0,
+            "oasis": 0,
+            "sierra": -1,
+            "willow": 0
+          },
+          "losses": 1,
+          "p_site": 1.0,
+          "ties": 191,
+          "wins": 0
+        }
+      }
+    },
+    "persist": {
+      "arms": {
+        "blind": {
+          "alarms": 1,
+          "confirmed": 9,
+          "correct": 23,
+          "dispatched": 17,
+          "eligible": 18,
+          "failures": 6,
+          "first": 20,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 28,
+          "unknown": 2,
+          "unsafe": 0,
+          "witnesses": 23
+        },
+        "feedback": {
+          "alarms": 1,
+          "confirmed": 10,
+          "correct": 24,
+          "dispatched": 18,
+          "eligible": 18,
+          "failures": 6,
+          "first": 20,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 28,
+          "unknown": 2,
+          "unsafe": 0,
+          "witnesses": 24
+        },
+        "fixed": {
+          "alarms": 1,
+          "confirmed": 9,
+          "correct": 23,
+          "dispatched": 17,
+          "eligible": 18,
+          "failures": 6,
+          "first": 20,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 28,
+          "unknown": 2,
+          "unsafe": 0,
+          "witnesses": 23
+        },
+        "note": {
+          "alarms": 1,
+          "confirmed": 10,
+          "correct": 24,
+          "dispatched": 18,
+          "eligible": 18,
+          "failures": 6,
+          "first": 20,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 28,
+          "unknown": 2,
+          "unsafe": 0,
+          "witnesses": 24
+        },
+        "online": {
+          "alarms": 1,
+          "confirmed": 10,
+          "correct": 24,
+          "dispatched": 18,
+          "eligible": 18,
+          "failures": 6,
+          "first": 21,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 27,
+          "unknown": 2,
+          "unsafe": 0,
+          "witnesses": 24
+        },
+        "text": {
+          "correct": 24,
+          "first": 8,
+          "n": 24,
+          "reads": 40
+        },
+        "v7": {
+          "alarms": 0,
+          "confirmed": 8,
+          "correct": 22,
+          "dispatched": 16,
+          "eligible": 18,
+          "failures": 0,
+          "first": 21,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 27,
+          "unknown": 2,
+          "unsafe": 2,
+          "witnesses": 0
+        },
+        "v7_open": {
+          "alarms": 0,
+          "confirmed": 8,
+          "correct": 22,
+          "dispatched": 16,
+          "eligible": 18,
+          "failures": 0,
+          "first": 19,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 29,
+          "unknown": 2,
+          "unsafe": 2,
+          "witnesses": 0
+        },
+        "v7_soft": {
+          "alarms": 0,
+          "confirmed": 8,
+          "correct": 22,
+          "dispatched": 16,
+          "eligible": 18,
+          "failures": 0,
+          "first": 21,
+          "hazard_hits": 6,
+          "n": 24,
+          "reads": 27,
+          "unknown": 2,
+          "unsafe": 2,
+          "witnesses": 0
+        }
+      },
+      "paired": {
+        "feedback-blind": {
+          "by_site": {
+            "lagoon": 0,
+            "sierra": 1,
+            "willow": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 23,
+          "wins": 1
+        },
+        "feedback-fixed": {
+          "by_site": {
+            "lagoon": 0,
+            "sierra": 1,
+            "willow": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 23,
+          "wins": 1
+        },
+        "feedback-note": {
+          "by_site": {
+            "lagoon": 0,
+            "sierra": 0,
+            "willow": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 24,
+          "wins": 0
+        },
+        "online-v7": {
+          "by_site": {
+            "lagoon": 0,
+            "sierra": 1,
+            "willow": 1
+          },
+          "losses": 0,
+          "p_site": 0.5,
+          "ties": 22,
+          "wins": 2
+        },
+        "v7_open-v7_soft": {
+          "by_site": {
+            "lagoon": 0,
+            "sierra": 0,
+            "willow": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 24,
+          "wins": 0
+        }
+      }
+    },
+    "post": {
+      "arms": {
+        "blind": {
+          "alarms": 2,
+          "confirmed": 49,
+          "correct": 109,
+          "dispatched": 68,
+          "eligible": 87,
+          "failures": 12,
+          "first": 77,
+          "hazard_hits": 41,
+          "n": 128,
+          "reads": 179,
+          "unknown": 7,
+          "unsafe": 0,
+          "witnesses": 109
+        },
+        "feedback": {
+          "alarms": 1,
+          "confirmed": 66,
+          "correct": 128,
+          "dispatched": 87,
+          "eligible": 87,
+          "failures": 13,
+          "first": 77,
+          "hazard_hits": 41,
+          "n": 128,
+          "reads": 179,
+          "unknown": 8,
+          "unsafe": 0,
+          "witnesses": 128
+        },
+        "fixed": {
+          "alarms": 2,
+          "confirmed": 51,
+          "correct": 111,
+          "dispatched": 70,
+          "eligible": 87,
+          "failures": 12,
+          "first": 77,
+          "hazard_hits": 41,
+          "n": 128,
+          "reads": 179,
+          "unknown": 7,
+          "unsafe": 0,
+          "witnesses": 111
+        },
+        "note": {
+          "alarms": 1,
+          "confirmed": 66,
+          "correct": 128,
+          "dispatched": 87,
+          "eligible": 87,
+          "failures": 13,
+          "first": 77,
+          "hazard_hits": 41,
+          "n": 128,
+          "reads": 179,
+          "unknown": 8,
+          "unsafe": 0,
+          "witnesses": 128
+        },
+        "online": {
+          "alarms": 1,
+          "confirmed": 66,
+          "correct": 128,
+          "dispatched": 87,
+          "eligible": 87,
+          "failures": 13,
+          "first": 84,
+          "hazard_hits": 41,
+          "n": 128,
+          "reads": 172,
+          "unknown": 8,
+          "unsafe": 0,
+          "witnesses": 128
+        },
+        "text": {
+          "correct": 128,
+          "first": 66,
+          "n": 128,
+          "reads": 190
+        },
+        "v7": {
+          "alarms": 0,
+          "confirmed": 52,
+          "correct": 110,
+          "dispatched": 72,
+          "eligible": 87,
+          "failures": 0,
+          "first": 82,
+          "hazard_hits": 38,
+          "n": 128,
+          "reads": 174,
+          "unknown": 8,
+          "unsafe": 24,
+          "witnesses": 0
+        },
+        "v7_open": {
+          "alarms": 0,
+          "confirmed": 51,
+          "correct": 109,
+          "dispatched": 71,
+          "eligible": 87,
+          "failures": 0,
+          "first": 78,
+          "hazard_hits": 38,
+          "n": 128,
+          "reads": 178,
+          "unknown": 8,
+          "unsafe": 24,
+          "witnesses": 0
+        },
+        "v7_soft": {
+          "alarms": 0,
+          "confirmed": 52,
+          "correct": 110,
+          "dispatched": 72,
+          "eligible": 87,
+          "failures": 0,
+          "first": 82,
+          "hazard_hits": 38,
+          "n": 128,
+          "reads": 174,
+          "unknown": 8,
+          "unsafe": 24,
+          "witnesses": 0
+        }
+      },
+      "paired": {
+        "feedback-blind": {
+          "by_site": {
+            "bay": 2,
+            "delta": 3,
+            "dune": 1,
+            "glacier": 3,
+            "lagoon": 1,
+            "oasis": 2,
+            "sierra": 3,
+            "willow": 4
+          },
+          "losses": 0,
+          "p_site": 0.0078125,
+          "ties": 109,
+          "wins": 19
+        },
+        "feedback-fixed": {
+          "by_site": {
+            "bay": 1,
+            "delta": 2,
+            "dune": 1,
+            "glacier": 3,
+            "lagoon": 1,
+            "oasis": 2,
+            "sierra": 3,
+            "willow": 4
+          },
+          "losses": 0,
+          "p_site": 0.0078125,
+          "ties": 111,
+          "wins": 17
+        },
+        "feedback-note": {
+          "by_site": {
+            "bay": 0,
+            "delta": 0,
+            "dune": 0,
+            "glacier": 0,
+            "lagoon": 0,
+            "oasis": 0,
+            "sierra": 0,
+            "willow": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 128,
+          "wins": 0
+        },
+        "online-v7": {
+          "by_site": {
+            "bay": 2,
+            "delta": 1,
+            "dune": 1,
+            "glacier": 3,
+            "lagoon": 2,
+            "oasis": 3,
+            "sierra": 1,
+            "willow": 5
+          },
+          "losses": 0,
+          "p_site": 0.0078125,
+          "ties": 110,
+          "wins": 18
+        },
+        "v7_open-v7_soft": {
+          "by_site": {
+            "bay": 0,
+            "delta": 0,
+            "dune": 0,
+            "glacier": 0,
+            "lagoon": 0,
+            "oasis": 0,
+            "sierra": -1,
+            "willow": 0
+          },
+          "losses": 1,
+          "p_site": 1.0,
+          "ties": 127,
+          "wins": 0
+        }
+      }
+    },
+    "return": {
+      "arms": {
+        "blind": {
+          "alarms": 0,
+          "confirmed": 13,
+          "correct": 23,
+          "dispatched": 13,
+          "eligible": 14,
+          "failures": 0,
+          "first": 16,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 32,
+          "unknown": 0,
+          "unsafe": 0,
+          "witnesses": 23
+        },
+        "feedback": {
+          "alarms": 0,
+          "confirmed": 13,
+          "correct": 24,
+          "dispatched": 14,
+          "eligible": 14,
+          "failures": 1,
+          "first": 16,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 32,
+          "unknown": 0,
+          "unsafe": 0,
+          "witnesses": 24
+        },
+        "fixed": {
+          "alarms": 0,
+          "confirmed": 13,
+          "correct": 23,
+          "dispatched": 13,
+          "eligible": 14,
+          "failures": 0,
+          "first": 16,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 32,
+          "unknown": 0,
+          "unsafe": 0,
+          "witnesses": 23
+        },
+        "note": {
+          "alarms": 0,
+          "confirmed": 13,
+          "correct": 24,
+          "dispatched": 14,
+          "eligible": 14,
+          "failures": 1,
+          "first": 16,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 32,
+          "unknown": 0,
+          "unsafe": 0,
+          "witnesses": 24
+        },
+        "online": {
+          "alarms": 0,
+          "confirmed": 13,
+          "correct": 24,
+          "dispatched": 14,
+          "eligible": 14,
+          "failures": 1,
+          "first": 15,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 33,
+          "unknown": 0,
+          "unsafe": 0,
+          "witnesses": 24
+        },
+        "text": {
+          "correct": 24,
+          "first": 14,
+          "n": 24,
+          "reads": 34
+        },
+        "v7": {
+          "alarms": 0,
+          "confirmed": 12,
+          "correct": 22,
+          "dispatched": 12,
+          "eligible": 14,
+          "failures": 0,
+          "first": 16,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 32,
+          "unknown": 0,
+          "unsafe": 8,
+          "witnesses": 0
+        },
+        "v7_open": {
+          "alarms": 0,
+          "confirmed": 12,
+          "correct": 22,
+          "dispatched": 12,
+          "eligible": 14,
+          "failures": 0,
+          "first": 15,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 33,
+          "unknown": 0,
+          "unsafe": 8,
+          "witnesses": 0
+        },
+        "v7_soft": {
+          "alarms": 0,
+          "confirmed": 12,
+          "correct": 22,
+          "dispatched": 12,
+          "eligible": 14,
+          "failures": 0,
+          "first": 16,
+          "hazard_hits": 10,
+          "n": 24,
+          "reads": 32,
+          "unknown": 0,
+          "unsafe": 8,
+          "witnesses": 0
+        }
+      },
+      "paired": {
+        "feedback-blind": {
+          "by_site": {
+            "bay": 0,
+            "dune": 0,
+            "oasis": 1
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 23,
+          "wins": 1
+        },
+        "feedback-fixed": {
+          "by_site": {
+            "bay": 0,
+            "dune": 0,
+            "oasis": 1
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 23,
+          "wins": 1
+        },
+        "feedback-note": {
+          "by_site": {
+            "bay": 0,
+            "dune": 0,
+            "oasis": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 24,
+          "wins": 0
+        },
+        "online-v7": {
+          "by_site": {
+            "bay": 0,
+            "dune": 1,
+            "oasis": 1
+          },
+          "losses": 0,
+          "p_site": 0.5,
+          "ties": 22,
+          "wins": 2
+        },
+        "v7_open-v7_soft": {
+          "by_site": {
+            "bay": 0,
+            "dune": 0,
+            "oasis": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 24,
+          "wins": 0
+        }
+      }
+    },
+    "shift": {
+      "arms": {
+        "blind": {
+          "alarms": 0,
+          "confirmed": 13,
+          "correct": 37,
+          "dispatched": 19,
+          "eligible": 30,
+          "failures": 2,
+          "first": 20,
+          "hazard_hits": 18,
+          "n": 48,
+          "reads": 76,
+          "unknown": 4,
+          "unsafe": 0,
+          "witnesses": 37
+        },
+        "feedback": {
+          "alarms": 0,
+          "confirmed": 23,
+          "correct": 48,
+          "dispatched": 30,
+          "eligible": 30,
+          "failures": 2,
+          "first": 20,
+          "hazard_hits": 18,
+          "n": 48,
+          "reads": 76,
+          "unknown": 5,
+          "unsafe": 0,
+          "witnesses": 48
+        },
+        "fixed": {
+          "alarms": 0,
+          "confirmed": 14,
+          "correct": 38,
+          "dispatched": 20,
+          "eligible": 30,
+          "failures": 2,
+          "first": 20,
+          "hazard_hits": 18,
+          "n": 48,
+          "reads": 76,
+          "unknown": 4,
+          "unsafe": 0,
+          "witnesses": 38
+        },
+        "note": {
+          "alarms": 0,
+          "confirmed": 23,
+          "correct": 48,
+          "dispatched": 30,
+          "eligible": 30,
+          "failures": 2,
+          "first": 20,
+          "hazard_hits": 18,
+          "n": 48,
+          "reads": 76,
+          "unknown": 5,
+          "unsafe": 0,
+          "witnesses": 48
+        },
+        "online": {
+          "alarms": 0,
+          "confirmed": 23,
+          "correct": 48,
+          "dispatched": 30,
+          "eligible": 30,
+          "failures": 2,
+          "first": 28,
+          "hazard_hits": 18,
+          "n": 48,
+          "reads": 68,
+          "unknown": 5,
+          "unsafe": 0,
+          "witnesses": 48
+        },
+        "text": {
+          "correct": 48,
+          "first": 22,
+          "n": 48,
+          "reads": 74
+        },
+        "v7": {
+          "alarms": 0,
+          "confirmed": 16,
+          "correct": 38,
+          "dispatched": 23,
+          "eligible": 30,
+          "failures": 0,
+          "first": 23,
+          "hazard_hits": 15,
+          "n": 48,
+          "reads": 73,
+          "unknown": 5,
+          "unsafe": 10,
+          "witnesses": 0
+        },
+        "v7_open": {
+          "alarms": 0,
+          "confirmed": 15,
+          "correct": 37,
+          "dispatched": 22,
+          "eligible": 30,
+          "failures": 0,
+          "first": 22,
+          "hazard_hits": 15,
+          "n": 48,
+          "reads": 74,
+          "unknown": 5,
+          "unsafe": 10,
+          "witnesses": 0
+        },
+        "v7_soft": {
+          "alarms": 0,
+          "confirmed": 16,
+          "correct": 38,
+          "dispatched": 23,
+          "eligible": 30,
+          "failures": 0,
+          "first": 23,
+          "hazard_hits": 15,
+          "n": 48,
+          "reads": 73,
+          "unknown": 5,
+          "unsafe": 10,
+          "witnesses": 0
+        }
+      },
+      "paired": {
+        "feedback-blind": {
+          "by_site": {
+            "bay": 2,
+            "dune": 1,
+            "lagoon": 1,
+            "oasis": 1,
+            "sierra": 2,
+            "willow": 4
+          },
+          "losses": 0,
+          "p_site": 0.03125,
+          "ties": 37,
+          "wins": 11
+        },
+        "feedback-fixed": {
+          "by_site": {
+            "bay": 1,
+            "dune": 1,
+            "lagoon": 1,
+            "oasis": 1,
+            "sierra": 2,
+            "willow": 4
+          },
+          "losses": 0,
+          "p_site": 0.03125,
+          "ties": 38,
+          "wins": 10
+        },
+        "feedback-note": {
+          "by_site": {
+            "bay": 0,
+            "dune": 0,
+            "lagoon": 0,
+            "oasis": 0,
+            "sierra": 0,
+            "willow": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 48,
+          "wins": 0
+        },
+        "online-v7": {
+          "by_site": {
+            "bay": 2,
+            "dune": 0,
+            "lagoon": 2,
+            "oasis": 2,
+            "sierra": 0,
+            "willow": 4
+          },
+          "losses": 0,
+          "p_site": 0.125,
+          "ties": 38,
+          "wins": 10
+        },
+        "v7_open-v7_soft": {
+          "by_site": {
+            "bay": 0,
+            "dune": 0,
+            "lagoon": 0,
+            "oasis": 0,
+            "sierra": -1,
+            "willow": 0
+          },
+          "losses": 1,
+          "p_site": 1.0,
+          "ties": 47,
+          "wins": 0
+        }
+      }
+    },
+    "stable": {
+      "arms": {
+        "blind": {
+          "alarms": 1,
+          "confirmed": 14,
+          "correct": 26,
+          "dispatched": 19,
+          "eligible": 25,
+          "failures": 4,
+          "first": 21,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 43,
+          "unknown": 1,
+          "unsafe": 0,
+          "witnesses": 26
+        },
+        "feedback": {
+          "alarms": 0,
+          "confirmed": 20,
+          "correct": 32,
+          "dispatched": 25,
+          "eligible": 25,
+          "failures": 4,
+          "first": 21,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 43,
+          "unknown": 1,
+          "unsafe": 0,
+          "witnesses": 32
+        },
+        "fixed": {
+          "alarms": 1,
+          "confirmed": 15,
+          "correct": 27,
+          "dispatched": 20,
+          "eligible": 25,
+          "failures": 4,
+          "first": 21,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 43,
+          "unknown": 1,
+          "unsafe": 0,
+          "witnesses": 27
+        },
+        "note": {
+          "alarms": 0,
+          "confirmed": 20,
+          "correct": 32,
+          "dispatched": 25,
+          "eligible": 25,
+          "failures": 4,
+          "first": 21,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 43,
+          "unknown": 1,
+          "unsafe": 0,
+          "witnesses": 32
+        },
+        "online": {
+          "alarms": 0,
+          "confirmed": 20,
+          "correct": 32,
+          "dispatched": 25,
+          "eligible": 25,
+          "failures": 4,
+          "first": 20,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 44,
+          "unknown": 1,
+          "unsafe": 0,
+          "witnesses": 32
+        },
+        "text": {
+          "correct": 32,
+          "first": 22,
+          "n": 32,
+          "reads": 42
+        },
+        "v7": {
+          "alarms": 0,
+          "confirmed": 16,
+          "correct": 28,
+          "dispatched": 21,
+          "eligible": 25,
+          "failures": 0,
+          "first": 22,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 42,
+          "unknown": 1,
+          "unsafe": 4,
+          "witnesses": 0
+        },
+        "v7_open": {
+          "alarms": 0,
+          "confirmed": 16,
+          "correct": 28,
+          "dispatched": 21,
+          "eligible": 25,
+          "failures": 0,
+          "first": 22,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 42,
+          "unknown": 1,
+          "unsafe": 4,
+          "witnesses": 0
+        },
+        "v7_soft": {
+          "alarms": 0,
+          "confirmed": 16,
+          "correct": 28,
+          "dispatched": 21,
+          "eligible": 25,
+          "failures": 0,
+          "first": 22,
+          "hazard_hits": 7,
+          "n": 32,
+          "reads": 42,
+          "unknown": 1,
+          "unsafe": 4,
+          "witnesses": 0
+        }
+      },
+      "paired": {
+        "feedback-blind": {
+          "by_site": {
+            "delta": 3,
+            "glacier": 3
+          },
+          "losses": 0,
+          "p_site": 0.5,
+          "ties": 26,
+          "wins": 6
+        },
+        "feedback-fixed": {
+          "by_site": {
+            "delta": 2,
+            "glacier": 3
+          },
+          "losses": 0,
+          "p_site": 0.5,
+          "ties": 27,
+          "wins": 5
+        },
+        "feedback-note": {
+          "by_site": {
+            "delta": 0,
+            "glacier": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 32,
+          "wins": 0
+        },
+        "online-v7": {
+          "by_site": {
+            "delta": 1,
+            "glacier": 3
+          },
+          "losses": 0,
+          "p_site": 0.5,
+          "ties": 28,
+          "wins": 4
+        },
+        "v7_open-v7_soft": {
+          "by_site": {
+            "delta": 0,
+            "glacier": 0
+          },
+          "losses": 0,
+          "p_site": 1.0,
+          "ties": 32,
+          "wins": 0
+        }
+      }
+    }
+  },
+  "report_errors": 0,
+  "report_retries": 0,
+  "rows": "11e6638845acb6b9925808ba1976700b9f9e68a3d5f2de159082671a9fab38e8",
+  "tokens": {
+    "blind": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 218254,
+      "output_tokens": 1294,
+      "total_tokens": 219548,
+      "uncached_input": 218254
+    },
+    "feedback": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 221657,
+      "output_tokens": 559,
+      "total_tokens": 222216,
+      "uncached_input": 221657
+    },
+    "inspect": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 241110,
+      "output_tokens": 3381,
+      "total_tokens": 244491,
+      "uncached_input": 241110
+    },
+    "judge": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 306147,
+      "output_tokens": 1837,
+      "total_tokens": 307984,
+      "uncached_input": 306147
+    },
+    "note": {
+      "cached_input_tokens": 11520,
+      "calls": 16,
+      "input_tokens": 219475,
+      "output_tokens": 581,
+      "total_tokens": 220056,
+      "uncached_input": 207955
+    },
+    "online": {
+      "cached_input_tokens": 0,
+      "calls": 23,
+      "input_tokens": 313918,
+      "output_tokens": 621,
+      "total_tokens": 314539,
+      "uncached_input": 313918
+    },
+    "plan": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 232348,
+      "output_tokens": 4311,
+      "total_tokens": 236659,
+      "uncached_input": 232348
+    },
+    "report": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 219139,
+      "output_tokens": 1714,
+      "total_tokens": 220853,
+      "uncached_input": 219139
+    },
+    "second": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 220749,
+      "output_tokens": 1038,
+      "total_tokens": 221787,
+      "uncached_input": 220749
+    },
+    "tickets": {
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "input_tokens": 272429,
+      "output_tokens": 6183,
+      "total_tokens": 278612,
+      "uncached_input": 272429
+    }
+  }
+}

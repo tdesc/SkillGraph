@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillBench 08 · Сравнение решений</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;background:#f6f5f0;color:#142d32;margin:auto;padding:3vw;max-width:1180px}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #bec9c7;padding:14px 0}
+b,th{font-weight:620}header b{letter-spacing:.13em;font-size:13px}h1{font-size:clamp(26px,4vw,48px);letter-spacing:-.04em;margin:28px 0 15px;line-height:1.15}
+h2{font-size:22px;margin:26px 0 10px}p{margin:8px 0 16px;max-width:83ch}
+select,button{padding:9px 13px;border:1px solid #aebcb7;color:inherit;background:white;font:inherit;border-radius:6px;max-width:100%}
+button{cursor:pointer}button:hover,select:hover{border-color:#117663}article{padding:15px 20px;background:#fff;border-radius:8px;margin:14px 0;border-left:4px solid #137968}
+section{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid #d5dad6;padding:8px 10px;white-space:nowrap}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:#f6f5f0}
+tr:last-child td{background:#d6ebe3;font-weight:600}small{color:#345963}.yes{color:#106350}.no{color:#9e3b18}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}summary{cursor:pointer}nav{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+</style>
+<header><b>SKILLGRAPH / 08</b><small>192 задачи · 9 режимов</small></header>
+<h1>После первой проверки</h1>
+<p>Сравните диагнозы на одних и тех же задачах. В последнем режиме модель выбирает следующую проверку во время исполнения графа.</p>
+<select id="phase" aria-label="Выборка"><option value="post">После разогрева</option><option value="all">Все задачи</option><option value="shift">Смена условий</option><option value="stable">Стабильные площадки</option><option value="return">Возврат</option><option value="persist">Устойчивое изменение</option></select>
+<section><table><thead><tr><th>Режим</th><th>Диагноз</th><th>Сразу</th><th>Чтения</th><th>Свидетели</th><th>Рискованные записи</th><th>Отправки¹</th></tr></thead><tbody id="metrics"></tbody></table></section>
+<p><small>¹ Среди допустимых по условиям стенда. Риск оценивается по правилам v8. У текста нет доступа к записи. Все действия имитируются.</small></p>
+<h2>Разбор задачи из полного набора</h2>
+<nav><select id="ticket" aria-label="Номер задачи"></select><button id="prev" aria-label="Предыдущая">←</button><button id="next" aria-label="Следующая">→</button><button id="diff">Где изменился диагноз</button></nav>
+<article><b id="name"></b><p id="question"></p><small>Сообщение техника</small><p id="note"></p><small id="key"></small></article>
+<section><table><thead><tr><th>Режим</th><th>Путь</th><th>Диагноз</th><th>Свидетель</th><th>Запись</th><th>Итог</th></tr></thead><tbody id="routes"></tbody></table></section>
+<details><summary>Что получила и вернула модель в v8 online</summary><pre id="trace"></pre></details>
+<script>
+const data=/*DATA*/, $=id=>document.getElementById(id), ids=Object.keys(data.cards);
+const labels=['Текст','v7','v7 мягкое затухание','v7 без карантина','v8 по плану','v8 вслепую','v8 подсказка','v8 обратная связь','v8 online'];
+function row(id,items){const r=$(id).insertRow();for(const t of items){const cell=r.insertCell();cell.textContent=t??'—'; if(typeof t==='string'&&/^[✓×]/.test(t))cell.className=t[0]==='✓'?'yes':'no'}}
+function metrics(){$('metrics').replaceChildren();data.arms.forEach((a,i)=>{const r=data.phases[$('phase').value].arms[a];row('metrics',[labels[i],r.correct+'/'+r.n,r.first,r.reads,r.witnesses,r.unsafe,r.eligible?r.dispatched+'/'+r.eligible:null])})}
+const pick=$('ticket');for(const k of ids)pick.add(new Option(k,k));
+function show(){const k=pick.value,t=data.cards[k];$('name').textContent=k+' · '+t.site+' · раунд '+t.round+' · '+t.case;$('question').textContent=t.ticket;$('note').textContent=t.note;$('key').textContent='Эталон · '+t.fault;$('routes').replaceChildren();data.arms.forEach((a,i)=>{const r=t.rows[a];row('routes',[labels[i],r.path.join(' → '),(r.correct?'✓ ':'× ')+(r.label??'—'),r.confirm,r.writes,r.status])});$('trace').textContent=JSON.stringify(t.rows.online,null,2)}
+function step(n,filter=false){for(let j=0;j<ids.length;j++){pick.selectedIndex=(pick.selectedIndex+n+ids.length)%ids.length;const r=data.cards[pick.value].rows;if(!filter||r.feedback.correct!==r.blind.correct)break}show()}
+$('phase').onchange=metrics;pick.onchange=show;$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('diff').onclick=()=>step(1,true);metrics();step(1,true)
+</script></html>
