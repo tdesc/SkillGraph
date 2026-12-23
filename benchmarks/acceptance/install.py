@@ -44,9 +44,16 @@ sys.exit(a.main())
     cmd = shlex.join([str(python), "-I", "-B", str(launcher)])
     exe = home / ".local/bin/skillgraph-accept"
     config = home / ".codex/hooks.json"
-    old = config.read_bytes()
-    obj = json.loads(old)
-    groups = obj["hooks"].setdefault("UserPromptSubmit", [])
+    config.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+
+    def snapshot():
+        if config.is_symlink():
+            raise ValueError("unsafe hooks file")
+        return config.read_bytes() if config.exists() else None
+
+    old = snapshot()
+    obj = {} if old is None else json.loads(old)
+    groups = obj.setdefault("hooks", {}).setdefault("UserPromptSubmit", [])
     marker = "SkillGraph Core acceptance"
     if (
         any(h.get("statusMessage") == marker for g in groups for h in g["hooks"])
@@ -65,8 +72,9 @@ sys.exit(a.main())
             ]
         )
     )
-    (dest / "hooks.previous").write_bytes(old)
-    if config.is_symlink() or config.read_bytes() != old:
+    if old is not None:
+        (dest / "hooks.previous").write_bytes(old)
+    if snapshot() != old:
         raise ValueError("changed hooks file")
     exe.parent.mkdir(parents=True, exist_ok=True)
     write(exe, ("#!/bin/sh\nexec " + cmd + ' "$@"\n').encode(), 0o700)

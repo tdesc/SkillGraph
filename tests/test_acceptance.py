@@ -51,3 +51,27 @@ def test_study(capsys):
     assert [r.split()[:4] for r in rows[1:]] == [
         [n, "0", "0", "72"] for n in ("script", "text", "graph", "hybrid")
     ]
+
+
+@pytest.mark.parametrize(
+    "old", [None, {}, {"hooks": {"Stop": [{"hooks": []}]}, "extra": 1}]
+)
+def test_first_install(tmp_path, old, capsys):
+    from pathlib import Path
+    from benchmarks.acceptance.install import install
+
+    config = tmp_path / ".codex/hooks.json"
+    if old is not None:
+        config.parent.mkdir()
+        config.write_text(json.dumps(old))
+    install(tmp_path, Path("/bin/python"))
+    release = Path(capsys.readouterr().out.strip())
+    previous = release / "hooks.previous"
+    assert previous.exists() == (old is not None)
+    if old is not None:
+        assert json.loads(previous.read_bytes()) == old
+    saved = json.loads(config.read_bytes())
+    assert len(saved["hooks"].pop("UserPromptSubmit")) == 1
+    assert saved == (old or {"hooks": {}})
+    with pytest.raises(ValueError, match="already installed"):
+        install(tmp_path, Path("/bin/python"))

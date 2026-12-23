@@ -4,7 +4,7 @@ Install from a trusted checkout in the Python environment that runs SkillGraph.
 Pass the absolute path of a stable Python launcher. This creates a private
 package snapshot, a local executable and one UserPromptSubmit command in
 ~/.codex/hooks.json. Back up the configuration first. The installer stores
-the previous file beside the snapshot. It refuses to overwrite an installation.
+the previous file beside the snapshot when one exists. On first install it creates the hooks file. It refuses to overwrite an installation.
 
 ```sh
 python -m benchmarks.acceptance.install /absolute/path/to/python
