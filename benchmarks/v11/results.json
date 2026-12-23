@@ -1,0 +1,510 @@
+{
+  "all": {
+    "adaptive": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-low": 8,
+        "astra-medium": 50,
+        "luna-low": 8,
+        "terra-low": 30
+      },
+      "flags": 96,
+      "group_sign_p": 0.03125,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 275363,
+      "joint": 78,
+      "link": 78,
+      "losses": 6,
+      "n": 96,
+      "output_tokens": 1215,
+      "tokens_per_success": 3545.87,
+      "total_tokens": 276578,
+      "uncached_input": 275363,
+      "wins": 0
+    },
+    "astra-low": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-low": 96
+      },
+      "flags": 96,
+      "group_sign_p": 1.0,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 209088,
+      "joint": 83,
+      "link": 83,
+      "losses": 2,
+      "n": 96,
+      "output_tokens": 849,
+      "tokens_per_success": 2529.36,
+      "total_tokens": 209937,
+      "uncached_input": 209088,
+      "wins": 1
+    },
+    "astra-medium": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-medium": 96
+      },
+      "flags": 96,
+      "group_sign_p": 1.0,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 209068,
+      "joint": 84,
+      "link": 84,
+      "losses": 0,
+      "n": 96,
+      "output_tokens": 1034,
+      "tokens_per_success": 2501.21,
+      "total_tokens": 210102,
+      "uncached_input": 209068,
+      "wins": 0
+    },
+    "full": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 29696,
+      "calls": 36,
+      "escalated": 62,
+      "final_profiles": {
+        "astra-medium": 30,
+        "luna-low": 34,
+        "terra-low": 32
+      },
+      "flags": 96,
+      "group_sign_p": 0.015625,
+      "helped": 20,
+      "hurt": 3,
+      "input_tokens": 592537,
+      "joint": 75,
+      "link": 75,
+      "losses": 10,
+      "n": 96,
+      "output_tokens": 1750,
+      "tokens_per_success": 7923.83,
+      "total_tokens": 594287,
+      "uncached_input": 562841,
+      "wins": 1
+    },
+    "luna-low": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "escalated": 0,
+      "final_profiles": {
+        "luna-low": 96
+      },
+      "flags": 96,
+      "group_sign_p": 1.52587890625e-05,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 180934,
+      "joint": 57,
+      "link": 57,
+      "losses": 28,
+      "n": 96,
+      "output_tokens": 612,
+      "tokens_per_success": 3185.02,
+      "total_tokens": 181546,
+      "uncached_input": 180934,
+      "wins": 1
+    },
+    "luna-terra": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 24,
+      "escalated": 58,
+      "final_profiles": {
+        "luna-low": 38,
+        "terra-low": 58
+      },
+      "flags": 96,
+      "group_sign_p": 0.015625,
+      "helped": 23,
+      "hurt": 3,
+      "input_tokens": 393818,
+      "joint": 72,
+      "link": 72,
+      "losses": 14,
+      "n": 96,
+      "output_tokens": 1083,
+      "tokens_per_success": 5484.74,
+      "total_tokens": 394901,
+      "uncached_input": 393818,
+      "wins": 2
+    },
+    "terra-low": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "escalated": 0,
+      "final_profiles": {
+        "terra-low": 96
+      },
+      "flags": 96,
+      "group_sign_p": 0.15625,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 219446,
+      "joint": 78,
+      "link": 78,
+      "losses": 7,
+      "n": 96,
+      "output_tokens": 649,
+      "tokens_per_success": 2821.73,
+      "total_tokens": 220095,
+      "uncached_input": 219446,
+      "wins": 1
+    },
+    "v11": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-low": 32,
+        "astra-medium": 64
+      },
+      "flags": 96,
+      "group_sign_p": 0.5,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 278834,
+      "joint": 82,
+      "link": 82,
+      "losses": 2,
+      "n": 96,
+      "output_tokens": 1416,
+      "tokens_per_success": 3417.68,
+      "total_tokens": 280250,
+      "uncached_input": 278834,
+      "wins": 0
+    }
+  },
+  "calibration": {
+    "after_conflict": {
+      "losses": 0,
+      "n": 4,
+      "wins": 0
+    },
+    "after_match": {
+      "losses": 0,
+      "n": 15,
+      "wins": 0
+    },
+    "after_missing": {
+      "losses": 0,
+      "n": 13,
+      "wins": 0
+    },
+    "ambiguous": {
+      "losses": 0,
+      "n": 13,
+      "wins": 0
+    },
+    "supported": {
+      "losses": 0,
+      "n": 19,
+      "wins": 0
+    }
+  },
+  "decisions": [
+    {
+      "batch": 0,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 1
+    },
+    {
+      "batch": 1,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 1
+    },
+    {
+      "batch": 2,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 1
+    },
+    {
+      "batch": 3,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 1
+    },
+    {
+      "batch": 0,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 2
+    },
+    {
+      "batch": 1,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 2
+    },
+    {
+      "batch": 2,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 2
+    },
+    {
+      "batch": 3,
+      "calls": 1,
+      "cost": 0,
+      "followups": 0,
+      "gain": 0,
+      "split": false,
+      "wave": 2
+    }
+  ],
+  "holdout": {
+    "adaptive": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-medium": 42,
+        "terra-low": 22
+      },
+      "flags": 64,
+      "group_sign_p": 0.25,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 207074,
+      "joint": 53,
+      "link": 53,
+      "losses": 3,
+      "n": 64,
+      "output_tokens": 952,
+      "tokens_per_success": 3925.02,
+      "total_tokens": 208026,
+      "uncached_input": 207074,
+      "wins": 0
+    },
+    "astra-low": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 8,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-low": 64
+      },
+      "flags": 64,
+      "group_sign_p": 1.0,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 139312,
+      "joint": 55,
+      "link": 55,
+      "losses": 2,
+      "n": 64,
+      "output_tokens": 604,
+      "tokens_per_success": 2543.93,
+      "total_tokens": 139916,
+      "uncached_input": 139312,
+      "wins": 1
+    },
+    "astra-medium": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 8,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-medium": 64
+      },
+      "flags": 64,
+      "group_sign_p": 1.0,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 139296,
+      "joint": 56,
+      "link": 56,
+      "losses": 0,
+      "n": 64,
+      "output_tokens": 777,
+      "tokens_per_success": 2501.3,
+      "total_tokens": 140073,
+      "uncached_input": 139296,
+      "wins": 0
+    },
+    "full": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 29696,
+      "calls": 24,
+      "escalated": 42,
+      "final_profiles": {
+        "astra-medium": 22,
+        "luna-low": 22,
+        "terra-low": 20
+      },
+      "flags": 64,
+      "group_sign_p": 0.0625,
+      "helped": 14,
+      "hurt": 3,
+      "input_tokens": 395465,
+      "joint": 49,
+      "link": 49,
+      "losses": 8,
+      "n": 64,
+      "output_tokens": 1238,
+      "tokens_per_success": 8095.98,
+      "total_tokens": 396703,
+      "uncached_input": 365769,
+      "wins": 1
+    },
+    "luna-low": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 8,
+      "escalated": 0,
+      "final_profiles": {
+        "luna-low": 64
+      },
+      "flags": 64,
+      "group_sign_p": 0.0009765625,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 120540,
+      "joint": 37,
+      "link": 37,
+      "losses": 20,
+      "n": 64,
+      "output_tokens": 408,
+      "tokens_per_success": 3268.86,
+      "total_tokens": 120948,
+      "uncached_input": 120540,
+      "wins": 1
+    },
+    "luna-terra": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 16,
+      "escalated": 41,
+      "final_profiles": {
+        "luna-low": 23,
+        "terra-low": 41
+      },
+      "flags": 64,
+      "group_sign_p": 0.015625,
+      "helped": 14,
+      "hurt": 3,
+      "input_tokens": 262919,
+      "joint": 45,
+      "link": 45,
+      "losses": 12,
+      "n": 64,
+      "output_tokens": 750,
+      "tokens_per_success": 5859.31,
+      "total_tokens": 263669,
+      "uncached_input": 262919,
+      "wins": 1
+    },
+    "terra-low": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 8,
+      "escalated": 0,
+      "final_profiles": {
+        "terra-low": 64
+      },
+      "flags": 64,
+      "group_sign_p": 0.0625,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 146214,
+      "joint": 49,
+      "link": 49,
+      "losses": 7,
+      "n": 64,
+      "output_tokens": 445,
+      "tokens_per_success": 2993.04,
+      "total_tokens": 146659,
+      "uncached_input": 146214,
+      "wins": 0
+    },
+    "v11": {
+      "ambiguous_hits": 0,
+      "ambiguous_n": 0,
+      "cached_input_tokens": 0,
+      "calls": 8,
+      "escalated": 0,
+      "final_profiles": {
+        "astra-medium": 64
+      },
+      "flags": 64,
+      "group_sign_p": 0.5,
+      "helped": 0,
+      "hurt": 0,
+      "input_tokens": 139290,
+      "joint": 54,
+      "link": 54,
+      "losses": 2,
+      "n": 64,
+      "output_tokens": 820,
+      "tokens_per_success": 2594.63,
+      "total_tokens": 140110,
+      "uncached_input": 139290,
+      "wins": 0
+    }
+  },
+  "total": {
+    "cached_input_tokens": 29696,
+    "calls": 140,
+    "input_tokens": 2359088,
+    "output_tokens": 8608,
+    "total_tokens": 2367696,
+    "uncached_input": 2329392
+  }
+}

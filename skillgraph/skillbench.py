@@ -136,6 +136,7 @@ def main():
     commands.add_parser("demo")
     for name, help_text in (
         ("v9", "Compare Token Governor cost and matched effort"),
+        ("v11", "Price splits and paired escalation outcomes"),
         ("v10", "Replay adaptive model routing and compare seven policies"),
         ("transfer", "Score or replay anonymized PR review routes"),
         (
@@ -203,7 +204,18 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action in ("v4", "v5", "v6", "v7", "v8", "v9", "v10", "transfer", "tokens"):
+    if args.action in (
+        "v4",
+        "v5",
+        "v6",
+        "v7",
+        "v8",
+        "v9",
+        "v10",
+        "v11",
+        "transfer",
+        "tokens",
+    ):
         from . import study
 
         try:
@@ -217,6 +229,7 @@ def main():
                     study_v8,
                     study_v9,
                     study_v10,
+                    study_v11,
                     transfer_analysis,
                 )
 
@@ -228,12 +241,13 @@ def main():
                     "v8": study_v8,
                     "v9": study_v9,
                     "v10": study_v10,
+                    "v11": study_v11,
                     "transfer": transfer_analysis,
                 }[args.action]
                 result, rows = scorer.score(
                     args.study,
                     args.replay
-                    if args.action in ("v7", "v8", "v9", "v10", "transfer")
+                    if args.action in ("v7", "v8", "v9", "v10", "v11", "transfer")
                     else args.calls,
                 )
                 if args.details:

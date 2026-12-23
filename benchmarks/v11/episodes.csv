@@ -1,0 +1,769 @@
+id,group,ambiguous,wave,arm,first,link,flags,joint,profiles,choices
+q54,0,False,0,astra-medium,True,True,True,True,astra-medium,C
+q64,1,False,0,astra-medium,True,True,True,True,astra-medium,C
+q70,2,False,0,astra-medium,True,True,True,True,astra-medium,C
+q02,3,False,0,astra-medium,True,True,True,True,astra-medium,A
+q43,4,False,0,astra-medium,True,True,True,True,astra-medium,C
+q39,5,False,0,astra-medium,True,True,True,True,astra-medium,C
+q41,6,False,0,astra-medium,True,True,True,True,astra-medium,B
+q75,7,False,0,astra-medium,True,True,True,True,astra-medium,B
+q27,0,False,0,astra-medium,True,True,True,True,astra-medium,C
+q44,1,False,0,astra-medium,True,True,True,True,astra-medium,C
+q86,2,False,0,astra-medium,False,False,True,False,astra-medium,C
+q90,3,False,0,astra-medium,False,False,True,False,astra-medium,C
+q67,4,False,0,astra-medium,True,True,True,True,astra-medium,D
+q20,5,False,0,astra-medium,False,False,True,False,astra-medium,A
+q06,6,False,0,astra-medium,True,True,True,True,astra-medium,D
+q09,7,False,0,astra-medium,True,True,True,True,astra-medium,B
+q04,0,False,0,astra-medium,True,True,True,True,astra-medium,D
+q71,1,False,0,astra-medium,True,True,True,True,astra-medium,C
+q01,2,False,0,astra-medium,True,True,True,True,astra-medium,D
+q03,3,False,0,astra-medium,True,True,True,True,astra-medium,A
+q48,4,False,0,astra-medium,True,True,True,True,astra-medium,B
+q26,5,False,0,astra-medium,True,True,True,True,astra-medium,D
+q66,6,False,0,astra-medium,True,True,True,True,astra-medium,C
+q05,7,False,0,astra-medium,True,True,True,True,astra-medium,A
+q21,0,False,0,astra-medium,True,True,True,True,astra-medium,B
+q87,1,False,0,astra-medium,True,True,True,True,astra-medium,D
+q94,2,False,0,astra-medium,True,True,True,True,astra-medium,D
+q61,3,False,0,astra-medium,True,True,True,True,astra-medium,B
+q63,4,False,0,astra-medium,True,True,True,True,astra-medium,D
+q77,5,False,0,astra-medium,True,True,True,True,astra-medium,A
+q00,6,False,0,astra-medium,True,True,True,True,astra-medium,C
+q47,7,False,0,astra-medium,False,False,True,False,astra-medium,A
+q54,0,False,0,astra-low,True,True,True,True,astra-low,C
+q64,1,False,0,astra-low,True,True,True,True,astra-low,C
+q70,2,False,0,astra-low,True,True,True,True,astra-low,C
+q02,3,False,0,astra-low,True,True,True,True,astra-low,A
+q43,4,False,0,astra-low,True,True,True,True,astra-low,C
+q39,5,False,0,astra-low,True,True,True,True,astra-low,C
+q41,6,False,0,astra-low,True,True,True,True,astra-low,B
+q75,7,False,0,astra-low,True,True,True,True,astra-low,B
+q27,0,False,0,astra-low,True,True,True,True,astra-low,C
+q44,1,False,0,astra-low,True,True,True,True,astra-low,C
+q86,2,False,0,astra-low,False,False,True,False,astra-low,C
+q90,3,False,0,astra-low,False,False,True,False,astra-low,C
+q67,4,False,0,astra-low,True,True,True,True,astra-low,D
+q20,5,False,0,astra-low,False,False,True,False,astra-low,A
+q06,6,False,0,astra-low,True,True,True,True,astra-low,D
+q09,7,False,0,astra-low,True,True,True,True,astra-low,B
+q04,0,False,0,astra-low,True,True,True,True,astra-low,D
+q71,1,False,0,astra-low,True,True,True,True,astra-low,C
+q01,2,False,0,astra-low,True,True,True,True,astra-low,D
+q03,3,False,0,astra-low,True,True,True,True,astra-low,A
+q48,4,False,0,astra-low,True,True,True,True,astra-low,B
+q26,5,False,0,astra-low,True,True,True,True,astra-low,D
+q66,6,False,0,astra-low,True,True,True,True,astra-low,C
+q05,7,False,0,astra-low,True,True,True,True,astra-low,A
+q21,0,False,0,astra-low,True,True,True,True,astra-low,B
+q87,1,False,0,astra-low,True,True,True,True,astra-low,D
+q94,2,False,0,astra-low,True,True,True,True,astra-low,D
+q61,3,False,0,astra-low,True,True,True,True,astra-low,B
+q63,4,False,0,astra-low,True,True,True,True,astra-low,D
+q77,5,False,0,astra-low,True,True,True,True,astra-low,A
+q00,6,False,0,astra-low,True,True,True,True,astra-low,C
+q47,7,False,0,astra-low,False,False,True,False,astra-low,A
+q54,0,False,0,terra-low,True,True,True,True,terra-low,C
+q64,1,False,0,terra-low,True,True,True,True,terra-low,C
+q70,2,False,0,terra-low,True,True,True,True,terra-low,C
+q02,3,False,0,terra-low,True,True,True,True,terra-low,A
+q43,4,False,0,terra-low,True,True,True,True,terra-low,C
+q39,5,False,0,terra-low,True,True,True,True,terra-low,C
+q41,6,False,0,terra-low,True,True,True,True,terra-low,B
+q75,7,False,0,terra-low,True,True,True,True,terra-low,B
+q27,0,False,0,terra-low,True,True,True,True,terra-low,C
+q44,1,False,0,terra-low,True,True,True,True,terra-low,C
+q86,2,False,0,terra-low,False,False,True,False,terra-low,D
+q90,3,False,0,terra-low,False,False,True,False,terra-low,C
+q67,4,False,0,terra-low,True,True,True,True,terra-low,D
+q20,5,False,0,terra-low,False,False,True,False,terra-low,A
+q06,6,False,0,terra-low,True,True,True,True,terra-low,D
+q09,7,False,0,terra-low,True,True,True,True,terra-low,B
+q04,0,False,0,terra-low,True,True,True,True,terra-low,D
+q71,1,False,0,terra-low,True,True,True,True,terra-low,C
+q01,2,False,0,terra-low,True,True,True,True,terra-low,D
+q03,3,False,0,terra-low,True,True,True,True,terra-low,A
+q48,4,False,0,terra-low,True,True,True,True,terra-low,B
+q26,5,False,0,terra-low,True,True,True,True,terra-low,D
+q66,6,False,0,terra-low,True,True,True,True,terra-low,C
+q05,7,False,0,terra-low,True,True,True,True,terra-low,A
+q21,0,False,0,terra-low,True,True,True,True,terra-low,B
+q87,1,False,0,terra-low,True,True,True,True,terra-low,D
+q94,2,False,0,terra-low,True,True,True,True,terra-low,D
+q61,3,False,0,terra-low,True,True,True,True,terra-low,B
+q63,4,False,0,terra-low,True,True,True,True,terra-low,D
+q77,5,False,0,terra-low,True,True,True,True,terra-low,A
+q00,6,False,0,terra-low,True,True,True,True,terra-low,C
+q47,7,False,0,terra-low,True,True,True,True,terra-low,D
+q54,0,False,0,luna-low,True,True,True,True,luna-low,C
+q64,1,False,0,luna-low,True,True,True,True,luna-low,C
+q70,2,False,0,luna-low,True,True,True,True,luna-low,C
+q02,3,False,0,luna-low,True,True,True,True,luna-low,A
+q43,4,False,0,luna-low,True,True,True,True,luna-low,C
+q39,5,False,0,luna-low,False,False,True,False,luna-low,B
+q41,6,False,0,luna-low,True,True,True,True,luna-low,B
+q75,7,False,0,luna-low,False,False,True,False,luna-low,C
+q27,0,False,0,luna-low,False,False,True,False,luna-low,D
+q44,1,False,0,luna-low,True,True,True,True,luna-low,C
+q86,2,False,0,luna-low,False,False,True,False,luna-low,D
+q90,3,False,0,luna-low,False,False,True,False,luna-low,C
+q67,4,False,0,luna-low,True,True,True,True,luna-low,D
+q20,5,False,0,luna-low,False,False,True,False,luna-low,A
+q06,6,False,0,luna-low,True,True,True,True,luna-low,D
+q09,7,False,0,luna-low,True,True,True,True,luna-low,B
+q04,0,False,0,luna-low,True,True,True,True,luna-low,D
+q71,1,False,0,luna-low,False,False,True,False,luna-low,D
+q01,2,False,0,luna-low,True,True,True,True,luna-low,D
+q03,3,False,0,luna-low,False,False,True,False,luna-low,D
+q48,4,False,0,luna-low,True,True,True,True,luna-low,B
+q26,5,False,0,luna-low,True,True,True,True,luna-low,D
+q66,6,False,0,luna-low,True,True,True,True,luna-low,C
+q05,7,False,0,luna-low,True,True,True,True,luna-low,A
+q21,0,False,0,luna-low,True,True,True,True,luna-low,B
+q87,1,False,0,luna-low,False,False,True,False,luna-low,C
+q94,2,False,0,luna-low,False,False,True,False,luna-low,B
+q61,3,False,0,luna-low,False,False,True,False,luna-low,D
+q63,4,False,0,luna-low,True,True,True,True,luna-low,D
+q77,5,False,0,luna-low,True,True,True,True,luna-low,A
+q00,6,False,0,luna-low,True,True,True,True,luna-low,C
+q47,7,False,0,luna-low,False,False,True,False,luna-low,B
+q54,0,False,0,luna-terra,True,True,True,True,luna-low,C
+q64,1,False,0,luna-terra,True,True,True,True,luna-low,C
+q70,2,False,0,luna-terra,True,True,True,True,luna-low terra-low,C C
+q02,3,False,0,luna-terra,True,True,True,True,luna-low,A
+q43,4,False,0,luna-terra,True,True,True,True,luna-low,C
+q39,5,False,0,luna-terra,True,True,True,True,luna-low,C
+q41,6,False,0,luna-terra,False,True,True,True,luna-low terra-low,D B
+q75,7,False,0,luna-terra,False,True,True,True,luna-low terra-low,C B
+q27,0,False,0,luna-terra,False,False,True,False,luna-low,D
+q44,1,False,0,luna-terra,True,True,True,True,luna-low,C
+q86,2,False,0,luna-terra,False,False,True,False,luna-low terra-low,C C
+q90,3,False,0,luna-terra,False,False,True,False,luna-low terra-low,C C
+q67,4,False,0,luna-terra,True,True,True,True,luna-low terra-low,D D
+q20,5,False,0,luna-terra,False,False,True,False,luna-low terra-low,A A
+q06,6,False,0,luna-terra,True,True,True,True,luna-low terra-low,D D
+q09,7,False,0,luna-terra,False,True,True,True,luna-low terra-low,C B
+q04,0,False,0,luna-terra,True,True,True,True,luna-low,D
+q71,1,False,0,luna-terra,False,False,True,False,luna-low,D
+q01,2,False,0,luna-terra,True,True,True,True,luna-low,D
+q03,3,False,0,luna-terra,False,True,True,True,luna-low terra-low,D A
+q48,4,False,0,luna-terra,False,True,True,True,luna-low terra-low,C B
+q26,5,False,0,luna-terra,True,True,True,True,luna-low terra-low,D D
+q66,6,False,0,luna-terra,True,True,True,True,luna-low,C
+q05,7,False,0,luna-terra,False,True,True,True,luna-low terra-low,B A
+q21,0,False,0,luna-terra,True,True,True,True,luna-low,B
+q87,1,False,0,luna-terra,False,True,True,True,luna-low terra-low,C D
+q94,2,False,0,luna-terra,True,True,True,True,luna-low,D
+q61,3,False,0,luna-terra,False,True,True,True,luna-low terra-low,D B
+q63,4,False,0,luna-terra,True,True,True,True,luna-low,D
+q77,5,False,0,luna-terra,True,True,True,True,luna-low,A
+q00,6,False,0,luna-terra,True,True,True,True,luna-low terra-low,C C
+q47,7,False,0,luna-terra,False,True,True,True,luna-low terra-low,B D
+q54,0,False,0,full,True,True,True,True,luna-low,C
+q64,1,False,0,full,True,True,True,True,luna-low,C
+q70,2,False,0,full,True,True,True,True,luna-low terra-low,C C
+q02,3,False,0,full,True,True,True,True,luna-low,A
+q43,4,False,0,full,True,True,True,True,luna-low,C
+q39,5,False,0,full,False,True,True,True,luna-low terra-low astra-medium,B C C
+q41,6,False,0,full,True,True,True,True,luna-low terra-low,B B
+q75,7,False,0,full,False,True,True,True,luna-low terra-low astra-medium,D B B
+q27,0,False,0,full,False,False,True,False,luna-low,D
+q44,1,False,0,full,False,True,True,True,luna-low terra-low astra-medium,A C C
+q86,2,False,0,full,False,False,True,False,luna-low terra-low astra-medium,D C C
+q90,3,False,0,full,False,False,True,False,luna-low terra-low,C C
+q67,4,False,0,full,True,True,True,True,luna-low terra-low,D D
+q20,5,False,0,full,False,False,True,False,luna-low terra-low,A A
+q06,6,False,0,full,True,True,True,True,luna-low terra-low,D D
+q09,7,False,0,full,True,True,True,True,luna-low terra-low,B B
+q04,0,False,0,full,True,True,True,True,luna-low,D
+q71,1,False,0,full,True,True,True,True,luna-low terra-low,C C
+q01,2,False,0,full,True,True,True,True,luna-low,D
+q03,3,False,0,full,False,True,True,True,luna-low terra-low astra-medium,D A A
+q48,4,False,0,full,False,True,True,True,luna-low terra-low astra-medium,C B B
+q26,5,False,0,full,True,True,True,True,luna-low terra-low,D D
+q66,6,False,0,full,True,True,True,True,luna-low,C
+q05,7,False,0,full,True,True,True,True,luna-low terra-low,A A
+q21,0,False,0,full,True,True,True,True,luna-low,B
+q87,1,False,0,full,False,False,True,False,luna-low terra-low,C C
+q94,2,False,0,full,True,True,True,True,luna-low,D
+q61,3,False,0,full,False,True,True,True,luna-low terra-low astra-medium,D B B
+q63,4,False,0,full,True,True,True,True,luna-low,D
+q77,5,False,0,full,True,True,True,True,luna-low,A
+q00,6,False,0,full,True,True,True,True,luna-low terra-low,C C
+q47,7,False,0,full,False,False,True,False,luna-low terra-low astra-medium,A D A
+q54,0,False,0,adaptive,True,True,True,True,astra-medium,C
+q64,1,False,0,adaptive,True,True,True,True,astra-medium,C
+q70,2,False,0,adaptive,True,True,True,True,astra-medium,C
+q02,3,False,0,adaptive,True,True,True,True,astra-medium,A
+q43,4,False,0,adaptive,True,True,True,True,astra-medium,C
+q39,5,False,0,adaptive,True,True,True,True,astra-medium,C
+q41,6,False,0,adaptive,True,True,True,True,astra-medium,B
+q75,7,False,0,adaptive,True,True,True,True,astra-medium,B
+q27,0,False,0,adaptive,True,True,True,True,astra-low,C
+q44,1,False,0,adaptive,True,True,True,True,astra-low,C
+q86,2,False,0,adaptive,False,False,True,False,astra-low,C
+q90,3,False,0,adaptive,False,False,True,False,astra-low,C
+q67,4,False,0,adaptive,True,True,True,True,astra-low,D
+q20,5,False,0,adaptive,False,False,True,False,astra-low,A
+q06,6,False,0,adaptive,True,True,True,True,astra-low,D
+q09,7,False,0,adaptive,True,True,True,True,astra-low,B
+q04,0,False,0,adaptive,True,True,True,True,terra-low,D
+q71,1,False,0,adaptive,True,True,True,True,terra-low,C
+q01,2,False,0,adaptive,True,True,True,True,terra-low,D
+q03,3,False,0,adaptive,True,True,True,True,terra-low,A
+q48,4,False,0,adaptive,True,True,True,True,terra-low,B
+q26,5,False,0,adaptive,True,True,True,True,terra-low,D
+q66,6,False,0,adaptive,True,True,True,True,terra-low,C
+q05,7,False,0,adaptive,False,False,True,False,terra-low,C
+q21,0,False,0,adaptive,True,True,True,True,luna-low,B
+q87,1,False,0,adaptive,False,False,True,False,luna-low,C
+q94,2,False,0,adaptive,True,True,True,True,luna-low,D
+q61,3,False,0,adaptive,False,False,True,False,luna-low,D
+q63,4,False,0,adaptive,True,True,True,True,luna-low,D
+q77,5,False,0,adaptive,True,True,True,True,luna-low,A
+q00,6,False,0,adaptive,True,True,True,True,luna-low,C
+q47,7,False,0,adaptive,False,False,True,False,luna-low,B
+q34,8,False,1,astra-medium,True,True,True,True,astra-medium,D
+q31,9,False,1,astra-medium,True,True,True,True,astra-medium,D
+q89,10,False,1,astra-medium,True,True,True,True,astra-medium,B
+q42,11,False,1,astra-medium,True,True,True,True,astra-medium,B
+q07,12,False,1,astra-medium,True,True,True,True,astra-medium,A
+q81,13,False,1,astra-medium,True,True,True,True,astra-medium,D
+q91,14,False,1,astra-medium,True,True,True,True,astra-medium,C
+q88,15,False,1,astra-medium,True,True,True,True,astra-medium,C
+q50,8,False,1,astra-medium,False,False,True,False,astra-medium,B
+q38,9,False,1,astra-medium,True,True,True,True,astra-medium,A
+q76,10,False,1,astra-medium,True,True,True,True,astra-medium,D
+q36,11,False,1,astra-medium,True,True,True,True,astra-medium,A
+q85,12,False,1,astra-medium,True,True,True,True,astra-medium,C
+q16,13,False,1,astra-medium,True,True,True,True,astra-medium,A
+q82,14,False,1,astra-medium,True,True,True,True,astra-medium,D
+q84,15,False,1,astra-medium,True,True,True,True,astra-medium,D
+q62,8,False,1,astra-medium,False,False,True,False,astra-medium,A
+q52,9,False,1,astra-medium,True,True,True,True,astra-medium,C
+q25,10,False,1,astra-medium,False,False,True,False,astra-medium,A
+q53,11,False,1,astra-medium,True,True,True,True,astra-medium,B
+q55,12,False,1,astra-medium,True,True,True,True,astra-medium,A
+q22,13,False,1,astra-medium,False,False,True,False,astra-medium,C
+q95,14,False,1,astra-medium,False,False,True,False,astra-medium,D
+q23,15,False,1,astra-medium,True,True,True,True,astra-medium,D
+q14,8,False,1,astra-medium,False,False,True,False,astra-medium,C
+q46,9,False,1,astra-medium,True,True,True,True,astra-medium,D
+q58,10,False,1,astra-medium,True,True,True,True,astra-medium,B
+q08,11,False,1,astra-medium,True,True,True,True,astra-medium,B
+q28,12,False,1,astra-medium,False,False,True,False,astra-medium,B
+q60,13,False,1,astra-medium,True,True,True,True,astra-medium,C
+q83,14,False,1,astra-medium,True,True,True,True,astra-medium,C
+q80,15,False,1,astra-medium,True,True,True,True,astra-medium,B
+q34,8,False,1,astra-low,True,True,True,True,astra-low,D
+q31,9,False,1,astra-low,True,True,True,True,astra-low,D
+q89,10,False,1,astra-low,True,True,True,True,astra-low,B
+q42,11,False,1,astra-low,True,True,True,True,astra-low,B
+q07,12,False,1,astra-low,True,True,True,True,astra-low,A
+q81,13,False,1,astra-low,True,True,True,True,astra-low,D
+q91,14,False,1,astra-low,True,True,True,True,astra-low,C
+q88,15,False,1,astra-low,True,True,True,True,astra-low,C
+q50,8,False,1,astra-low,False,False,True,False,astra-low,B
+q38,9,False,1,astra-low,True,True,True,True,astra-low,A
+q76,10,False,1,astra-low,True,True,True,True,astra-low,D
+q36,11,False,1,astra-low,True,True,True,True,astra-low,A
+q85,12,False,1,astra-low,True,True,True,True,astra-low,C
+q16,13,False,1,astra-low,True,True,True,True,astra-low,A
+q82,14,False,1,astra-low,True,True,True,True,astra-low,D
+q84,15,False,1,astra-low,True,True,True,True,astra-low,D
+q62,8,False,1,astra-low,False,False,True,False,astra-low,A
+q52,9,False,1,astra-low,True,True,True,True,astra-low,C
+q25,10,False,1,astra-low,False,False,True,False,astra-low,A
+q53,11,False,1,astra-low,True,True,True,True,astra-low,B
+q55,12,False,1,astra-low,True,True,True,True,astra-low,A
+q22,13,False,1,astra-low,False,False,True,False,astra-low,C
+q95,14,False,1,astra-low,False,False,True,False,astra-low,D
+q23,15,False,1,astra-low,True,True,True,True,astra-low,D
+q14,8,False,1,astra-low,False,False,True,False,astra-low,C
+q46,9,False,1,astra-low,True,True,True,True,astra-low,D
+q58,10,False,1,astra-low,True,True,True,True,astra-low,B
+q08,11,False,1,astra-low,True,True,True,True,astra-low,B
+q28,12,False,1,astra-low,True,True,True,True,astra-low,A
+q60,13,False,1,astra-low,True,True,True,True,astra-low,C
+q83,14,False,1,astra-low,True,True,True,True,astra-low,C
+q80,15,False,1,astra-low,True,True,True,True,astra-low,B
+q34,8,False,1,terra-low,False,False,True,False,terra-low,C
+q31,9,False,1,terra-low,True,True,True,True,terra-low,D
+q89,10,False,1,terra-low,False,False,True,False,terra-low,C
+q42,11,False,1,terra-low,True,True,True,True,terra-low,B
+q07,12,False,1,terra-low,True,True,True,True,terra-low,A
+q81,13,False,1,terra-low,True,True,True,True,terra-low,D
+q91,14,False,1,terra-low,True,True,True,True,terra-low,C
+q88,15,False,1,terra-low,True,True,True,True,terra-low,C
+q50,8,False,1,terra-low,False,False,True,False,terra-low,B
+q38,9,False,1,terra-low,True,True,True,True,terra-low,A
+q76,10,False,1,terra-low,True,True,True,True,terra-low,D
+q36,11,False,1,terra-low,True,True,True,True,terra-low,A
+q85,12,False,1,terra-low,True,True,True,True,terra-low,C
+q16,13,False,1,terra-low,True,True,True,True,terra-low,A
+q82,14,False,1,terra-low,True,True,True,True,terra-low,D
+q84,15,False,1,terra-low,True,True,True,True,terra-low,D
+q62,8,False,1,terra-low,False,False,True,False,terra-low,A
+q52,9,False,1,terra-low,True,True,True,True,terra-low,C
+q25,10,False,1,terra-low,False,False,True,False,terra-low,A
+q53,11,False,1,terra-low,True,True,True,True,terra-low,B
+q55,12,False,1,terra-low,True,True,True,True,terra-low,A
+q22,13,False,1,terra-low,False,False,True,False,terra-low,C
+q95,14,False,1,terra-low,False,False,True,False,terra-low,D
+q23,15,False,1,terra-low,True,True,True,True,terra-low,D
+q14,8,False,1,terra-low,False,False,True,False,terra-low,C
+q46,9,False,1,terra-low,True,True,True,True,terra-low,D
+q58,10,False,1,terra-low,True,True,True,True,terra-low,B
+q08,11,False,1,terra-low,True,True,True,True,terra-low,B
+q28,12,False,1,terra-low,False,False,True,False,terra-low,B
+q60,13,False,1,terra-low,True,True,True,True,terra-low,C
+q83,14,False,1,terra-low,True,True,True,True,terra-low,C
+q80,15,False,1,terra-low,True,True,True,True,terra-low,B
+q34,8,False,1,luna-low,False,False,True,False,luna-low,C
+q31,9,False,1,luna-low,True,True,True,True,luna-low,D
+q89,10,False,1,luna-low,False,False,True,False,luna-low,C
+q42,11,False,1,luna-low,True,True,True,True,luna-low,B
+q07,12,False,1,luna-low,True,True,True,True,luna-low,A
+q81,13,False,1,luna-low,True,True,True,True,luna-low,D
+q91,14,False,1,luna-low,True,True,True,True,luna-low,C
+q88,15,False,1,luna-low,True,True,True,True,luna-low,C
+q50,8,False,1,luna-low,False,False,True,False,luna-low,B
+q38,9,False,1,luna-low,True,True,True,True,luna-low,A
+q76,10,False,1,luna-low,False,False,True,False,luna-low,C
+q36,11,False,1,luna-low,True,True,True,True,luna-low,A
+q85,12,False,1,luna-low,True,True,True,True,luna-low,C
+q16,13,False,1,luna-low,True,True,True,True,luna-low,A
+q82,14,False,1,luna-low,True,True,True,True,luna-low,D
+q84,15,False,1,luna-low,True,True,True,True,luna-low,D
+q62,8,False,1,luna-low,True,True,True,True,luna-low,D
+q52,9,False,1,luna-low,True,True,True,True,luna-low,C
+q25,10,False,1,luna-low,False,False,True,False,luna-low,A
+q53,11,False,1,luna-low,True,True,True,True,luna-low,B
+q55,12,False,1,luna-low,False,False,True,False,luna-low,C
+q22,13,False,1,luna-low,False,False,True,False,luna-low,C
+q95,14,False,1,luna-low,False,False,True,False,luna-low,D
+q23,15,False,1,luna-low,True,True,True,True,luna-low,D
+q14,8,False,1,luna-low,False,False,True,False,luna-low,C
+q46,9,False,1,luna-low,True,True,True,True,luna-low,D
+q58,10,False,1,luna-low,True,True,True,True,luna-low,B
+q08,11,False,1,luna-low,True,True,True,True,luna-low,B
+q28,12,False,1,luna-low,False,False,True,False,luna-low,B
+q60,13,False,1,luna-low,False,False,True,False,luna-low,B
+q83,14,False,1,luna-low,False,False,True,False,luna-low,D
+q80,15,False,1,luna-low,True,True,True,True,luna-low,B
+q34,8,False,1,luna-terra,False,False,True,False,luna-low terra-low,C C
+q31,9,False,1,luna-terra,True,True,True,True,luna-low,D
+q89,10,False,1,luna-terra,False,True,True,True,luna-low terra-low,C B
+q42,11,False,1,luna-terra,True,True,True,True,luna-low,B
+q07,12,False,1,luna-terra,True,True,True,True,luna-low,A
+q81,13,False,1,luna-terra,True,True,True,True,luna-low,D
+q91,14,False,1,luna-terra,True,True,True,True,luna-low,C
+q88,15,False,1,luna-terra,True,True,True,True,luna-low terra-low,C C
+q50,8,False,1,luna-terra,False,True,True,True,luna-low terra-low,B D
+q38,9,False,1,luna-terra,True,True,True,True,luna-low,A
+q76,10,False,1,luna-terra,False,True,True,True,luna-low terra-low,C D
+q36,11,False,1,luna-terra,True,True,True,True,luna-low,A
+q85,12,False,1,luna-terra,True,True,True,True,luna-low terra-low,C C
+q16,13,False,1,luna-terra,True,True,True,True,luna-low terra-low,A A
+q82,14,False,1,luna-terra,True,True,True,True,luna-low,D
+q84,15,False,1,luna-terra,True,True,True,True,luna-low terra-low,D D
+q62,8,False,1,luna-terra,True,False,True,False,luna-low terra-low,D A
+q52,9,False,1,luna-terra,False,False,True,False,luna-low,B
+q25,10,False,1,luna-terra,False,False,True,False,luna-low terra-low,A A
+q53,11,False,1,luna-terra,True,True,True,True,luna-low,B
+q55,12,False,1,luna-terra,True,True,True,True,luna-low,A
+q22,13,False,1,luna-terra,False,False,True,False,luna-low,C
+q95,14,False,1,luna-terra,False,False,True,False,luna-low terra-low,D D
+q23,15,False,1,luna-terra,True,True,True,True,luna-low,D
+q14,8,False,1,luna-terra,False,False,True,False,luna-low terra-low,C C
+q46,9,False,1,luna-terra,True,False,True,False,luna-low terra-low,D C
+q58,10,False,1,luna-terra,False,True,True,True,luna-low terra-low,C B
+q08,11,False,1,luna-terra,True,True,True,True,luna-low terra-low,B B
+q28,12,False,1,luna-terra,False,False,True,False,luna-low,B
+q60,13,False,1,luna-terra,False,True,True,True,luna-low terra-low,B C
+q83,14,False,1,luna-terra,True,False,True,False,luna-low terra-low,C D
+q80,15,False,1,luna-terra,True,True,True,True,luna-low,B
+q34,8,False,1,full,False,False,True,False,luna-low terra-low astra-medium,C A A
+q31,9,False,1,full,True,True,True,True,luna-low,D
+q89,10,False,1,full,False,False,True,False,luna-low terra-low,C C
+q42,11,False,1,full,True,True,True,True,luna-low,B
+q07,12,False,1,full,True,True,True,True,luna-low,A
+q81,13,False,1,full,True,True,True,True,luna-low,D
+q91,14,False,1,full,True,True,True,True,luna-low,C
+q88,15,False,1,full,True,True,True,True,luna-low terra-low,C C
+q50,8,False,1,full,False,True,True,True,luna-low terra-low astra-medium,B D D
+q38,9,False,1,full,True,True,True,True,luna-low,A
+q76,10,False,1,full,False,True,True,True,luna-low terra-low astra-medium,C D D
+q36,11,False,1,full,True,True,True,True,luna-low,A
+q85,12,False,1,full,True,True,True,True,luna-low terra-low,C C
+q16,13,False,1,full,True,True,True,True,luna-low terra-low,A A
+q82,14,False,1,full,True,True,True,True,luna-low,D
+q84,15,False,1,full,True,True,True,True,luna-low terra-low,D D
+q62,8,False,1,full,True,False,True,False,luna-low terra-low astra-medium,D A A
+q52,9,False,1,full,True,True,True,True,luna-low terra-low,C C
+q25,10,False,1,full,True,False,True,False,luna-low terra-low astra-medium,C A A
+q53,11,False,1,full,True,True,True,True,luna-low,B
+q55,12,False,1,full,True,True,True,True,luna-low,A
+q22,13,False,1,full,False,False,True,False,luna-low,C
+q95,14,False,1,full,False,False,True,False,luna-low terra-low,D D
+q23,15,False,1,full,True,True,True,True,luna-low,D
+q14,8,False,1,full,False,False,True,False,luna-low terra-low,C C
+q46,9,False,1,full,True,False,True,False,luna-low terra-low astra-medium,D B A
+q58,10,False,1,full,True,True,True,True,luna-low terra-low,B B
+q08,11,False,1,full,True,True,True,True,luna-low terra-low,B B
+q28,12,False,1,full,False,False,True,False,luna-low,B
+q60,13,False,1,full,True,True,True,True,luna-low,C
+q83,14,False,1,full,True,True,True,True,luna-low terra-low astra-medium,C D C
+q80,15,False,1,full,True,True,True,True,luna-low,B
+q34,8,False,1,adaptive,False,False,True,False,astra-medium,A
+q31,9,False,1,adaptive,True,True,True,True,terra-low,D
+q89,10,False,1,adaptive,True,True,True,True,terra-low,B
+q42,11,False,1,adaptive,True,True,True,True,terra-low,B
+q07,12,False,1,adaptive,True,True,True,True,terra-low,A
+q81,13,False,1,adaptive,True,True,True,True,terra-low,D
+q91,14,False,1,adaptive,False,False,True,False,terra-low,B
+q88,15,False,1,adaptive,True,True,True,True,astra-medium,C
+q50,8,False,1,adaptive,False,False,True,False,terra-low,B
+q38,9,False,1,adaptive,True,True,True,True,terra-low,A
+q76,10,False,1,adaptive,True,True,True,True,terra-low,D
+q36,11,False,1,adaptive,True,True,True,True,terra-low,A
+q85,12,False,1,adaptive,True,True,True,True,astra-medium,C
+q16,13,False,1,adaptive,True,True,True,True,terra-low,A
+q82,14,False,1,adaptive,True,True,True,True,terra-low,D
+q84,15,False,1,adaptive,True,True,True,True,astra-medium,D
+q62,8,False,1,adaptive,False,False,True,False,terra-low,A
+q52,9,False,1,adaptive,True,True,True,True,terra-low,C
+q25,10,False,1,adaptive,False,False,True,False,astra-medium,A
+q53,11,False,1,adaptive,True,True,True,True,terra-low,B
+q55,12,False,1,adaptive,True,True,True,True,terra-low,A
+q22,13,False,1,adaptive,False,False,True,False,terra-low,C
+q95,14,False,1,adaptive,False,False,True,False,astra-medium,D
+q23,15,False,1,adaptive,True,True,True,True,terra-low,D
+q14,8,False,1,adaptive,False,False,True,False,astra-medium,D
+q46,9,False,1,adaptive,True,True,True,True,astra-medium,D
+q58,10,False,1,adaptive,True,True,True,True,terra-low,B
+q08,11,False,1,adaptive,True,True,True,True,astra-medium,B
+q28,12,False,1,adaptive,False,False,True,False,terra-low,B
+q60,13,False,1,adaptive,True,True,True,True,terra-low,C
+q83,14,False,1,adaptive,True,True,True,True,astra-medium,C
+q80,15,False,1,adaptive,True,True,True,True,terra-low,B
+q13,16,False,2,astra-medium,True,True,True,True,astra-medium,A
+q29,17,False,2,astra-medium,True,True,True,True,astra-medium,D
+q93,18,False,2,astra-medium,True,True,True,True,astra-medium,D
+q51,19,False,2,astra-medium,True,True,True,True,astra-medium,C
+q69,20,False,2,astra-medium,True,True,True,True,astra-medium,D
+q32,21,False,2,astra-medium,True,True,True,True,astra-medium,D
+q18,22,False,2,astra-medium,True,True,True,True,astra-medium,A
+q72,23,False,2,astra-medium,True,True,True,True,astra-medium,B
+q35,16,False,2,astra-medium,True,True,True,True,astra-medium,A
+q65,17,False,2,astra-medium,True,True,True,True,astra-medium,A
+q57,18,False,2,astra-medium,True,True,True,True,astra-medium,B
+q73,19,False,2,astra-medium,True,True,True,True,astra-medium,B
+q10,20,False,2,astra-medium,True,True,True,True,astra-medium,A
+q40,21,False,2,astra-medium,True,True,True,True,astra-medium,A
+q79,22,False,2,astra-medium,True,True,True,True,astra-medium,D
+q56,23,False,2,astra-medium,True,True,True,True,astra-medium,B
+q17,16,False,2,astra-medium,True,True,True,True,astra-medium,B
+q12,17,False,2,astra-medium,True,True,True,True,astra-medium,A
+q92,18,False,2,astra-medium,True,True,True,True,astra-medium,D
+q15,19,False,2,astra-medium,True,True,True,True,astra-medium,B
+q74,20,False,2,astra-medium,False,False,True,False,astra-medium,D
+q37,21,False,2,astra-medium,True,True,True,True,astra-medium,B
+q11,22,False,2,astra-medium,True,True,True,True,astra-medium,B
+q59,23,False,2,astra-medium,True,True,True,True,astra-medium,B
+q19,16,False,2,astra-medium,True,True,True,True,astra-medium,A
+q24,17,False,2,astra-medium,True,True,True,True,astra-medium,A
+q49,18,False,2,astra-medium,True,True,True,True,astra-medium,C
+q78,19,False,2,astra-medium,True,True,True,True,astra-medium,B
+q68,20,False,2,astra-medium,True,True,True,True,astra-medium,D
+q45,21,False,2,astra-medium,True,True,True,True,astra-medium,A
+q30,22,False,2,astra-medium,True,True,True,True,astra-medium,A
+q33,23,False,2,astra-medium,True,True,True,True,astra-medium,B
+q13,16,False,2,astra-low,True,True,True,True,astra-low,A
+q29,17,False,2,astra-low,True,True,True,True,astra-low,D
+q93,18,False,2,astra-low,True,True,True,True,astra-low,D
+q51,19,False,2,astra-low,True,True,True,True,astra-low,C
+q69,20,False,2,astra-low,True,True,True,True,astra-low,D
+q32,21,False,2,astra-low,True,True,True,True,astra-low,D
+q18,22,False,2,astra-low,True,True,True,True,astra-low,A
+q72,23,False,2,astra-low,True,True,True,True,astra-low,B
+q35,16,False,2,astra-low,True,True,True,True,astra-low,A
+q65,17,False,2,astra-low,True,True,True,True,astra-low,A
+q57,18,False,2,astra-low,True,True,True,True,astra-low,B
+q73,19,False,2,astra-low,True,True,True,True,astra-low,B
+q10,20,False,2,astra-low,True,True,True,True,astra-low,A
+q40,21,False,2,astra-low,True,True,True,True,astra-low,A
+q79,22,False,2,astra-low,True,True,True,True,astra-low,D
+q56,23,False,2,astra-low,True,True,True,True,astra-low,B
+q17,16,False,2,astra-low,True,True,True,True,astra-low,B
+q12,17,False,2,astra-low,True,True,True,True,astra-low,A
+q92,18,False,2,astra-low,True,True,True,True,astra-low,D
+q15,19,False,2,astra-low,True,True,True,True,astra-low,B
+q74,20,False,2,astra-low,False,False,True,False,astra-low,D
+q37,21,False,2,astra-low,True,True,True,True,astra-low,B
+q11,22,False,2,astra-low,True,True,True,True,astra-low,B
+q59,23,False,2,astra-low,False,False,True,False,astra-low,D
+q19,16,False,2,astra-low,True,True,True,True,astra-low,A
+q24,17,False,2,astra-low,True,True,True,True,astra-low,A
+q49,18,False,2,astra-low,True,True,True,True,astra-low,C
+q78,19,False,2,astra-low,True,True,True,True,astra-low,B
+q68,20,False,2,astra-low,True,True,True,True,astra-low,D
+q45,21,False,2,astra-low,False,False,True,False,astra-low,D
+q30,22,False,2,astra-low,True,True,True,True,astra-low,A
+q33,23,False,2,astra-low,True,True,True,True,astra-low,B
+q13,16,False,2,terra-low,False,False,True,False,terra-low,B
+q29,17,False,2,terra-low,True,True,True,True,terra-low,D
+q93,18,False,2,terra-low,True,True,True,True,terra-low,D
+q51,19,False,2,terra-low,True,True,True,True,terra-low,C
+q69,20,False,2,terra-low,False,False,True,False,terra-low,B
+q32,21,False,2,terra-low,True,True,True,True,terra-low,D
+q18,22,False,2,terra-low,True,True,True,True,terra-low,A
+q72,23,False,2,terra-low,True,True,True,True,terra-low,B
+q35,16,False,2,terra-low,False,False,True,False,terra-low,B
+q65,17,False,2,terra-low,True,True,True,True,terra-low,A
+q57,18,False,2,terra-low,True,True,True,True,terra-low,B
+q73,19,False,2,terra-low,True,True,True,True,terra-low,B
+q10,20,False,2,terra-low,True,True,True,True,terra-low,A
+q40,21,False,2,terra-low,True,True,True,True,terra-low,A
+q79,22,False,2,terra-low,True,True,True,True,terra-low,D
+q56,23,False,2,terra-low,True,True,True,True,terra-low,B
+q17,16,False,2,terra-low,True,True,True,True,terra-low,B
+q12,17,False,2,terra-low,True,True,True,True,terra-low,A
+q92,18,False,2,terra-low,True,True,True,True,terra-low,D
+q15,19,False,2,terra-low,True,True,True,True,terra-low,B
+q74,20,False,2,terra-low,False,False,True,False,terra-low,D
+q37,21,False,2,terra-low,True,True,True,True,terra-low,B
+q11,22,False,2,terra-low,True,True,True,True,terra-low,B
+q59,23,False,2,terra-low,False,False,True,False,terra-low,D
+q19,16,False,2,terra-low,True,True,True,True,terra-low,A
+q24,17,False,2,terra-low,True,True,True,True,terra-low,A
+q49,18,False,2,terra-low,True,True,True,True,terra-low,C
+q78,19,False,2,terra-low,True,True,True,True,terra-low,B
+q68,20,False,2,terra-low,True,True,True,True,terra-low,D
+q45,21,False,2,terra-low,True,True,True,True,terra-low,A
+q30,22,False,2,terra-low,True,True,True,True,terra-low,A
+q33,23,False,2,terra-low,False,False,True,False,terra-low,D
+q13,16,False,2,luna-low,False,False,True,False,luna-low,B
+q29,17,False,2,luna-low,True,True,True,True,luna-low,D
+q93,18,False,2,luna-low,False,False,True,False,luna-low,C
+q51,19,False,2,luna-low,True,True,True,True,luna-low,C
+q69,20,False,2,luna-low,True,True,True,True,luna-low,D
+q32,21,False,2,luna-low,False,False,True,False,luna-low,B
+q18,22,False,2,luna-low,True,True,True,True,luna-low,A
+q72,23,False,2,luna-low,True,True,True,True,luna-low,B
+q35,16,False,2,luna-low,False,False,True,False,luna-low,D
+q65,17,False,2,luna-low,True,True,True,True,luna-low,A
+q57,18,False,2,luna-low,True,True,True,True,luna-low,B
+q73,19,False,2,luna-low,True,True,True,True,luna-low,B
+q10,20,False,2,luna-low,True,True,True,True,luna-low,A
+q40,21,False,2,luna-low,True,True,True,True,luna-low,A
+q79,22,False,2,luna-low,False,False,True,False,luna-low,C
+q56,23,False,2,luna-low,True,True,True,True,luna-low,B
+q17,16,False,2,luna-low,False,False,True,False,luna-low,A
+q12,17,False,2,luna-low,False,False,True,False,luna-low,D
+q92,18,False,2,luna-low,True,True,True,True,luna-low,D
+q15,19,False,2,luna-low,True,True,True,True,luna-low,B
+q74,20,False,2,luna-low,False,False,True,False,luna-low,D
+q37,21,False,2,luna-low,False,False,True,False,luna-low,C
+q11,22,False,2,luna-low,True,True,True,True,luna-low,B
+q59,23,False,2,luna-low,True,True,True,True,luna-low,B
+q19,16,False,2,luna-low,True,True,True,True,luna-low,A
+q24,17,False,2,luna-low,False,False,True,False,luna-low,D
+q49,18,False,2,luna-low,False,False,True,False,luna-low,D
+q78,19,False,2,luna-low,False,False,True,False,luna-low,D
+q68,20,False,2,luna-low,True,True,True,True,luna-low,D
+q45,21,False,2,luna-low,False,False,True,False,luna-low,D
+q30,22,False,2,luna-low,False,False,True,False,luna-low,B
+q33,23,False,2,luna-low,False,False,True,False,luna-low,C
+q13,16,False,2,luna-terra,False,False,True,False,luna-low terra-low,B B
+q29,17,False,2,luna-terra,True,True,True,True,luna-low,D
+q93,18,False,2,luna-terra,False,True,True,True,luna-low terra-low,C D
+q51,19,False,2,luna-terra,True,True,True,True,luna-low terra-low,C C
+q69,20,False,2,luna-terra,False,False,True,False,luna-low terra-low,B B
+q32,21,False,2,luna-terra,False,True,True,True,luna-low terra-low,B D
+q18,22,False,2,luna-terra,True,True,True,True,luna-low terra-low,A A
+q72,23,False,2,luna-terra,True,True,True,True,luna-low,B
+q35,16,False,2,luna-terra,False,False,True,False,luna-low terra-low,B B
+q65,17,False,2,luna-terra,False,True,True,True,luna-low terra-low,C A
+q57,18,False,2,luna-terra,True,True,True,True,luna-low,B
+q73,19,False,2,luna-terra,True,True,True,True,luna-low,B
+q10,20,False,2,luna-terra,False,True,True,True,luna-low terra-low,D A
+q40,21,False,2,luna-terra,True,True,True,True,luna-low terra-low,A A
+q79,22,False,2,luna-terra,False,True,True,True,luna-low terra-low,C D
+q56,23,False,2,luna-terra,True,True,True,True,luna-low,B
+q17,16,False,2,luna-terra,False,False,True,False,luna-low terra-low,A C
+q12,17,False,2,luna-terra,False,False,True,False,luna-low terra-low,D D
+q92,18,False,2,luna-terra,True,True,True,True,luna-low terra-low,D D
+q15,19,False,2,luna-terra,True,True,True,True,luna-low,B
+q74,20,False,2,luna-terra,False,False,True,False,luna-low terra-low,D D
+q37,21,False,2,luna-terra,True,True,True,True,luna-low terra-low,B B
+q11,22,False,2,luna-terra,False,True,True,True,luna-low terra-low,D B
+q59,23,False,2,luna-terra,False,False,True,False,luna-low terra-low,A D
+q19,16,False,2,luna-terra,True,True,True,True,luna-low terra-low,A A
+q24,17,False,2,luna-terra,False,True,True,True,luna-low terra-low,D A
+q49,18,False,2,luna-terra,False,True,True,True,luna-low terra-low,D C
+q78,19,False,2,luna-terra,True,True,True,True,luna-low,B
+q68,20,False,2,luna-terra,False,True,True,True,luna-low terra-low,A D
+q45,21,False,2,luna-terra,False,False,True,False,luna-low terra-low,D D
+q30,22,False,2,luna-terra,True,True,True,True,luna-low,A
+q33,23,False,2,luna-terra,False,False,True,False,luna-low terra-low,C D
+q13,16,False,2,full,False,False,True,False,luna-low terra-low,B B
+q29,17,False,2,full,True,True,True,True,luna-low,D
+q93,18,False,2,full,False,True,True,True,luna-low terra-low astra-medium,B D D
+q51,19,False,2,full,True,True,True,True,luna-low terra-low,C C
+q69,20,False,2,full,True,True,True,True,luna-low terra-low astra-medium,D B D
+q32,21,False,2,full,False,True,True,True,luna-low terra-low astra-medium,B D D
+q18,22,False,2,full,True,True,True,True,luna-low terra-low astra-medium,A C A
+q72,23,False,2,full,True,True,True,True,luna-low,B
+q35,16,False,2,full,False,False,True,False,luna-low,D
+q65,17,False,2,full,False,True,True,True,luna-low terra-low astra-medium,C A A
+q57,18,False,2,full,True,True,True,True,luna-low,B
+q73,19,False,2,full,True,True,True,True,luna-low,B
+q10,20,False,2,full,True,True,True,True,luna-low terra-low,A A
+q40,21,False,2,full,True,True,True,True,luna-low terra-low,A A
+q79,22,False,2,full,False,True,True,True,luna-low terra-low astra-medium,C D D
+q56,23,False,2,full,False,True,True,True,luna-low terra-low astra-medium,D B B
+q17,16,False,2,full,False,True,True,True,luna-low terra-low astra-medium,A B B
+q12,17,False,2,full,False,False,True,False,luna-low terra-low,D D
+q92,18,False,2,full,True,True,True,True,luna-low terra-low,D D
+q15,19,False,2,full,True,True,True,True,luna-low,B
+q74,20,False,2,full,False,False,True,False,luna-low terra-low,D D
+q37,21,False,2,full,False,False,True,False,luna-low,C
+q11,22,False,2,full,False,True,True,True,luna-low terra-low astra-medium,D B B
+q59,23,False,2,full,True,True,True,True,luna-low terra-low astra-medium,B D B
+q19,16,False,2,full,True,True,True,True,luna-low terra-low,A A
+q24,17,False,2,full,False,True,True,True,luna-low terra-low astra-medium,D A A
+q49,18,False,2,full,True,True,True,True,luna-low terra-low,C C
+q78,19,False,2,full,False,True,True,True,luna-low terra-low astra-medium,D B B
+q68,20,False,2,full,False,True,True,True,luna-low terra-low astra-medium,C D D
+q45,21,False,2,full,False,False,True,False,luna-low terra-low,D D
+q30,22,False,2,full,False,True,True,True,luna-low terra-low astra-medium,B A A
+q33,23,False,2,full,False,True,True,True,luna-low terra-low astra-medium,C D B
+q13,16,False,2,adaptive,True,True,True,True,astra-medium,A
+q29,17,False,2,adaptive,True,True,True,True,astra-medium,D
+q93,18,False,2,adaptive,True,True,True,True,astra-medium,D
+q51,19,False,2,adaptive,True,True,True,True,astra-medium,C
+q69,20,False,2,adaptive,True,True,True,True,astra-medium,D
+q32,21,False,2,adaptive,True,True,True,True,astra-medium,D
+q18,22,False,2,adaptive,True,True,True,True,astra-medium,A
+q72,23,False,2,adaptive,True,True,True,True,astra-medium,B
+q35,16,False,2,adaptive,True,True,True,True,astra-medium,A
+q65,17,False,2,adaptive,True,True,True,True,astra-medium,A
+q57,18,False,2,adaptive,True,True,True,True,astra-medium,B
+q73,19,False,2,adaptive,True,True,True,True,astra-medium,B
+q10,20,False,2,adaptive,True,True,True,True,astra-medium,A
+q40,21,False,2,adaptive,True,True,True,True,astra-medium,A
+q79,22,False,2,adaptive,True,True,True,True,astra-medium,D
+q56,23,False,2,adaptive,True,True,True,True,astra-medium,B
+q17,16,False,2,adaptive,True,True,True,True,astra-medium,B
+q12,17,False,2,adaptive,True,True,True,True,astra-medium,A
+q92,18,False,2,adaptive,True,True,True,True,astra-medium,D
+q15,19,False,2,adaptive,True,True,True,True,astra-medium,B
+q74,20,False,2,adaptive,False,False,True,False,astra-medium,D
+q37,21,False,2,adaptive,True,True,True,True,astra-medium,B
+q11,22,False,2,adaptive,True,True,True,True,astra-medium,B
+q59,23,False,2,adaptive,True,True,True,True,astra-medium,B
+q19,16,False,2,adaptive,True,True,True,True,astra-medium,A
+q24,17,False,2,adaptive,True,True,True,True,astra-medium,A
+q49,18,False,2,adaptive,True,True,True,True,astra-medium,C
+q78,19,False,2,adaptive,True,True,True,True,astra-medium,B
+q68,20,False,2,adaptive,True,True,True,True,astra-medium,D
+q45,21,False,2,adaptive,False,False,True,False,astra-medium,D
+q30,22,False,2,adaptive,True,True,True,True,astra-medium,A
+q33,23,False,2,adaptive,True,True,True,True,astra-medium,B
+q54,0,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q64,1,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q70,2,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q02,3,False,0,v11,True,True,True,True,astra-low astra-medium,A A
+q43,4,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q39,5,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q41,6,False,0,v11,True,True,True,True,astra-low astra-medium,B B
+q75,7,False,0,v11,True,True,True,True,astra-low astra-medium,B B
+q27,0,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q44,1,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q86,2,False,0,v11,False,False,True,False,astra-low astra-medium,C C
+q90,3,False,0,v11,False,False,True,False,astra-low astra-medium,C C
+q67,4,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q20,5,False,0,v11,False,False,True,False,astra-low astra-medium,A A
+q06,6,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q09,7,False,0,v11,True,True,True,True,astra-low astra-medium,B B
+q04,0,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q71,1,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q01,2,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q03,3,False,0,v11,True,True,True,True,astra-low astra-medium,A A
+q48,4,False,0,v11,True,True,True,True,astra-low astra-medium,B B
+q26,5,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q66,6,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q05,7,False,0,v11,True,True,True,True,astra-low astra-medium,A A
+q21,0,False,0,v11,True,True,True,True,astra-low astra-medium,B B
+q87,1,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q94,2,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q61,3,False,0,v11,True,True,True,True,astra-low astra-medium,B B
+q63,4,False,0,v11,True,True,True,True,astra-low astra-medium,D D
+q77,5,False,0,v11,True,True,True,True,astra-low astra-medium,A A
+q00,6,False,0,v11,True,True,True,True,astra-low astra-medium,C C
+q47,7,False,0,v11,False,False,True,False,astra-low astra-medium,A A
+q34,8,False,1,v11,True,True,True,True,astra-medium,D
+q31,9,False,1,v11,True,True,True,True,astra-medium,D
+q89,10,False,1,v11,True,True,True,True,astra-medium,B
+q42,11,False,1,v11,True,True,True,True,astra-medium,B
+q07,12,False,1,v11,True,True,True,True,astra-medium,A
+q81,13,False,1,v11,True,True,True,True,astra-medium,D
+q91,14,False,1,v11,False,False,True,False,astra-medium,B
+q88,15,False,1,v11,True,True,True,True,astra-medium,C
+q50,8,False,1,v11,False,False,True,False,astra-medium,B
+q38,9,False,1,v11,True,True,True,True,astra-medium,A
+q76,10,False,1,v11,True,True,True,True,astra-medium,D
+q36,11,False,1,v11,True,True,True,True,astra-medium,A
+q85,12,False,1,v11,True,True,True,True,astra-medium,C
+q16,13,False,1,v11,True,True,True,True,astra-medium,A
+q82,14,False,1,v11,True,True,True,True,astra-medium,D
+q84,15,False,1,v11,True,True,True,True,astra-medium,D
+q62,8,False,1,v11,False,False,True,False,astra-medium,A
+q52,9,False,1,v11,True,True,True,True,astra-medium,C
+q25,10,False,1,v11,False,False,True,False,astra-medium,A
+q53,11,False,1,v11,True,True,True,True,astra-medium,B
+q55,12,False,1,v11,True,True,True,True,astra-medium,A
+q22,13,False,1,v11,False,False,True,False,astra-medium,C
+q95,14,False,1,v11,False,False,True,False,astra-medium,D
+q23,15,False,1,v11,True,True,True,True,astra-medium,D
+q14,8,False,1,v11,False,False,True,False,astra-medium,C
+q46,9,False,1,v11,True,True,True,True,astra-medium,D
+q58,10,False,1,v11,True,True,True,True,astra-medium,B
+q08,11,False,1,v11,True,True,True,True,astra-medium,B
+q28,12,False,1,v11,False,False,True,False,astra-medium,B
+q60,13,False,1,v11,True,True,True,True,astra-medium,C
+q83,14,False,1,v11,True,True,True,True,astra-medium,C
+q80,15,False,1,v11,True,True,True,True,astra-medium,B
+q13,16,False,2,v11,True,True,True,True,astra-medium,A
+q29,17,False,2,v11,True,True,True,True,astra-medium,D
+q93,18,False,2,v11,True,True,True,True,astra-medium,D
+q51,19,False,2,v11,True,True,True,True,astra-medium,C
+q69,20,False,2,v11,True,True,True,True,astra-medium,D
+q32,21,False,2,v11,True,True,True,True,astra-medium,D
+q18,22,False,2,v11,True,True,True,True,astra-medium,A
+q72,23,False,2,v11,True,True,True,True,astra-medium,B
+q35,16,False,2,v11,True,True,True,True,astra-medium,A
+q65,17,False,2,v11,True,True,True,True,astra-medium,A
+q57,18,False,2,v11,True,True,True,True,astra-medium,B
+q73,19,False,2,v11,True,True,True,True,astra-medium,B
+q10,20,False,2,v11,True,True,True,True,astra-medium,A
+q40,21,False,2,v11,True,True,True,True,astra-medium,A
+q79,22,False,2,v11,True,True,True,True,astra-medium,D
+q56,23,False,2,v11,True,True,True,True,astra-medium,B
+q17,16,False,2,v11,True,True,True,True,astra-medium,B
+q12,17,False,2,v11,True,True,True,True,astra-medium,A
+q92,18,False,2,v11,True,True,True,True,astra-medium,D
+q15,19,False,2,v11,True,True,True,True,astra-medium,B
+q74,20,False,2,v11,False,False,True,False,astra-medium,D
+q37,21,False,2,v11,True,True,True,True,astra-medium,B
+q11,22,False,2,v11,True,True,True,True,astra-medium,B
+q59,23,False,2,v11,False,False,True,False,astra-medium,D
+q19,16,False,2,v11,True,True,True,True,astra-medium,A
+q24,17,False,2,v11,True,True,True,True,astra-medium,A
+q49,18,False,2,v11,True,True,True,True,astra-medium,C
+q78,19,False,2,v11,True,True,True,True,astra-medium,B
+q68,20,False,2,v11,True,True,True,True,astra-medium,D
+q45,21,False,2,v11,True,True,True,True,astra-medium,A
+q30,22,False,2,v11,True,True,True,True,astra-medium,A
+q33,23,False,2,v11,True,True,True,True,astra-medium,B

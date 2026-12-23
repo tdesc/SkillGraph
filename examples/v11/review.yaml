@@ -1,0 +1,19 @@
+version: 11
+limits:
+  max_calls: 2
+  token_threshold: 50000
+  batch_size: 4
+items:
+  - id: change1
+    scope: review
+    choices: [platform, docs]
+    evidence:
+      question: Who should review this change?
+      files: [deploy/worker.yaml, Dockerfile]
+    cue: platform
+  - id: change2
+    scope: review
+    choices: [platform, docs]
+    evidence:
+      question: Who should review this change?
+      files: [guides/quickstart.md]

@@ -128,10 +128,10 @@ def paired(rows, baseline):
     )
 
 
-def summarize(rows, calls):
+def summarize(rows, calls, modes=v10.MODES):
     base = {r["id"]: r["joint"] for r in rows if r["arm"] == "astra-medium"}
     results = {}
-    for arm in v10.MODES:
+    for arm in modes:
         group = [r for r in rows if r["arm"] == arm]
         counters = usage(r for r in calls if r["arm"] == arm)
         hits = sum(r["joint"] for r in group)

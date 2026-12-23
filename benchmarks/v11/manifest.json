@@ -1,0 +1,27 @@
+{
+  "base": "49e8174f634a5d2e19de567e2f38f8db8bf3ddf0",
+  "files": {
+    "benchmarks/transfer/inventory.py": "5db77730d14f91c82e79d7243cbe92a09574723d37a2765fb6a5428d1787be82",
+    "benchmarks/transfer/prepare.py": "e97f4c5f55f0ac17da662b8ca8a78660aee2ee536e7dbb0b0693667279520b18",
+    "benchmarks/v10/PLAN.md": "91a63a130976e466b2169e8b585c3299dc80e41283149d1ec275d0af0595961c",
+    "benchmarks/v10/prepare.py": "33d3bfbe7ce96acb1f33310ec7a3efca4c1946c493c98d617bac97c4c38afc89",
+    "benchmarks/v10/trial.py": "fdfd123c58123ec612cf64238ce8e03dd9e8c7ad358e7383df800d60d3e91c98",
+    "benchmarks/v11/PLAN.md": "65e2dd7c3f0ff29bdef5593c1e273fe953f5c6fbd5b3f01fe32c809edc0b4149",
+    "benchmarks/v11/prepare.py": "ea54b31363960d907f19fffed89ac8de726c94c016e9e947339612a5ccc882a5",
+    "benchmarks/v11/trial.py": "3501ef08cd4f5cf51f34fd7d448341e055face1f72ff560fbdb12acee9982751",
+    "benchmarks/v9/trial.py": "7d8f4b0dc73b6a666b80c98c27b304e22e4d3a2928d8936827098035abe6acd2",
+    "skillgraph/bench_v4.py": "0deaed150d61065b49a77a9dd5df87eae43c191249e2915a61ae6c95390c6ff6",
+    "skillgraph/bench_v6.py": "36621e1022f77b4d7e72ccf4c1752d507d44ce9264c9b5efc558470392b5773f",
+    "skillgraph/study.py": "10cd0f57f209c33b809c98373c7ce70160d2c0567f184b84d3c145f376c6ea05",
+    "skillgraph/study_v6.py": "07c3d7fab80906f3b46fcabf37c508c5e7f1d74c7dc31996bfcb6c3182e6d1e8",
+    "skillgraph/study_v9.py": "9e20bacc8002bdbc0c37c083dd0355f29607f20efffa6a3dee74b21affc331d2",
+    "skillgraph/transfer.py": "47cf19c7c3e9a04bf821b428edc74f3a820163f11d3c4f2a1e6dbb84e9b0c871",
+    "skillgraph/v10.py": "e240924fa0a321fe40bc0caf1e3383501d5d2f44826bf1f4eca7283ac41cf2c8",
+    "skillgraph/v11.py": "55a300c8e4f6fb50867eb63cf310fa5f1bbf9d62f642af61b68fc7faca7141cd",
+    "skillgraph/v4.py": "f9fd0176e386dde129a540e5c88e014edfe2ef8892cc46f6cfdcd6572a0a2d1f",
+    "skillgraph/v9.py": "5eb09954cfe3f60165966d467ce2e5cb82761fcc7dd2ceccbcbed7f6e97e5e99"
+  },
+  "inputs": "14b105dabb08edb3b00dbc9066e8ae6a5a8e11aff2a819af05fd8582fdf16e1e",
+  "ledger": "24844600b297e98d854fb1cc5f23c27fc346f6a4df1de37ee61d0529358bd188",
+  "study": "4ca48effa897151bbb987d8b6c121116e829ac00fe9484b4459a2e96b2b02248"
+}
