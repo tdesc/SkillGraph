@@ -134,21 +134,21 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
-    p = commands.add_parser(
-        "v8",
-        help="Score or replay checked revisions and independent filing confirmations",
-    )
-    p.add_argument("study", type=Path)
-    p.add_argument("--details", type=Path)
-    p.add_argument("--replay", action="store_true")
-    p.set_defaults(calls=None)
-    p = commands.add_parser(
-        "v7", help="Recompute the drift study or replay its graph trajectories"
-    )
-    p.add_argument("study", type=Path)
-    p.add_argument("--details", type=Path)
-    p.add_argument("--replay", action="store_true", help="Run every graph arm again")
-    p.set_defaults(calls=None)
+    for name, help_text in (
+        ("transfer", "Score or replay anonymized PR review routes"),
+        (
+            "v8",
+            "Score or replay checked revisions and independent filing confirmations",
+        ),
+        ("v7", "Recompute the drift study or replay its graph trajectories"),
+    ):
+        p = commands.add_parser(name, help=help_text)
+        p.add_argument("study", type=Path)
+        p.add_argument("--details", type=Path)
+        p.add_argument(
+            "--replay", action="store_true", help="Run every graph arm again"
+        )
+        p.set_defaults(calls=None)
     p = commands.add_parser(
         "v6", help="Reconstruct paired train, transfer and distribution shift results"
     )
@@ -201,14 +201,14 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action in ("v4", "v5", "v6", "v7", "v8", "tokens"):
+    if args.action in ("v4", "v5", "v6", "v7", "v8", "transfer", "tokens"):
         from . import study
 
         try:
             if args.action == "tokens":
                 result = study.usage(study.ledger(args.calls).values())
             else:
-                from . import study_v5, study_v6, study_v7, study_v8
+                from . import study_v5, study_v6, study_v7, study_v8, transfer_analysis
 
                 scorer = {
                     "v4": study,
@@ -216,10 +216,13 @@ def main():
                     "v6": study_v6,
                     "v7": study_v7,
                     "v8": study_v8,
+                    "transfer": transfer_analysis,
                 }[args.action]
                 result, rows = scorer.score(
                     args.study,
-                    args.replay if args.action in ("v7", "v8") else args.calls,
+                    args.replay
+                    if args.action in ("v7", "v8", "transfer")
+                    else args.calls,
                 )
                 if args.details:
                     with args.details.open("x", encoding="utf-8") as out:

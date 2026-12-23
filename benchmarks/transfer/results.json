@@ -1,0 +1,145 @@
+{
+  "all": {
+    "counts": {
+      "fixed": {
+        "abstain": 86,
+        "false": 0,
+        "first": 21,
+        "found": 34,
+        "reads": 219,
+        "witnesses": 34
+      },
+      "text": {
+        "abstain": 84,
+        "false": 1,
+        "first": 26,
+        "found": 35,
+        "reads": 213,
+        "witnesses": 0
+      },
+      "v7": {
+        "abstain": 86,
+        "false": 0,
+        "first": 21,
+        "found": 34,
+        "reads": 219,
+        "witnesses": 0
+      },
+      "v8": {
+        "abstain": 86,
+        "false": 0,
+        "first": 22,
+        "found": 34,
+        "reads": 218,
+        "witnesses": 34
+      }
+    },
+    "flags": {
+      "A": 16,
+      "B": 17,
+      "C": 0,
+      "D": 8
+    },
+    "multi": 4,
+    "n": 120,
+    "paired": {},
+    "positive": 37
+  },
+  "blind_agree": 120,
+  "changed": 7,
+  "different_counts": 1,
+  "different_flags": 0,
+  "holdout": {
+    "counts": {
+      "fixed": {
+        "abstain": 65,
+        "false": 0,
+        "first": 20,
+        "found": 31,
+        "reads": 172,
+        "witnesses": 31
+      },
+      "text": {
+        "abstain": 63,
+        "false": 1,
+        "first": 24,
+        "found": 32,
+        "reads": 167,
+        "witnesses": 0
+      },
+      "v7": {
+        "abstain": 65,
+        "false": 0,
+        "first": 20,
+        "found": 31,
+        "reads": 172,
+        "witnesses": 0
+      },
+      "v8": {
+        "abstain": 65,
+        "false": 0,
+        "first": 21,
+        "found": 31,
+        "reads": 171,
+        "witnesses": 31
+      }
+    },
+    "flags": {
+      "A": 13,
+      "B": 16,
+      "C": 0,
+      "D": 8
+    },
+    "multi": 4,
+    "n": 96,
+    "paired": {
+      "fixed": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "losses": 0,
+        "p": 1.0,
+        "wins": 0
+      },
+      "text": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        "losses": 1,
+        "p": 1.0,
+        "wins": 0
+      },
+      "v7": {
+        "blocks": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "losses": 0,
+        "p": 1.0,
+        "wins": 0
+      }
+    },
+    "positive": 33
+  },
+  "revisions": 98
+}
