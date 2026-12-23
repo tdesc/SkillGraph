@@ -1,0 +1,22 @@
+version: 9
+policy:
+  effort: medium
+  batch_size: 4
+  max_calls: 1
+  max_bytes: 4096
+  token_threshold: 18000
+items:
+  - id: evidence
+    scope: private
+    skill: why-is-that
+    record:
+      chain: [built, deployed, observed]
+      witnessed: [built, deployed]
+  - id: owner
+    scope: demo
+    question: Which team owns an expired registry certificate?
+    choices: [platform, design]
+  - id: reviewer
+    scope: demo
+    question: Which team reviews a new typography scale?
+    choices: [platform, design]

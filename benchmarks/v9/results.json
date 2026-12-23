@@ -1,0 +1,133 @@
+{
+  "arms": {
+    "plain-high": {
+      "distinct_joint": 31,
+      "distinct_link": 31,
+      "flags": 48,
+      "joint": 32,
+      "link": 32,
+      "usage": {
+        "cached_input_tokens": 0,
+        "calls": 48,
+        "input_tokens": 791886,
+        "output_tokens": 3584,
+        "total_tokens": 795470,
+        "uncached_input": 791886
+      }
+    },
+    "plain-medium": {
+      "distinct_joint": 32,
+      "distinct_link": 32,
+      "flags": 48,
+      "joint": 32,
+      "link": 32,
+      "usage": {
+        "cached_input_tokens": 0,
+        "calls": 48,
+        "input_tokens": 791856,
+        "output_tokens": 1761,
+        "total_tokens": 793617,
+        "uncached_input": 791856
+      }
+    },
+    "v9-high": {
+      "distinct_joint": 33,
+      "distinct_link": 33,
+      "flags": 48,
+      "joint": 34,
+      "link": 34,
+      "usage": {
+        "cached_input_tokens": 0,
+        "calls": 8,
+        "input_tokens": 136294,
+        "output_tokens": 3076,
+        "total_tokens": 139370,
+        "uncached_input": 136294
+      }
+    },
+    "v9-medium": {
+      "distinct_joint": 32,
+      "distinct_link": 32,
+      "flags": 48,
+      "joint": 33,
+      "link": 33,
+      "usage": {
+        "cached_input_tokens": 0,
+        "calls": 8,
+        "input_tokens": 136294,
+        "output_tokens": 749,
+        "total_tokens": 137043,
+        "uncached_input": 136294
+      }
+    }
+  },
+  "distinct": 44,
+  "flags_equal": 48,
+  "n": 48,
+  "paired": {
+    "plain-medium/plain-high": {
+      "joint": {
+        "group_p": 1.0,
+        "losses": 2,
+        "ties": 44,
+        "wins": 2
+      },
+      "link": {
+        "group_p": 1.0,
+        "losses": 2,
+        "ties": 44,
+        "wins": 2
+      }
+    },
+    "v9-high/plain-high": {
+      "joint": {
+        "group_p": 0.625,
+        "losses": 1,
+        "ties": 44,
+        "wins": 3
+      },
+      "link": {
+        "group_p": 0.625,
+        "losses": 1,
+        "ties": 44,
+        "wins": 3
+      }
+    },
+    "v9-medium/plain-medium": {
+      "joint": {
+        "group_p": 1.0,
+        "losses": 1,
+        "ties": 45,
+        "wins": 2
+      },
+      "link": {
+        "group_p": 1.0,
+        "losses": 1,
+        "ties": 45,
+        "wins": 2
+      }
+    },
+    "v9-medium/v9-high": {
+      "joint": {
+        "group_p": 1.0,
+        "losses": 3,
+        "ties": 43,
+        "wins": 2
+      },
+      "link": {
+        "group_p": 1.0,
+        "losses": 3,
+        "ties": 43,
+        "wins": 2
+      }
+    }
+  },
+  "total": {
+    "cached_input_tokens": 0,
+    "calls": 112,
+    "input_tokens": 1856330,
+    "output_tokens": 9170,
+    "total_tokens": 1865500,
+    "uncached_input": 1856330
+  }
+}

@@ -8,6 +8,15 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Token Governor · v9
+
+[Run deterministic checks first](V9.md), forward only the unresolved questions to a bounded model batch and keep separate scopes apart. The first example runs offline. [Compare Medium and High on 48 new historical changes](benchmarks/v9/README.md).
+
+```sh
+skillgraph v9 examples/v9/local.yaml
+skillbench v9 benchmarks/v9 --replay
+```
+
 ## How well do the results transfer to real changes?
 
 [SkillBench transfer](benchmarks/transfer/README.md) compares text, v7 and v8 on 120 historical pull requests. A two-read budget, no additional clue and a separately acquired file inventory expose missed review signals. Replay uses anonymized counts and choices.

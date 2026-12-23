@@ -1,0 +1,21 @@
+version: 9
+policy:
+  max_calls: 0
+items:
+  - id: review
+    scope: build
+    skill: fable-review
+    record:
+      claims: [test_passed]
+      observed: []
+      contradicted: [test_passed]
+  - id: release
+    scope: build
+    skill: nla-operator-critic
+    record:
+      action: deploy
+      allowed: [deploy]
+      required: [qa]
+      evidence: []
+      expected: ready
+      observed: null
