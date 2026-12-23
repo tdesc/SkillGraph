@@ -8,6 +8,14 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## How well do the results transfer to real changes?
+
+[SkillBench transfer](benchmarks/transfer/README.md) compares text, v7 and v8 on 120 historical pull requests. A two-read budget, no additional clue and a separately acquired file inventory expose missed review signals. Replay uses anonymized counts and choices.
+
+```sh
+skillbench transfer benchmarks/transfer --replay
+```
+
 ## Replan after a checked observation with v8
 
 [Feedback and evidence](V8.md) lets a planner revise the next diagnostic check, requires a second source before filing and tracks the observed outcome separately. Explore [nine modes on 192 new incidents](benchmarks/v8/README.md). The CLI is read-only and runs offline by default.

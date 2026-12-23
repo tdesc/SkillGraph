@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillBench · Перенос на реальные PR</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;background:#f6f5f0;color:#142d32;margin:auto;padding:3vw;max-width:1060px}
+header,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #bec9c7;padding:15px 0}
+header b{letter-spacing:.13em;font-size:13px}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.04em;margin:28px 0 15px;line-height:1.15}
+h2{font-size:21px;margin:26px 0 10px}p{margin:8px 0 16px;max-width:84ch}
+select,button{padding:9px 13px;border:1px solid #aebcb7;color:inherit;background:white;font:inherit;border-radius:6px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:#117663}article{padding:15px 20px;background:#fff;border-radius:8px;margin:14px 0;border-left:4px solid #137968}
+section{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid #d5dad6;padding:8px 10px;white-space:nowrap}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:#f6f5f0}
+tr:last-child td{background:#d6ebe3;font-weight:600}small{color:#345963}.yes{color:#106350}.no{color:#9e3b18}
+.bar{display:inline-block;background:#157161;height:9px;margin-right:8px;border-radius:4px}
+</style>
+<header><b>SKILLGRAPH / TRANSFER</b><small>120 реальных PR · без подсказок</small></header>
+<h1>Что заметили за две проверки</h1>
+<p>Задача агента — найти хотя бы один повод для ревью. Считаем находки среди изменений, где по данным GitHub был такой повод. Отказ от ответа после двух проверок не гарантирует, что всё в порядке.</p>
+<nav><select id="group" aria-label="Выборка"><option value="holdout">Последние 96 PR</option><option value="all">Все 120 PR</option></select><span id="counts"></span></nav>
+<section><table><thead><tr><th>Режим</th><th>Найдено</th><th>Сразу</th><th>Ложные</th><th>Чтения</th><th>Подтверждения</th></tr></thead><tbody id="metrics"></tbody></table></section>
+<h2>Разбор решений</h2>
+<p><b>A</b> — исходники без отдельных тестовых файлов · <b>B</b> — настройки или интерфейсы · <b>C</b> — исчез путь · <b>D</b> — выкладка или рабочие процессы</p>
+<nav><select id="filter" aria-label="Фильтр"><option value="different">Где решения различаются</option><option value="signal">Есть сигнал</option><option value="missed">v8 пропустил</option><option value="any">Все изменения</option></select><select id="case" aria-label="Задача"></select><button id="prev" aria-label="Предыдущая">←</button><button id="next" aria-label="Следующая">→</button></nav>
+<article><b id="name"></b><div id="observations"></div><small id="remote"></small></article>
+<section><table><thead><tr><th>Режим</th><th>Путь</th><th>Заявка на ревью</th><th>Сверка</th></tr></thead><tbody id="paths"></tbody></table></section>
+<p><small>Показаны обезличенные данные. Номера соответствуют порядку задач в исследовании. Повод для ревью сам по себе не доказывает ошибку в коде.</small></p>
+<script>
+const data=/*DATA*/, $=id=>document.getElementById(id);
+const modes={text:"Текст",v7:"v7",fixed:"v8 по плану",v8:"v8 online"};
+const pick=$("case"),filter=$("filter"),group=$("group");
+function add(id,values){const row=$(id).insertRow();for(const t of values){const cell=row.insertCell();cell.textContent=t;if(/^[✓×]/.test(t))cell.className=t[0]==="✓"?"yes":"no"}return row}
+function show(){
+  $("paths").replaceChildren();$("name").textContent="Нет подходящих задач";$("observations").textContent="";$("remote").textContent="";
+  if(!pick.value)return;
+  const i=+pick.value,c=data.cases[i],r=data.rows[i],ref=data.keys[i];
+  $("name").textContent=c.id+" · исходный порядок "+c.rank+" · сигналы GitHub "+(ref||"отсутствуют");
+  function counts(x){return "A ["+x.A.join(", ")+"]   ·   B "+x.B+"   ·   C "+x.C+"   ·   D "+x.D}
+  $("observations").textContent="Git  ·  "+counts(c.local);
+  $("remote").textContent="GitHub  ·  "+counts(c.remote)+"  ·  В A указаны число исходников и число тестовых файлов.";
+  for(const [a,title] of Object.entries(modes)){
+    const v=r[a],answer=v.answer?(ref.includes(v.answer)?"✓ ":"× ")+v.answer:(ref?"Пропуск":"Нет находки");
+    add("paths",[title,v.path.split("").join(" → "),answer,v.witness==="confirmed"?"Совпало":v.witness||"—"])
+  }
+}
+function select(){
+  pick.replaceChildren();
+  data.cases.forEach((c,i)=>{
+    if(group.value==="holdout"&&i<24)return;
+    const r=data.rows[i],ref=data.keys[i];
+    if(filter.value==="different"&&new Set(Object.values(r).map(x=>x.answer)).size===1)return;
+    if(filter.value==="signal"&&!ref)return;
+    if(filter.value==="missed"&&(!ref||r.v8.answer))return;
+    pick.add(new Option(c.id,String(i)))
+  });
+  pick.disabled=!pick.length;show()
+}
+function render(){
+  const s=data.summary[group.value];$("counts").textContent=s.positive+" из "+s.n+" с сигналом";
+  $("metrics").replaceChildren();
+  for(const [a,title] of Object.entries(modes)){
+    const r=s.counts[a],row=add("metrics",[title,r.found+"/"+s.positive,r.first,r.false,r.reads,r.witnesses||"—"]);
+    const bar=document.createElement("span");bar.className="bar";bar.style.width=(100*r.found/s.positive)+"px";row.cells[1].prepend(bar)
+  }
+  select()
+}
+function move(step){if(pick.length){pick.selectedIndex=(pick.selectedIndex+step+pick.length)%pick.length;show()}}
+group.onchange=render;filter.onchange=select;pick.onchange=show;$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);render();
+</script></html>

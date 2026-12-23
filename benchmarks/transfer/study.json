@@ -1,0 +1,5909 @@
+{
+  "cases": [
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q000",
+      "local": {
+        "A": [
+          9,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          9,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q001",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "D",
+      "id": "q002",
+      "local": {
+        "A": [
+          8,
+          11
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ADBC",
+      "remote": {
+        "A": [
+          8,
+          11
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q003",
+      "local": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q004",
+      "local": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q005",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q006",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q007",
+      "local": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q008",
+      "local": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q009",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q010",
+      "local": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q011",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q012",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q013",
+      "local": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q014",
+      "local": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q015",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q016",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q017",
+      "local": {
+        "A": [
+          3,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          3,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q018",
+      "local": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "A",
+      "id": "q019",
+      "local": {
+        "A": [
+          6,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          6,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q020",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q021",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q022",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "A",
+      "id": "q023",
+      "local": {
+        "A": [
+          10,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          10,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q024",
+      "local": {
+        "A": [
+          12,
+          6
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          12,
+          6
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q025",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q026",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "B",
+      "id": "q027",
+      "local": {
+        "A": [
+          7,
+          7
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "DBAC",
+      "remote": {
+        "A": [
+          7,
+          7
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q028",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q029",
+      "local": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "CABD",
+      "remote": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q030",
+      "local": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q031",
+      "local": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q032",
+      "local": {
+        "A": [
+          30,
+          51
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          30,
+          51
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q033",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q034",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q035",
+      "local": {
+        "A": [
+          19,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          19,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q036",
+      "local": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q037",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "C",
+      "id": "q038",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "ACBD",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "C",
+      "id": "q039",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "ACBD",
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q040",
+      "local": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q041",
+      "local": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q042",
+      "local": {
+        "A": [
+          3,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          3,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q043",
+      "local": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "A",
+      "id": "q044",
+      "local": {
+        "A": [
+          7,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          7,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "hit",
+      "id": "q045",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q046",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q047",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q048",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q049",
+      "local": {
+        "A": [
+          6,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          6,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "hit",
+      "id": "q050",
+      "local": {
+        "A": [
+          12,
+          5
+        ],
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "BDAC",
+      "remote": {
+        "A": [
+          12,
+          5
+        ],
+        "B": 5,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "hit",
+      "id": "q051",
+      "local": {
+        "A": [
+          15,
+          7
+        ],
+        "B": 3,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          15,
+          7
+        ],
+        "B": 3,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q052",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "BD",
+      "first": "B",
+      "id": "q053",
+      "local": {
+        "A": [
+          66,
+          19
+        ],
+        "B": 78,
+        "C": 0,
+        "D": 5
+      },
+      "next": "B",
+      "rank": "CBAD",
+      "remote": {
+        "A": [
+          66,
+          19
+        ],
+        "B": 78,
+        "C": 0,
+        "D": 5
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "hit",
+      "id": "q054",
+      "local": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 6,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 6,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q055",
+      "local": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "D",
+      "first": "hit",
+      "id": "q056",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 14
+      },
+      "next": null,
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 14
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q057",
+      "local": {
+        "A": [
+          5,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          5,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q058",
+      "local": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "CBAD",
+      "remote": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "D",
+      "first": "A",
+      "id": "q059",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 4
+      },
+      "next": "A",
+      "rank": "CADB",
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 4
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "hit",
+      "id": "q060",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 19,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 19,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "D",
+      "id": "q061",
+      "local": {
+        "A": [
+          7,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "D",
+      "rank": "ADBC",
+      "remote": {
+        "A": [
+          7,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "C",
+      "id": "q062",
+      "local": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "ACBD",
+      "remote": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q063",
+      "local": {
+        "A": [
+          6,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          6,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q064",
+      "local": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q065",
+      "local": {
+        "A": [
+          7,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          7,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q066",
+      "local": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q067",
+      "local": {
+        "A": [
+          3,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          3,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "BD",
+      "first": "hit",
+      "id": "q068",
+      "local": {
+        "A": [
+          8,
+          8
+        ],
+        "B": 4,
+        "C": 0,
+        "D": 1
+      },
+      "next": null,
+      "rank": "DBAC",
+      "remote": {
+        "A": [
+          8,
+          8
+        ],
+        "B": 4,
+        "C": 0,
+        "D": 1
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q069",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q070",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "D",
+      "id": "q071",
+      "local": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ADBC",
+      "remote": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q072",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q073",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "DBCA",
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": true
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q074",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "B",
+      "id": "q075",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q076",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "CABD",
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "BD",
+      "first": "hit",
+      "id": "q077",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 11
+      },
+      "next": null,
+      "rank": "BDAC",
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 11
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q078",
+      "local": {
+        "A": [
+          9,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          9,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q079",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q080",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q081",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q082",
+      "local": {
+        "A": [
+          7,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          7,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "D",
+      "id": "q083",
+      "local": {
+        "A": [
+          2,
+          5
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "BDAC",
+      "remote": {
+        "A": [
+          2,
+          5
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "BD",
+      "first": "hit",
+      "id": "q084",
+      "local": {
+        "A": [
+          39,
+          21
+        ],
+        "B": 3,
+        "C": 0,
+        "D": 1
+      },
+      "next": null,
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          39,
+          23
+        ],
+        "B": 3,
+        "C": 0,
+        "D": 1
+      },
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "A",
+      "id": "q085",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q086",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "DBAC",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q087",
+      "local": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q088",
+      "local": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "DBAC",
+      "remote": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": true
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q089",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q090",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "DBAC",
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": true
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q091",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "D",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q092",
+      "local": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q093",
+      "local": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q094",
+      "local": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "D",
+      "id": "q095",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "D",
+      "rank": "ADBC",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "B",
+      "id": "q096",
+      "local": {
+        "A": [
+          13,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          13,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q097",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "hit",
+      "id": "q098",
+      "local": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "BDAC",
+      "remote": {
+        "A": [
+          5,
+          2
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q099",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ACBD",
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q100",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "D",
+      "rank": "DBCA",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q101",
+      "local": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          3,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": true
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q102",
+      "local": {
+        "A": [
+          6,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          6,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": true
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q103",
+      "local": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q104",
+      "local": {
+        "A": [
+          7,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          7,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "A",
+      "id": "q105",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "D",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "B",
+      "id": "q106",
+      "local": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 15,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 15,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q107",
+      "local": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q108",
+      "local": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "D",
+      "id": "q109",
+      "local": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "D",
+      "rank": "ADBC",
+      "remote": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "B",
+      "id": "q110",
+      "local": {
+        "A": [
+          7,
+          2
+        ],
+        "B": 4,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          7,
+          2
+        ],
+        "B": 4,
+        "C": 0,
+        "D": 0
+      },
+      "second": true,
+      "strong": false
+    },
+    {
+      "blind": "B",
+      "first": "hit",
+      "id": "q111",
+      "local": {
+        "A": [
+          22,
+          11
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "BADC",
+      "remote": {
+        "A": [
+          22,
+          11
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q112",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "A",
+      "rank": "ABDC",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "D",
+      "id": "q113",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "D",
+      "rank": "BDAC",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "A",
+      "first": "hit",
+      "id": "q114",
+      "local": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q115",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "B",
+      "rank": "DBAC",
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": true
+    },
+    {
+      "blind": "B",
+      "first": "hit",
+      "id": "q116",
+      "local": {
+        "A": [
+          6,
+          2
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "next": null,
+      "rank": "BACD",
+      "remote": {
+        "A": [
+          6,
+          2
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "strong": false
+    },
+    {
+      "blind": "D",
+      "first": "hit",
+      "id": "q117",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 7
+      },
+      "next": null,
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 7
+      },
+      "strong": true
+    },
+    {
+      "blind": "",
+      "first": "B",
+      "id": "q118",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "next": "C",
+      "rank": "ABCD",
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "second": false,
+      "strong": false
+    },
+    {
+      "blind": "D",
+      "first": "hit",
+      "id": "q119",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "next": "D",
+      "rank": "DABC",
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "strong": false
+    }
+  ],
+  "rows": [
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "DA",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "DA",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "BA",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "BA",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "DB",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "DB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "DB",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "BA",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "BA",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "CA",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "DA",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "CB",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "CB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "CB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "CB",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BD",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BD",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "D",
+        "path": "BD",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v7": {
+        "answer": "D",
+        "path": "BD",
+        "witness": null
+      },
+      "v8": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v7": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v8": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "BA",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "DA",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BD",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "CB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v8": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "A",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "CD",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "CD",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "CA",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "AB",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "AB",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "BA",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "AB",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DA",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "AB",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "AB",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AD",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "AB",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "AB",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BA",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "BD",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "BD",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "BD",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "BD",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v7": {
+        "answer": "A",
+        "path": "A",
+        "witness": null
+      },
+      "v8": {
+        "answer": "A",
+        "path": "A",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "DB",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v7": {
+        "answer": "B",
+        "path": "B",
+        "witness": null
+      },
+      "v8": {
+        "answer": "B",
+        "path": "B",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v7": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v8": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      }
+    },
+    {
+      "fixed": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "text": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v7": {
+        "answer": "",
+        "path": "AB",
+        "witness": null
+      },
+      "v8": {
+        "answer": "",
+        "path": "AC",
+        "witness": null
+      }
+    },
+    {
+      "fixed": {
+        "answer": "D",
+        "path": "D",
+        "witness": "confirmed"
+      },
+      "text": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v7": {
+        "answer": "D",
+        "path": "D",
+        "witness": null
+      },
+      "v8": {
+        "answer": "D",
+        "path": "BD",
+        "witness": "confirmed"
+      }
+    }
+  ],
+  "usage": {
+    "audit": {
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "input_tokens": 209260,
+      "output_tokens": 578,
+      "total_tokens": 209838,
+      "uncached_input": 209260
+    },
+    "plan": {
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "input_tokens": 189980,
+      "output_tokens": 3185,
+      "total_tokens": 193165,
+      "uncached_input": 189980
+    },
+    "revise": {
+      "cached_input_tokens": 0,
+      "calls": 98,
+      "input_tokens": 1313885,
+      "output_tokens": 2188,
+      "total_tokens": 1316073,
+      "uncached_input": 1313885
+    },
+    "second": {
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "input_tokens": 162840,
+      "output_tokens": 669,
+      "total_tokens": 163509,
+      "uncached_input": 162840
+    },
+    "text": {
+      "cached_input_tokens": 0,
+      "calls": 12,
+      "input_tokens": 169628,
+      "output_tokens": 1774,
+      "total_tokens": 171402,
+      "uncached_input": 169628
+    },
+    "total": {
+      "cached_input_tokens": 0,
+      "calls": 146,
+      "input_tokens": 2045593,
+      "output_tokens": 8394,
+      "total_tokens": 2053987,
+      "uncached_input": 2045593
+    }
+  }
+}
