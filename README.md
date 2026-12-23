@@ -1,5 +1,7 @@
 # SkillGraph
 
+[Codex Core hook and Acceptance](ACCEPTANCE.md) · [Four-mode study](benchmarks/acceptance/README.md)
+
 [Русский README](README.ru.md) · [Engineering Core · 23 skills](skillgraph/core_skills/README.md) · [Инженерное ядро](skillgraph/core_skills/README.ru.md)
 
 Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langchain-ai/langgraph) decision workflow. The compiler extracts sections, candidate rules and limits, links supported operations and builds every transition locally. A model can handle unresolved decisions when explicitly connected.

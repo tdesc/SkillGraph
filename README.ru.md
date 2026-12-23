@@ -1,5 +1,7 @@
 # SkillGraph
 
+[Автоматический запуск 23 проверок Core из Codex](ACCEPTANCE.md) · [Сравнение четырёх режимов приёмки](benchmarks/acceptance/README.md)
+
 [English](README.md) · [Инженерное ядро · 23 навыка](skillgraph/core_skills/README.ru.md) · [Четыре примера](skillgraph/skills/README.md) · [Памятка для агента](skillgraph/skills/README.md#памятка-для-агента) · [Лицензия](LICENSE)
 
 <img align="right" width="38%" src="skillgraph/skills/procedure.webp" alt="Лист с инструкциями превращается в граф с двумя ветвями">

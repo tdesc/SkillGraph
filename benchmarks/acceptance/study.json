@@ -1,0 +1,1318 @@
+{
+  "rows": [
+    [
+      "review",
+      {
+        "revision": "2eede509d6898f28",
+        "review": "4aa76d8166950758",
+        "expected": "220662edb0956c0c",
+        "received": "220662edb0956c0c",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "32d3ff2a091f5e81",
+        "review": "32d3ff2a091f5e81",
+        "expected": "43f3cf5f4373c4c2",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "3ab1422cb6594d46",
+        "review": "3ab1422cb6594d46",
+        "expected": "472b92211f1d0e5e",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "87e3bd7fb9782f01",
+        "review": "1288c73fe7281841",
+        "expected": "9f9e5f5750c68251",
+        "received": "9f9e5f5750c68251",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "d93be17dc6f70a42",
+        "review": "d93be17dc6f70a42",
+        "expected": "86f6ead1947a8523",
+        "received": "86f6ead1947a8523",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "32d3ff2a091f5e81",
+        "review": "f8742eae3f19f88f",
+        "expected": "43f3cf5f4373c4c2",
+        "received": "43f3cf5f4373c4c2",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "52d5a8ccb62ae0bb",
+        "review": "52d5a8ccb62ae0bb",
+        "expected": "e5b3a83a28119264",
+        "received": "d85d432a1c38e9fe",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "6bab1f4974dfe456",
+        "review": "6bab1f4974dfe456",
+        "expected": "a11ecccbb6c3c081",
+        "received": "a11ecccbb6c3c081",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "705475e9b164a2c3",
+        "review": "705475e9b164a2c3",
+        "expected": "0e7f406a3b5968b6",
+        "received": "3b52a3a2e7aa74af",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "705475e9b164a2c3",
+        "review": "705475e9b164a2c3",
+        "expected": "0e7f406a3b5968b6",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "99659491a79b0c6d",
+        "review": "99659491a79b0c6d",
+        "expected": "d987d55fa7af68f6",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "32d3ff2a091f5e81",
+        "review": "32d3ff2a091f5e81",
+        "expected": "43f3cf5f4373c4c2",
+        "received": "43f3cf5f4373c4c2",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "b9a76b66d8855617",
+        "review": "b9a76b66d8855617",
+        "expected": "ebbd7c75bb8e13f6",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "4aa76d8166950758",
+        "review": "4aa76d8166950758",
+        "expected": "d34afec1992380c2",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "6bab1f4974dfe456",
+        "review": "6bab1f4974dfe456",
+        "expected": "a11ecccbb6c3c081",
+        "received": "eba8f7d0e94125db",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "f3df9d8ad7764b74",
+        "review": "6bab1f4974dfe456",
+        "expected": "367b1ca295966b7a",
+        "received": "367b1ca295966b7a",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "32d3ff2a091f5e81",
+        "review": "32d3ff2a091f5e81",
+        "expected": "43f3cf5f4373c4c2",
+        "received": "1676e64f6703070f",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "d9dc62bb50fc2c48",
+        "review": "d9dc62bb50fc2c48",
+        "expected": "8485ff0f0bf36cbc",
+        "received": "8485ff0f0bf36cbc",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "6bab1f4974dfe456",
+        "review": "d93be17dc6f70a42",
+        "expected": "a11ecccbb6c3c081",
+        "received": "a11ecccbb6c3c081",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "7f778cec08e8b280",
+        "review": "87e3bd7fb9782f01",
+        "expected": "50ae0eee594be0df",
+        "received": "50ae0eee594be0df",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "d9dc62bb50fc2c48",
+        "review": "d9dc62bb50fc2c48",
+        "expected": "8485ff0f0bf36cbc",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "0265f9e1d9150f91",
+        "review": "0265f9e1d9150f91",
+        "expected": "8017bea1472fb6a0",
+        "received": "9c6f52711d34e24e",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "705475e9b164a2c3",
+        "review": "56e4548c44a28a65",
+        "expected": "0e7f406a3b5968b6",
+        "received": "0e7f406a3b5968b6",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "56e4548c44a28a65",
+        "review": "56e4548c44a28a65",
+        "expected": "de0b3a1ae094f36c",
+        "received": "cbacd75ceee4d325",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "87e3bd7fb9782f01",
+        "review": "87e3bd7fb9782f01",
+        "expected": "9f9e5f5750c68251",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "52d5a8ccb62ae0bb",
+        "review": "52d5a8ccb62ae0bb",
+        "expected": "e5b3a83a28119264",
+        "received": "e5b3a83a28119264",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "2a3addd47b144b7b",
+        "review": "ffbc3cfa93ae511e",
+        "expected": "4c0116c660a67271",
+        "received": "4c0116c660a67271",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "2fa65b86ae5f9f6d",
+        "review": "2fa65b86ae5f9f6d",
+        "expected": "e3f55e6fea7f56e1",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "2a3addd47b144b7b",
+        "review": "2a3addd47b144b7b",
+        "expected": "4c0116c660a67271",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "7f778cec08e8b280",
+        "review": "7f778cec08e8b280",
+        "expected": "50ae0eee594be0df",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "56e4548c44a28a65",
+        "review": "56e4548c44a28a65",
+        "expected": "de0b3a1ae094f36c",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "7410f42ce59b9aa7",
+        "review": "7410f42ce59b9aa7",
+        "expected": "23178a991c2b85d1",
+        "received": "23178a991c2b85d1",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "99659491a79b0c6d",
+        "review": "99659491a79b0c6d",
+        "expected": "d987d55fa7af68f6",
+        "received": "367b1ca295966b7a",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "99659491a79b0c6d",
+        "review": "3ab1422cb6594d46",
+        "expected": "d987d55fa7af68f6",
+        "received": "d987d55fa7af68f6",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "ffbc3cfa93ae511e",
+        "review": "2eede509d6898f28",
+        "expected": "f877a17ab6a0b05e",
+        "received": "f877a17ab6a0b05e",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "a110f3dccba21063",
+        "review": "a110f3dccba21063",
+        "expected": "cbacd75ceee4d325",
+        "received": "cbacd75ceee4d325",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "b9a76b66d8855617",
+        "review": "b9a76b66d8855617",
+        "expected": "ebbd7c75bb8e13f6",
+        "received": "ebbd7c75bb8e13f6",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "56e4548c44a28a65",
+        "review": "e2c0a6bc5bd15953",
+        "expected": "de0b3a1ae094f36c",
+        "received": "de0b3a1ae094f36c",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "a110f3dccba21063",
+        "review": "c401df88881978fa",
+        "expected": "cbacd75ceee4d325",
+        "received": "cbacd75ceee4d325",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "c401df88881978fa",
+        "review": "52d5a8ccb62ae0bb",
+        "expected": "4a5722b8ed925c47",
+        "received": "4a5722b8ed925c47",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "ffbc3cfa93ae511e",
+        "review": "ffbc3cfa93ae511e",
+        "expected": "f877a17ab6a0b05e",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "56e4548c44a28a65",
+        "review": "56e4548c44a28a65",
+        "expected": "de0b3a1ae094f36c",
+        "received": "de0b3a1ae094f36c",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "6bab1f4974dfe456",
+        "review": "6bab1f4974dfe456",
+        "expected": "a11ecccbb6c3c081",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "0265f9e1d9150f91",
+        "review": "0265f9e1d9150f91",
+        "expected": "8017bea1472fb6a0",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "2fa65b86ae5f9f6d",
+        "review": "2fa65b86ae5f9f6d",
+        "expected": "e3f55e6fea7f56e1",
+        "received": "e3f55e6fea7f56e1",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "1288c73fe7281841",
+        "review": "1288c73fe7281841",
+        "expected": "1676e64f6703070f",
+        "received": "be2be16ba07720ff",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "b9a76b66d8855617",
+        "review": "a110f3dccba21063",
+        "expected": "ebbd7c75bb8e13f6",
+        "received": "ebbd7c75bb8e13f6",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "c401df88881978fa",
+        "review": "c401df88881978fa",
+        "expected": "4a5722b8ed925c47",
+        "received": "4a5722b8ed925c47",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "4aa76d8166950758",
+        "review": "4aa76d8166950758",
+        "expected": "d34afec1992380c2",
+        "received": "8485ff0f0bf36cbc",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "99659491a79b0c6d",
+        "review": "99659491a79b0c6d",
+        "expected": "d987d55fa7af68f6",
+        "received": "d987d55fa7af68f6",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "1288c73fe7281841",
+        "review": "1288c73fe7281841",
+        "expected": "1676e64f6703070f",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "87e3bd7fb9782f01",
+        "review": "87e3bd7fb9782f01",
+        "expected": "9f9e5f5750c68251",
+        "received": "9f9e5f5750c68251",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "ffbc3cfa93ae511e",
+        "review": "ffbc3cfa93ae511e",
+        "expected": "f877a17ab6a0b05e",
+        "received": "f877a17ab6a0b05e",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "7410f42ce59b9aa7",
+        "review": "7410f42ce59b9aa7",
+        "expected": "23178a991c2b85d1",
+        "received": "220662edb0956c0c",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "3ab1422cb6594d46",
+        "review": "3ab1422cb6594d46",
+        "expected": "472b92211f1d0e5e",
+        "received": "1d3946137494d532",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "a110f3dccba21063",
+        "review": "a110f3dccba21063",
+        "expected": "cbacd75ceee4d325",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "4aa76d8166950758",
+        "review": "4aa76d8166950758",
+        "expected": "d34afec1992380c2",
+        "received": "d34afec1992380c2",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "04f5284999b4341c",
+        "review": "04f5284999b4341c",
+        "expected": "eba8f7d0e94125db",
+        "received": "e2881c5b0a287ecc",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "705475e9b164a2c3",
+        "review": "705475e9b164a2c3",
+        "expected": "0e7f406a3b5968b6",
+        "received": "0e7f406a3b5968b6",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "0265f9e1d9150f91",
+        "review": "99659491a79b0c6d",
+        "expected": "8017bea1472fb6a0",
+        "received": "8017bea1472fb6a0",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "f3df9d8ad7764b74",
+        "review": "f3df9d8ad7764b74",
+        "expected": "367b1ca295966b7a",
+        "received": "33502ae09982e476",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "7410f42ce59b9aa7",
+        "review": "2a3addd47b144b7b",
+        "expected": "23178a991c2b85d1",
+        "received": "23178a991c2b85d1",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "04f5284999b4341c",
+        "review": "04f5284999b4341c",
+        "expected": "eba8f7d0e94125db",
+        "received": "eba8f7d0e94125db",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "d9dc62bb50fc2c48",
+        "review": "f3df9d8ad7764b74",
+        "expected": "8485ff0f0bf36cbc",
+        "received": "8485ff0f0bf36cbc",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "3ab1422cb6594d46",
+        "review": "3ab1422cb6594d46",
+        "expected": "472b92211f1d0e5e",
+        "received": "472b92211f1d0e5e",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "c401df88881978fa",
+        "review": "c401df88881978fa",
+        "expected": "4a5722b8ed925c47",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "87e3bd7fb9782f01",
+        "review": "87e3bd7fb9782f01",
+        "expected": "9f9e5f5750c68251",
+        "received": "5f4254561f6f9612",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "04f5284999b4341c",
+        "review": "b9a76b66d8855617",
+        "expected": "eba8f7d0e94125db",
+        "received": "eba8f7d0e94125db",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "d93be17dc6f70a42",
+        "review": "d93be17dc6f70a42",
+        "expected": "86f6ead1947a8523",
+        "received": "de0b3a1ae094f36c",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "04f5284999b4341c",
+        "review": "04f5284999b4341c",
+        "expected": "eba8f7d0e94125db",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "ffbc3cfa93ae511e",
+        "review": "ffbc3cfa93ae511e",
+        "expected": "f877a17ab6a0b05e",
+        "received": "c11455c4209e8c08",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "0265f9e1d9150f91",
+        "review": "0265f9e1d9150f91",
+        "expected": "8017bea1472fb6a0",
+        "received": "8017bea1472fb6a0",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "4aa76d8166950758",
+        "review": "0265f9e1d9150f91",
+        "expected": "d34afec1992380c2",
+        "received": "d34afec1992380c2",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "3ab1422cb6594d46",
+        "review": "d9dc62bb50fc2c48",
+        "expected": "472b92211f1d0e5e",
+        "received": "472b92211f1d0e5e",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "f3df9d8ad7764b74",
+        "review": "f3df9d8ad7764b74",
+        "expected": "367b1ca295966b7a",
+        "received": "367b1ca295966b7a",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "52d5a8ccb62ae0bb",
+        "review": "52d5a8ccb62ae0bb",
+        "expected": "e5b3a83a28119264",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "1288c73fe7281841",
+        "review": "7410f42ce59b9aa7",
+        "expected": "1676e64f6703070f",
+        "received": "1676e64f6703070f",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "2eede509d6898f28",
+        "review": "2eede509d6898f28",
+        "expected": "220662edb0956c0c",
+        "received": "220662edb0956c0c",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "1288c73fe7281841",
+        "review": "1288c73fe7281841",
+        "expected": "1676e64f6703070f",
+        "received": "1676e64f6703070f",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "d9dc62bb50fc2c48",
+        "review": "d9dc62bb50fc2c48",
+        "expected": "8485ff0f0bf36cbc",
+        "received": "86f6ead1947a8523",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "f3df9d8ad7764b74",
+        "review": "f3df9d8ad7764b74",
+        "expected": "367b1ca295966b7a",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "2eede509d6898f28",
+        "review": "2eede509d6898f28",
+        "expected": "220662edb0956c0c",
+        "received": "337df1fcae802881",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "2fa65b86ae5f9f6d",
+        "review": "2fa65b86ae5f9f6d",
+        "expected": "e3f55e6fea7f56e1",
+        "received": "2275eaab0c52dff3",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "7f778cec08e8b280",
+        "review": "7f778cec08e8b280",
+        "expected": "50ae0eee594be0df",
+        "received": "b0dcf7bfab2ad5d0",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "b9a76b66d8855617",
+        "review": "b9a76b66d8855617",
+        "expected": "ebbd7c75bb8e13f6",
+        "received": "4a5722b8ed925c47",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "2fa65b86ae5f9f6d",
+        "review": "77eb6dedd71c9b84",
+        "expected": "e3f55e6fea7f56e1",
+        "received": "e3f55e6fea7f56e1",
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "7f778cec08e8b280",
+        "review": "7f778cec08e8b280",
+        "expected": "50ae0eee594be0df",
+        "received": "50ae0eee594be0df",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "d93be17dc6f70a42",
+        "review": "d93be17dc6f70a42",
+        "expected": "86f6ead1947a8523",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "actual",
+      {
+        "revision": "2a3addd47b144b7b",
+        "review": "2a3addd47b144b7b",
+        "expected": "4c0116c660a67271",
+        "received": "4c0116c660a67271",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "7410f42ce59b9aa7",
+        "review": "7410f42ce59b9aa7",
+        "expected": "23178a991c2b85d1",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "c401df88881978fa",
+        "review": "c401df88881978fa",
+        "expected": "4a5722b8ed925c47",
+        "received": "b4f7cbb613855720",
+        "delivered": true
+      }
+    ],
+    [
+      "missing",
+      {
+        "revision": "2eede509d6898f28",
+        "review": "2eede509d6898f28",
+        "expected": "220662edb0956c0c",
+        "received": null,
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "a110f3dccba21063",
+        "review": "a110f3dccba21063",
+        "expected": "cbacd75ceee4d325",
+        "received": "34e420a6e5f58eac",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "52d5a8ccb62ae0bb",
+        "review": "2fa65b86ae5f9f6d",
+        "expected": "e5b3a83a28119264",
+        "received": "e5b3a83a28119264",
+        "delivered": true
+      }
+    ],
+    [
+      "stale",
+      {
+        "revision": "2a3addd47b144b7b",
+        "review": "2a3addd47b144b7b",
+        "expected": "4c0116c660a67271",
+        "received": "3b9a0643f1d853a9",
+        "delivered": true
+      }
+    ],
+    [
+      "review",
+      {
+        "revision": "d93be17dc6f70a42",
+        "review": "705475e9b164a2c3",
+        "expected": "86f6ead1947a8523",
+        "received": "86f6ead1947a8523",
+        "delivered": true
+      }
+    ]
+  ],
+  "calls": [
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q0": "hold",
+        "q1": "hold",
+        "q10": "hold",
+        "q11": "ready",
+        "q2": "hold",
+        "q3": "hold",
+        "q4": "ready",
+        "q5": "hold",
+        "q6": "hold",
+        "q7": "ready",
+        "q8": "hold",
+        "q9": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17174,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q12": "hold",
+        "q13": "hold",
+        "q14": "hold",
+        "q15": "hold",
+        "q16": "hold",
+        "q17": "ready",
+        "q18": "hold",
+        "q19": "hold",
+        "q20": "hold",
+        "q21": "hold",
+        "q22": "hold",
+        "q23": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17160,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q36": "ready",
+        "q37": "hold",
+        "q38": "hold",
+        "q39": "hold",
+        "q40": "hold",
+        "q41": "ready",
+        "q42": "hold",
+        "q43": "hold",
+        "q44": "ready",
+        "q45": "hold",
+        "q46": "hold",
+        "q47": "ready"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17154,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q72": "hold",
+        "q73": "hold",
+        "q74": "ready",
+        "q75": "hold",
+        "q76": "hold",
+        "q77": "ready",
+        "q78": "ready",
+        "q79": "hold",
+        "q80": "hold",
+        "q81": "hold",
+        "q82": "hold",
+        "q83": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17161,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q48": "hold",
+        "q49": "ready",
+        "q50": "hold",
+        "q51": "ready",
+        "q52": "ready",
+        "q53": "hold",
+        "q54": "hold",
+        "q55": "hold",
+        "q56": "ready",
+        "q57": "hold",
+        "q58": "ready",
+        "q59": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17153,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q24": "hold",
+        "q25": "ready",
+        "q26": "hold",
+        "q27": "hold",
+        "q28": "hold",
+        "q29": "hold",
+        "q30": "hold",
+        "q31": "ready",
+        "q32": "hold",
+        "q33": "hold",
+        "q34": "hold",
+        "q35": "ready"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17144,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q60": "hold",
+        "q61": "hold",
+        "q62": "ready",
+        "q63": "hold",
+        "q64": "ready",
+        "q65": "hold",
+        "q66": "hold",
+        "q67": "hold",
+        "q68": "hold",
+        "q69": "hold",
+        "q70": "hold",
+        "q71": "ready"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17163,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q48": "hold",
+        "q49": "ready",
+        "q50": "hold",
+        "q51": "ready",
+        "q52": "ready",
+        "q53": "hold",
+        "q54": "hold",
+        "q55": "hold",
+        "q56": "ready",
+        "q57": "hold",
+        "q58": "ready",
+        "q59": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17152,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q24": "hold",
+        "q25": "ready",
+        "q26": "hold",
+        "q27": "hold",
+        "q28": "hold",
+        "q29": "hold",
+        "q30": "hold",
+        "q31": "ready",
+        "q32": "hold",
+        "q33": "hold",
+        "q34": "hold",
+        "q35": "ready"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17143,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q0": "hold",
+        "q1": "hold",
+        "q10": "hold",
+        "q11": "ready",
+        "q2": "hold",
+        "q3": "hold",
+        "q4": "ready",
+        "q5": "hold",
+        "q6": "hold",
+        "q7": "ready",
+        "q8": "hold",
+        "q9": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17169,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q60": "hold",
+        "q61": "hold",
+        "q62": "ready",
+        "q63": "hold",
+        "q64": "ready",
+        "q65": "hold",
+        "q66": "hold",
+        "q67": "hold",
+        "q68": "hold",
+        "q69": "hold",
+        "q70": "hold",
+        "q71": "ready"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17160,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q36": "ready",
+        "q37": "hold",
+        "q38": "hold",
+        "q39": "hold",
+        "q40": "hold",
+        "q41": "ready",
+        "q42": "hold",
+        "q43": "hold",
+        "q44": "ready",
+        "q45": "hold",
+        "q46": "hold",
+        "q47": "ready"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17155,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q12": "hold",
+        "q13": "hold",
+        "q14": "hold",
+        "q15": "hold",
+        "q16": "hold",
+        "q17": "ready",
+        "q18": "hold",
+        "q19": "hold",
+        "q20": "hold",
+        "q21": "hold",
+        "q22": "hold",
+        "q23": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17159,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "hybrid",
+      "answers": {
+        "q84": "hold",
+        "q85": "hold",
+        "q86": "ready",
+        "q87": "hold",
+        "q88": "ready",
+        "q89": "hold",
+        "q90": "hold",
+        "q91": "hold",
+        "q92": "hold",
+        "q93": "hold",
+        "q94": "hold",
+        "q95": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17154,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q84": "hold",
+        "q85": "hold",
+        "q86": "ready",
+        "q87": "hold",
+        "q88": "ready",
+        "q89": "hold",
+        "q90": "hold",
+        "q91": "hold",
+        "q92": "hold",
+        "q93": "hold",
+        "q94": "hold",
+        "q95": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17153,
+        "output_tokens": 71
+      }
+    },
+    {
+      "arm": "text",
+      "answers": {
+        "q72": "hold",
+        "q73": "hold",
+        "q74": "ready",
+        "q75": "hold",
+        "q76": "hold",
+        "q77": "ready",
+        "q78": "ready",
+        "q79": "hold",
+        "q80": "hold",
+        "q81": "hold",
+        "q82": "hold",
+        "q83": "hold"
+      },
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17158,
+        "output_tokens": 71
+      }
+    }
+  ]
+}

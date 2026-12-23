@@ -1,4 +1,10 @@
-import os, json, subprocess, re, random, hashlib, sys
+import os
+import json
+import subprocess
+import re
+import random
+import hashlib
+import sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from benchmarks.v10.trial import ask
