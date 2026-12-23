@@ -49,6 +49,10 @@ def check(p):
 
 
 def execute(args):
+    if args.cmd in ("v10", "v10-learn"):
+        from . import cli_v10
+
+        return cli_v10.run(args)
     if args.cmd == "v9":
         from . import cli_v9
 
@@ -200,6 +204,9 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="skillgraph")
     sub = parser.add_subparsers(dest="cmd", required=True)
     compose_cli.register(sub)
+    from . import cli_v10
+
+    cli_v10.register(sub)
     p = sub.add_parser("v9", help="Run local Core checks and bounded semantic batches")
     p.add_argument("mission", type=Path)
     p.add_argument(

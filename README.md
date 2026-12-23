@@ -8,6 +8,12 @@ Compile a Markdown procedure into a bounded [LangGraph](https://github.com/langc
 
 The [v3 automatic selector](V3.md#automatic-operation-selection) can choose a local computation from the task at runtime. Enable it with `--operation auto` on a version 3 plan.
 
+## Adaptive Model Routing · v10
+
+[Route bounded decisions](V10.md) across four profiles or two cascades, or learn from verified outcomes. [Compare seven modes on 96 real changes](benchmarks/v10/README.md).
+
+`skillbench v10 benchmarks/v10 --replay`
+
 ## Token Governor · v9
 
 [Run deterministic checks first](V9.md), forward only the unresolved questions to a bounded model batch and keep separate scopes apart. The first example runs offline. [Compare Medium and High on 48 new historical changes](benchmarks/v9/README.md).

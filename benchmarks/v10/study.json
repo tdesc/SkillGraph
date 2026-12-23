@@ -1,0 +1,4919 @@
+{
+  "calls": [
+    {
+      "answers": {
+        "q04": "B",
+        "q14": "C",
+        "q31": "D",
+        "q32": "B",
+        "q62": "A",
+        "q87": "B",
+        "q92": "C",
+        "q94": "A"
+      },
+      "arm": "luna-terra",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15213,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q14": "C",
+        "q31": "D",
+        "q32": "A",
+        "q62": "A",
+        "q87": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17855,
+        "output_tokens": 36
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q11": "A",
+        "q34": "A",
+        "q38": "A",
+        "q39": "B",
+        "q60": "D",
+        "q61": "D",
+        "q80": "B",
+        "q95": "D"
+      },
+      "arm": "luna-terra",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15136,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q38": "A",
+        "q95": "C"
+      },
+      "arm": "luna-terra",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17297,
+        "output_tokens": 21
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "B",
+        "q29": "A",
+        "q45": "D",
+        "q57": "D",
+        "q59": "A",
+        "q79": "D",
+        "q82": "D",
+        "q88": "B"
+      },
+      "arm": "adaptive",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18346,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q11": "A",
+        "q34": "A",
+        "q38": "A",
+        "q39": "B",
+        "q60": "D",
+        "q61": "D",
+        "q80": "B",
+        "q95": "C"
+      },
+      "arm": "terra-low",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18342,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q04": "B",
+        "q14": "C",
+        "q31": "D",
+        "q32": "B",
+        "q62": "A",
+        "q87": "B",
+        "q92": "C",
+        "q94": "A"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15214,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q14": "C",
+        "q31": "D",
+        "q32": "A",
+        "q62": "A",
+        "q87": "B"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17850,
+        "output_tokens": 36
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q32": "A"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16277,
+        "output_tokens": 26
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "B",
+        "q29": "D",
+        "q45": "A",
+        "q57": "A",
+        "q59": "A",
+        "q79": "C",
+        "q82": "B",
+        "q88": "D"
+      },
+      "arm": "luna-low",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15138,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q02": "B",
+        "q03": "B",
+        "q16": "C",
+        "q27": "B",
+        "q37": "B",
+        "q40": "B",
+        "q72": "C",
+        "q83": "C"
+      },
+      "arm": "adaptive",
+      "batch": 0,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17475,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q11": "D",
+        "q34": "A",
+        "q38": "A",
+        "q39": "B",
+        "q60": "D",
+        "q61": "D",
+        "q80": "B",
+        "q95": "C"
+      },
+      "arm": "adaptive",
+      "batch": 1,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17479,
+        "output_tokens": 86
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q02": "B",
+        "q03": "B",
+        "q16": "C",
+        "q27": "B",
+        "q37": "B",
+        "q40": "D",
+        "q72": "C",
+        "q83": "C"
+      },
+      "arm": "terra-low",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18338,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q04": "B",
+        "q14": "C",
+        "q31": "A",
+        "q32": "B",
+        "q62": "A",
+        "q87": "B",
+        "q92": "C",
+        "q94": "A"
+      },
+      "arm": "astra-medium",
+      "batch": 3,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17557,
+        "output_tokens": 114
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q11": "D",
+        "q34": "A",
+        "q38": "A",
+        "q39": "B",
+        "q60": "D",
+        "q61": "D",
+        "q80": "B",
+        "q95": "C"
+      },
+      "arm": "astra-medium",
+      "batch": 1,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17480,
+        "output_tokens": 122
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "D",
+        "q29": "D",
+        "q45": "D",
+        "q57": "A",
+        "q59": "A",
+        "q79": "A",
+        "q82": "D",
+        "q88": "B"
+      },
+      "arm": "astra-medium",
+      "batch": 2,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17483,
+        "output_tokens": 160
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q02": "B",
+        "q03": "B",
+        "q16": "C",
+        "q27": "B",
+        "q37": "B",
+        "q40": "B",
+        "q72": "C",
+        "q83": "C"
+      },
+      "arm": "astra-medium",
+      "batch": 0,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17476,
+        "output_tokens": 69
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q11": "D",
+        "q34": "A",
+        "q38": "A",
+        "q39": "B",
+        "q60": "D",
+        "q61": "D",
+        "q80": "B",
+        "q95": "C"
+      },
+      "arm": "astra-low",
+      "batch": 1,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17482,
+        "output_tokens": 80
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q04": "B",
+        "q14": "C",
+        "q31": "A",
+        "q32": "B",
+        "q62": "A",
+        "q87": "B",
+        "q92": "C",
+        "q94": "A"
+      },
+      "arm": "astra-low",
+      "batch": 3,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17557,
+        "output_tokens": 75
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q02": "B",
+        "q03": "B",
+        "q16": "C",
+        "q27": "B",
+        "q37": "B",
+        "q40": "B",
+        "q72": "C",
+        "q83": "C"
+      },
+      "arm": "astra-low",
+      "batch": 0,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17476,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q02": "B",
+        "q03": "B",
+        "q16": "C",
+        "q27": "B",
+        "q37": "B",
+        "q40": "B",
+        "q72": "C",
+        "q83": "C"
+      },
+      "arm": "full",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15127,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q37": "B",
+        "q72": "C"
+      },
+      "arm": "full",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17299,
+        "output_tokens": 21
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q04": "B",
+        "q14": "C",
+        "q31": "D",
+        "q32": "B",
+        "q62": "A",
+        "q87": "B",
+        "q92": "C",
+        "q94": "A"
+      },
+      "arm": "adaptive",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15213,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "D",
+        "q29": "D",
+        "q45": "D",
+        "q57": "A",
+        "q59": "A",
+        "q79": "A",
+        "q82": "D",
+        "q88": "B"
+      },
+      "arm": "astra-low",
+      "batch": 2,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17483,
+        "output_tokens": 81
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q04": "B",
+        "q14": "C",
+        "q31": "A",
+        "q32": "A",
+        "q62": "A",
+        "q87": "B",
+        "q92": "C",
+        "q94": "A"
+      },
+      "arm": "terra-low",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18421,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q11": "A",
+        "q34": "A",
+        "q38": "C",
+        "q39": "B",
+        "q60": "D",
+        "q61": "D",
+        "q80": "B",
+        "q95": "D"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15133,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q38": "A",
+        "q95": "C"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17298,
+        "output_tokens": 21
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q38": "A",
+        "q95": "C"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16432,
+        "output_tokens": 157
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q04": "B",
+        "q14": "C",
+        "q31": "D",
+        "q32": "B",
+        "q62": "A",
+        "q87": "B",
+        "q92": "C",
+        "q94": "A"
+      },
+      "arm": "luna-low",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15216,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "B",
+        "q29": "D",
+        "q45": "D",
+        "q57": "A",
+        "q59": "A",
+        "q79": "D",
+        "q82": "D",
+        "q88": "B"
+      },
+      "arm": "terra-low",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18347,
+        "output_tokens": 132
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "B",
+        "q29": "C",
+        "q45": "A",
+        "q57": "A",
+        "q59": "A",
+        "q79": "C",
+        "q82": "D",
+        "q88": "B"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 11648,
+        "input_tokens": 15136,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "B",
+        "q29": "A",
+        "q45": "D",
+        "q79": "B",
+        "q88": "B"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17755,
+        "output_tokens": 36
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q29": "D",
+        "q45": "D",
+        "q79": "C"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16598,
+        "output_tokens": 89
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q02": "B",
+        "q03": "B",
+        "q16": "C",
+        "q27": "B",
+        "q37": "B",
+        "q40": "A",
+        "q72": "C",
+        "q83": "C"
+      },
+      "arm": "luna-low",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15129,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q02": "B",
+        "q03": "B",
+        "q16": "C",
+        "q27": "B",
+        "q37": "B",
+        "q40": "A",
+        "q72": "C",
+        "q83": "C"
+      },
+      "arm": "luna-terra",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15130,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q37": "B",
+        "q40": "D",
+        "q72": "C"
+      },
+      "arm": "luna-terra",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17489,
+        "output_tokens": 26
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q11": "D",
+        "q34": "A",
+        "q38": "A",
+        "q39": "B",
+        "q60": "D",
+        "q61": "D",
+        "q80": "B",
+        "q95": "D"
+      },
+      "arm": "luna-low",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15135,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "B",
+        "q29": "C",
+        "q45": "A",
+        "q57": "A",
+        "q59": "A",
+        "q79": "C",
+        "q82": "B",
+        "q88": "D"
+      },
+      "arm": "luna-terra",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15139,
+        "output_tokens": 51
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q19": "B",
+        "q29": "D",
+        "q45": "D",
+        "q79": "B",
+        "q82": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17808,
+        "output_tokens": 36
+      },
+      "wave": 0
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "B",
+        "q17": "A",
+        "q47": "C",
+        "q70": "D",
+        "q76": "C",
+        "q78": "B",
+        "q93": "D"
+      },
+      "arm": "luna-low",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15135,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q13": "A",
+        "q49": "C",
+        "q50": "C",
+        "q51": "C",
+        "q64": "A",
+        "q74": "D",
+        "q81": "D",
+        "q85": "A"
+      },
+      "arm": "luna-low",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15108,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q00": "D",
+        "q07": "B",
+        "q10": "C",
+        "q43": "C",
+        "q48": "A",
+        "q63": "C",
+        "q89": "D",
+        "q91": "D"
+      },
+      "arm": "luna-terra",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15040,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q10": "A",
+        "q43": "C",
+        "q48": "A",
+        "q63": "C"
+      },
+      "arm": "luna-terra",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17585,
+        "output_tokens": 68
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "C",
+        "q22": "D",
+        "q35": "B",
+        "q36": "C",
+        "q53": "D",
+        "q65": "D",
+        "q68": "C"
+      },
+      "arm": "adaptive",
+      "batch": 3,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17296,
+        "output_tokens": 138
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q69": "B"
+      },
+      "arm": "adaptive",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 13929,
+        "output_tokens": 16
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "D",
+        "q17": "A",
+        "q47": "A",
+        "q70": "B",
+        "q76": "C",
+        "q78": "B",
+        "q93": "D"
+      },
+      "arm": "astra-medium",
+      "batch": 2,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17482,
+        "output_tokens": 123
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q47": "A",
+        "q70": "B",
+        "q76": "C",
+        "q78": "B",
+        "q93": "D"
+      },
+      "arm": "adaptive",
+      "batch": 2,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16987,
+        "output_tokens": 71
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "D",
+        "q17": "A"
+      },
+      "arm": "adaptive",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14225,
+        "output_tokens": 26
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "B",
+        "q22": "D",
+        "q35": "B",
+        "q36": "D",
+        "q53": "C",
+        "q65": "D",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15146,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "C",
+        "q36": "C",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17658,
+        "output_tokens": 99
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "A",
+        "q36": "C"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16429,
+        "output_tokens": 47
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "C",
+        "q22": "D",
+        "q35": "B",
+        "q36": "C",
+        "q53": "D",
+        "q65": "D",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "astra-medium",
+      "batch": 3,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17495,
+        "output_tokens": 183
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "B",
+        "q22": "D",
+        "q35": "B",
+        "q36": "A",
+        "q53": "C",
+        "q65": "D",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15149,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "B",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17504,
+        "output_tokens": 26
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "D",
+        "q17": "A",
+        "q47": "C",
+        "q70": "B",
+        "q76": "C",
+        "q78": "B",
+        "q93": "D"
+      },
+      "arm": "terra-low",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18340,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q00": "D",
+        "q07": "B",
+        "q89": "D",
+        "q91": "D"
+      },
+      "arm": "adaptive",
+      "batch": 0,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16736,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q10": "B",
+        "q43": "C",
+        "q48": "A",
+        "q63": "C"
+      },
+      "arm": "adaptive",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14374,
+        "output_tokens": 31
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q00": "B",
+        "q07": "B",
+        "q10": "A",
+        "q43": "C",
+        "q48": "A",
+        "q63": "C",
+        "q89": "A",
+        "q91": "D"
+      },
+      "arm": "terra-low",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18244,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "D",
+        "q17": "A",
+        "q47": "A",
+        "q70": "B",
+        "q76": "A",
+        "q78": "B",
+        "q93": "D"
+      },
+      "arm": "astra-low",
+      "batch": 2,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17476,
+        "output_tokens": 75
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "D",
+        "q17": "A",
+        "q47": "C",
+        "q70": "D",
+        "q76": "C",
+        "q78": "B",
+        "q93": "D"
+      },
+      "arm": "luna-terra",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15132,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "B",
+        "q17": "A",
+        "q70": "B",
+        "q76": "C"
+      },
+      "arm": "luna-terra",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17830,
+        "output_tokens": 64
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "B",
+        "q22": "D",
+        "q35": "B",
+        "q36": "D",
+        "q53": "A",
+        "q65": "D",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "luna-low",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15150,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q13": "A",
+        "q49": "C",
+        "q50": "C",
+        "q51": "C",
+        "q64": "A",
+        "q74": "D",
+        "q81": "B",
+        "q85": "A"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 11648,
+        "input_tokens": 15106,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q64": "A",
+        "q74": "B",
+        "q81": "D",
+        "q85": "C"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17647,
+        "output_tokens": 31
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q74": "B",
+        "q81": "D",
+        "q85": "C"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16613,
+        "output_tokens": 44
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q00": "D",
+        "q07": "B",
+        "q10": "A",
+        "q43": "C",
+        "q48": "A",
+        "q63": "C",
+        "q89": "D",
+        "q91": "D"
+      },
+      "arm": "luna-low",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15037,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q00": "D",
+        "q07": "B",
+        "q10": "D",
+        "q43": "C",
+        "q48": "A",
+        "q63": "D",
+        "q89": "D",
+        "q91": "D"
+      },
+      "arm": "full",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15033,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q10": "A",
+        "q43": "C",
+        "q48": "A",
+        "q63": "C"
+      },
+      "arm": "full",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17586,
+        "output_tokens": 31
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q10": "A",
+        "q63": "D"
+      },
+      "arm": "full",
+      "batch": 0,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16354,
+        "output_tokens": 44
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q13": "A",
+        "q49": "C",
+        "q50": "C",
+        "q51": "C",
+        "q64": "A",
+        "q74": "B",
+        "q81": "D",
+        "q85": "C"
+      },
+      "arm": "luna-terra",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 11648,
+        "input_tokens": 15107,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q64": "A",
+        "q81": "D",
+        "q85": "D"
+      },
+      "arm": "luna-terra",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17491,
+        "output_tokens": 26
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q00": "B",
+        "q07": "B",
+        "q10": "A",
+        "q43": "C",
+        "q48": "A",
+        "q63": "D",
+        "q89": "D",
+        "q91": "D"
+      },
+      "arm": "astra-low",
+      "batch": 0,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17382,
+        "output_tokens": 66
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "C",
+        "q22": "D",
+        "q35": "B",
+        "q36": "C",
+        "q53": "D",
+        "q65": "D",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "astra-low",
+      "batch": 3,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17489,
+        "output_tokens": 80
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "D",
+        "q17": "A",
+        "q47": "C",
+        "q70": "D",
+        "q76": "C",
+        "q78": "B",
+        "q93": "D"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15131,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q06": "D",
+        "q09": "D",
+        "q17": "A",
+        "q70": "B",
+        "q76": "C"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17827,
+        "output_tokens": 70
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q70": "B"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16292,
+        "output_tokens": 16
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q13": "A",
+        "q49": "C",
+        "q50": "C",
+        "q51": "C",
+        "q64": "A",
+        "q74": "B",
+        "q81": "D",
+        "q85": "C"
+      },
+      "arm": "astra-low",
+      "batch": 1,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17451,
+        "output_tokens": 93
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q13": "A",
+        "q49": "A",
+        "q50": "C",
+        "q51": "C",
+        "q74": "B"
+      },
+      "arm": "adaptive",
+      "batch": 1,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16909,
+        "output_tokens": 69
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q64": "A",
+        "q81": "D",
+        "q85": "C"
+      },
+      "arm": "adaptive",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14282,
+        "output_tokens": 26
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q13": "A",
+        "q49": "C",
+        "q50": "C",
+        "q51": "C",
+        "q64": "A",
+        "q74": "B",
+        "q81": "D",
+        "q85": "C"
+      },
+      "arm": "terra-low",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18317,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q13": "A",
+        "q49": "C",
+        "q50": "C",
+        "q51": "C",
+        "q64": "A",
+        "q74": "B",
+        "q81": "D",
+        "q85": "C"
+      },
+      "arm": "astra-medium",
+      "batch": 1,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17451,
+        "output_tokens": 74
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q21": "B",
+        "q22": "D",
+        "q35": "B",
+        "q36": "A",
+        "q53": "D",
+        "q65": "D",
+        "q68": "C",
+        "q69": "B"
+      },
+      "arm": "terra-low",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18357,
+        "output_tokens": 51
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q00": "B",
+        "q07": "B",
+        "q10": "A",
+        "q43": "C",
+        "q48": "A",
+        "q63": "D",
+        "q89": "D",
+        "q91": "D"
+      },
+      "arm": "astra-medium",
+      "batch": 0,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17382,
+        "output_tokens": 110
+      },
+      "wave": 1
+    },
+    {
+      "answers": {
+        "q01": "D",
+        "q05": "A",
+        "q18": "B",
+        "q24": "B",
+        "q52": "C",
+        "q56": "B",
+        "q67": "C",
+        "q75": "C"
+      },
+      "arm": "luna-terra",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15029,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q18": "D",
+        "q52": "D",
+        "q56": "A",
+        "q75": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17607,
+        "output_tokens": 31
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q01": "D",
+        "q05": "A",
+        "q18": "D",
+        "q24": "B",
+        "q52": "C",
+        "q56": "B",
+        "q67": "C",
+        "q75": "B"
+      },
+      "arm": "terra-low",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18241,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q23": "B",
+        "q41": "C",
+        "q42": "C",
+        "q77": "C",
+        "q84": "C",
+        "q86": "A",
+        "q90": "B"
+      },
+      "arm": "terra-low",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18187,
+        "output_tokens": 94
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q01": "D",
+        "q05": "A",
+        "q18": "B",
+        "q24": "B",
+        "q52": "C",
+        "q56": "A",
+        "q67": "C",
+        "q75": "B"
+      },
+      "arm": "luna-low",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15028,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q20": "D",
+        "q25": "A",
+        "q26": "A",
+        "q30": "D",
+        "q33": "D",
+        "q44": "D",
+        "q58": "D",
+        "q66": "A"
+      },
+      "arm": "astra-low",
+      "batch": 2,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17317,
+        "output_tokens": 76
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q01": "D",
+        "q05": "A",
+        "q18": "A",
+        "q24": "B",
+        "q52": "B",
+        "q56": "B",
+        "q67": "C",
+        "q75": "B"
+      },
+      "arm": "astra-low",
+      "batch": 1,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17371,
+        "output_tokens": 85
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q08": "C",
+        "q12": "B",
+        "q28": "B",
+        "q46": "A",
+        "q54": "D",
+        "q55": "D",
+        "q71": "A",
+        "q73": "B"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14983,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q46": "A",
+        "q54": "A",
+        "q55": "D"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17402,
+        "output_tokens": 26
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q54": "A"
+      },
+      "arm": "full",
+      "batch": 3,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16219,
+        "output_tokens": 63
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q23": "B",
+        "q41": "B",
+        "q42": "A",
+        "q77": "C",
+        "q84": "D",
+        "q86": "A",
+        "q90": "B"
+      },
+      "arm": "luna-low",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14982,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q20": "A",
+        "q25": "A",
+        "q26": "B",
+        "q30": "D",
+        "q33": "C",
+        "q44": "D",
+        "q58": "D",
+        "q66": "A"
+      },
+      "arm": "luna-low",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14974,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q20": "D",
+        "q25": "B",
+        "q26": "B",
+        "q30": "D",
+        "q33": "C",
+        "q44": "D",
+        "q58": "D",
+        "q66": "A"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14972,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q25": "A",
+        "q26": "A",
+        "q44": "D"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17345,
+        "output_tokens": 26
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q25": "A",
+        "q26": "A"
+      },
+      "arm": "full",
+      "batch": 2,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16346,
+        "output_tokens": 49
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q08": "C",
+        "q12": "B",
+        "q28": "B",
+        "q46": "A",
+        "q54": "D",
+        "q55": "D",
+        "q71": "A",
+        "q73": "B"
+      },
+      "arm": "astra-low",
+      "batch": 3,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17328,
+        "output_tokens": 76
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q23": "B",
+        "q41": "B",
+        "q42": "C",
+        "q77": "C",
+        "q84": "D",
+        "q86": "A",
+        "q90": "B"
+      },
+      "arm": "full",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14980,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q90": "B"
+      },
+      "arm": "full",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17213,
+        "output_tokens": 21
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q23": "B",
+        "q41": "B",
+        "q42": "C",
+        "q77": "C",
+        "q84": "C",
+        "q86": "A"
+      },
+      "arm": "adaptive",
+      "batch": 0,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17052,
+        "output_tokens": 58
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q90": "D"
+      },
+      "arm": "adaptive",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14003,
+        "output_tokens": 21
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q08": "C",
+        "q12": "B",
+        "q28": "B",
+        "q46": "A",
+        "q54": "D",
+        "q55": "D",
+        "q71": "A",
+        "q73": "B"
+      },
+      "arm": "astra-medium",
+      "batch": 3,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17330,
+        "output_tokens": 97
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q20": "D",
+        "q25": "B",
+        "q26": "B",
+        "q30": "D",
+        "q33": "D",
+        "q44": "D",
+        "q58": "D",
+        "q66": "A"
+      },
+      "arm": "terra-low",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18181,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q52": "D",
+        "q56": "B",
+        "q75": "C"
+      },
+      "arm": "adaptive",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14251,
+        "output_tokens": 26
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q01": "D",
+        "q05": "A",
+        "q18": "A",
+        "q24": "B",
+        "q67": "C"
+      },
+      "arm": "adaptive",
+      "batch": 1,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16860,
+        "output_tokens": 36
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q46": "A",
+        "q54": "D",
+        "q55": "D"
+      },
+      "arm": "adaptive",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14194,
+        "output_tokens": 26
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q08": "C",
+        "q12": "B",
+        "q28": "B",
+        "q71": "A",
+        "q73": "B"
+      },
+      "arm": "adaptive",
+      "batch": 3,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16870,
+        "output_tokens": 36
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q08": "C",
+        "q12": "B",
+        "q28": "B",
+        "q46": "A",
+        "q54": "C",
+        "q55": "C",
+        "q71": "A",
+        "q73": "B"
+      },
+      "arm": "luna-low",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14981,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q01": "D",
+        "q05": "A",
+        "q18": "A",
+        "q24": "B",
+        "q52": "C",
+        "q56": "B",
+        "q67": "C",
+        "q75": "B"
+      },
+      "arm": "astra-medium",
+      "batch": 1,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17377,
+        "output_tokens": 95
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q20": "D",
+        "q25": "A",
+        "q26": "B",
+        "q30": "D",
+        "q33": "D",
+        "q44": "D",
+        "q58": "D",
+        "q66": "A"
+      },
+      "arm": "astra-medium",
+      "batch": 2,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17321,
+        "output_tokens": 84
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q08": "C",
+        "q12": "B",
+        "q28": "B",
+        "q46": "A",
+        "q54": "D",
+        "q55": "C",
+        "q71": "A",
+        "q73": "B"
+      },
+      "arm": "terra-low",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 18196,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q23": "B",
+        "q41": "B",
+        "q42": "C",
+        "q77": "C",
+        "q84": "C",
+        "q86": "A",
+        "q90": "B"
+      },
+      "arm": "astra-low",
+      "batch": 0,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17323,
+        "output_tokens": 71
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q23": "B",
+        "q41": "A",
+        "q42": "C",
+        "q77": "C",
+        "q84": "D",
+        "q86": "A",
+        "q90": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 0,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14981,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q41": "C",
+        "q90": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 0,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17365,
+        "output_tokens": 26
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q01": "D",
+        "q05": "A",
+        "q18": "B",
+        "q24": "B",
+        "q52": "C",
+        "q56": "B",
+        "q67": "C",
+        "q75": "B"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 15028,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q18": "D",
+        "q52": "D",
+        "q56": "A",
+        "q75": "B"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17604,
+        "output_tokens": 31
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q18": "A",
+        "q52": "D",
+        "q56": "B"
+      },
+      "arm": "full",
+      "batch": 1,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16547,
+        "output_tokens": 104
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q20": "D",
+        "q30": "D",
+        "q33": "D",
+        "q58": "D",
+        "q66": "A"
+      },
+      "arm": "adaptive",
+      "batch": 2,
+      "profile": "astra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 16912,
+        "output_tokens": 36
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q25": "A",
+        "q26": "B",
+        "q44": "D"
+      },
+      "arm": "adaptive",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14139,
+        "output_tokens": 26
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q08": "C",
+        "q12": "B",
+        "q28": "B",
+        "q46": "A",
+        "q54": "C",
+        "q55": "D",
+        "q71": "A",
+        "q73": "B"
+      },
+      "arm": "luna-terra",
+      "batch": 3,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14988,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q46": "A",
+        "q54": "A",
+        "q55": "A"
+      },
+      "arm": "luna-terra",
+      "batch": 3,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17403,
+        "output_tokens": 26
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q15": "A",
+        "q23": "B",
+        "q41": "B",
+        "q42": "C",
+        "q77": "C",
+        "q84": "C",
+        "q86": "A",
+        "q90": "B"
+      },
+      "arm": "astra-medium",
+      "batch": 0,
+      "profile": "astra-medium",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17321,
+        "output_tokens": 77
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q20": "D",
+        "q25": "A",
+        "q26": "B",
+        "q30": "D",
+        "q33": "D",
+        "q44": "C",
+        "q58": "D",
+        "q66": "A"
+      },
+      "arm": "luna-terra",
+      "batch": 2,
+      "profile": "luna-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 14975,
+        "output_tokens": 51
+      },
+      "wave": 2
+    },
+    {
+      "answers": {
+        "q25": "A",
+        "q26": "B",
+        "q33": "D",
+        "q44": "D"
+      },
+      "arm": "luna-terra",
+      "batch": 2,
+      "profile": "terra-low",
+      "usage": {
+        "cached_input_tokens": 0,
+        "input_tokens": 17532,
+        "output_tokens": 31
+      },
+      "wave": 2
+    }
+  ],
+  "cases": [
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 0,
+      "id": "q37",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 0,
+      "id": "q95",
+      "link": "A",
+      "local": {
+        "A": [
+          9,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          9,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 0,
+      "id": "q82",
+      "link": "D",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 0,
+      "id": "q32",
+      "link": "B",
+      "local": {
+        "A": [
+          1,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 1,
+      "id": "q83",
+      "link": "C",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 1,
+      "id": "q38",
+      "link": "A",
+      "local": {
+        "A": [
+          1,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 1,
+      "id": "q19",
+      "link": "C",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 1,
+      "id": "q62",
+      "link": "A",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 2,
+      "id": "q72",
+      "link": "C",
+      "local": {
+        "A": [
+          27,
+          8
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          27,
+          8
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 2,
+      "id": "q61",
+      "link": "D",
+      "local": {
+        "A": [
+          9,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          9,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 2,
+      "id": "q59",
+      "link": "A",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 2,
+      "id": "q14",
+      "link": "C",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 3,
+      "id": "q16",
+      "link": "C",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 3,
+      "id": "q39",
+      "link": "B",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 3,
+      "id": "q79",
+      "link": "C",
+      "local": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 3,
+      "id": "q31",
+      "link": "A",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 4,
+      "id": "q02",
+      "link": "B",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 4,
+      "id": "q34",
+      "link": "A",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "A",
+      "group": 4,
+      "id": "q45",
+      "link": "D",
+      "local": {
+        "A": [
+          7,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          7,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "A",
+      "group": 4,
+      "id": "q87",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "A",
+      "group": 5,
+      "id": "q40",
+      "link": "B",
+      "local": {
+        "A": [
+          7,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          7,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "A",
+      "group": 5,
+      "id": "q60",
+      "link": "D",
+      "local": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "A",
+      "group": 5,
+      "id": "q29",
+      "link": "D",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "A",
+      "group": 5,
+      "id": "q92",
+      "link": "C",
+      "local": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "A",
+      "group": 6,
+      "id": "q03",
+      "link": "B",
+      "local": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "A",
+      "group": 6,
+      "id": "q80",
+      "link": "B",
+      "local": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "B",
+      "group": 6,
+      "id": "q88",
+      "link": "D",
+      "local": {
+        "A": [
+          7,
+          4
+        ],
+        "B": 3,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          7,
+          4
+        ],
+        "B": 3,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "BD",
+      "group": 6,
+      "id": "q94",
+      "link": "A",
+      "local": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 2
+      },
+      "remote": {
+        "A": [
+          4,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 2
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 7,
+      "id": "q27",
+      "link": "B",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 7,
+      "id": "q11",
+      "link": "D",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "A",
+      "group": 7,
+      "id": "q57",
+      "link": "A",
+      "local": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "A",
+      "group": 7,
+      "id": "q04",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "A",
+      "group": 8,
+      "id": "q07",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "BCD",
+      "group": 8,
+      "id": "q49",
+      "link": "D",
+      "local": {
+        "A": [
+          16,
+          2
+        ],
+        "B": 1,
+        "C": 2,
+        "D": 1
+      },
+      "remote": {
+        "A": [
+          16,
+          2
+        ],
+        "B": 1,
+        "C": 2,
+        "D": 1
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "C",
+      "group": 8,
+      "id": "q70",
+      "link": "B",
+      "local": {
+        "A": [
+          81,
+          3
+        ],
+        "B": 0,
+        "C": 23,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          81,
+          3
+        ],
+        "B": 0,
+        "C": 23,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "D",
+      "group": 8,
+      "id": "q35",
+      "link": "C",
+      "local": {
+        "A": [
+          4,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "remote": {
+        "A": [
+          4,
+          4
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "D",
+      "group": 9,
+      "id": "q10",
+      "link": "B",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 6
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 6
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 9,
+      "id": "q51",
+      "link": "C",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "B",
+      "group": 9,
+      "id": "q17",
+      "link": "A",
+      "local": {
+        "A": [
+          9,
+          4
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          9,
+          4
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 9,
+      "id": "q22",
+      "link": "D",
+      "local": {
+        "A": [
+          7,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          7,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 10,
+      "id": "q63",
+      "link": "C",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "BD",
+      "group": 10,
+      "id": "q74",
+      "link": "B",
+      "local": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 1
+      },
+      "remote": {
+        "A": [
+          8,
+          1
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 1
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 10,
+      "id": "q09",
+      "link": "B",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 10,
+      "id": "q36",
+      "link": "C",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "B",
+      "group": 11,
+      "id": "q48",
+      "link": "A",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 11,
+      "id": "q64",
+      "link": "A",
+      "local": {
+        "A": [
+          8,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          8,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 11,
+      "id": "q06",
+      "link": "D",
+      "local": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "B",
+      "group": 11,
+      "id": "q69",
+      "link": "B",
+      "local": {
+        "A": [
+          5,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          5,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 12,
+      "id": "q89",
+      "link": "D",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 12,
+      "id": "q81",
+      "link": "D",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "B",
+      "group": 12,
+      "id": "q47",
+      "link": "C",
+      "local": {
+        "A": [
+          14,
+          4
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          14,
+          4
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "B",
+      "group": 12,
+      "id": "q53",
+      "link": "D",
+      "local": {
+        "A": [
+          3,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          3
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 13,
+      "id": "q91",
+      "link": "D",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "B",
+      "group": 13,
+      "id": "q13",
+      "link": "A",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 13,
+      "id": "q93",
+      "link": "A",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "A",
+      "group": 13,
+      "id": "q65",
+      "link": "D",
+      "local": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "A",
+      "group": 14,
+      "id": "q43",
+      "link": "C",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "A",
+      "group": 14,
+      "id": "q85",
+      "link": "C",
+      "local": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 14,
+      "id": "q76",
+      "link": "A",
+      "local": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 14,
+      "id": "q21",
+      "link": "A",
+      "local": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          7,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "B",
+      "group": 15,
+      "id": "q00",
+      "link": "B",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 15,
+      "id": "q50",
+      "link": "C",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 15,
+      "id": "q78",
+      "link": "B",
+      "local": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          6,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "BC",
+      "group": 15,
+      "id": "q68",
+      "link": "C",
+      "local": {
+        "A": [
+          45,
+          1
+        ],
+        "B": 1,
+        "C": 9,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          45,
+          1
+        ],
+        "B": 1,
+        "C": 9,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "A",
+      "group": 16,
+      "id": "q77",
+      "link": "D",
+      "local": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 16,
+      "id": "q75",
+      "link": "A",
+      "local": {
+        "A": [
+          9,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          9,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "A",
+      "group": 16,
+      "id": "q33",
+      "link": "D",
+      "local": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          5,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 16,
+      "id": "q46",
+      "link": "A",
+      "local": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 17,
+      "id": "q90",
+      "link": "B",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 17,
+      "id": "q56",
+      "link": "B",
+      "local": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "B",
+      "group": 17,
+      "id": "q20",
+      "link": "D",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "D",
+      "group": 17,
+      "id": "q73",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "remote": {
+        "A": [
+          2,
+          2
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 18,
+      "id": "q41",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 18,
+      "id": "q18",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 18,
+      "id": "q66",
+      "link": "A",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "D",
+      "group": 18,
+      "id": "q71",
+      "link": "A",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 1
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 19,
+      "id": "q15",
+      "link": "A",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 19,
+      "id": "q01",
+      "link": "D",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 19,
+      "id": "q44",
+      "link": "D",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 19,
+      "id": "q12",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "B",
+      "group": 20,
+      "id": "q42",
+      "link": "C",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "B",
+      "group": 20,
+      "id": "q24",
+      "link": "B",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "B",
+      "group": 20,
+      "id": "q58",
+      "link": "D",
+      "local": {
+        "A": [
+          25,
+          6
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          25,
+          6
+        ],
+        "B": 2,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 20,
+      "id": "q08",
+      "link": "C",
+      "local": {
+        "A": [
+          9,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          9,
+          3
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 21,
+      "id": "q23",
+      "link": "B",
+      "local": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "C",
+      "flags": "",
+      "group": 21,
+      "id": "q67",
+      "link": "C",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "B",
+      "group": 21,
+      "id": "q25",
+      "link": "A",
+      "local": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          0,
+          0
+        ],
+        "B": 1,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 21,
+      "id": "q54",
+      "link": "D",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 22,
+      "id": "q84",
+      "link": "C",
+      "local": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          5,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 22,
+      "id": "q52",
+      "link": "C",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 22,
+      "id": "q26",
+      "link": "A",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": null,
+      "flags": "",
+      "group": 22,
+      "id": "q55",
+      "link": "D",
+      "local": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          1,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 23,
+      "id": "q86",
+      "link": "A",
+      "local": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          2,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "A",
+      "flags": "",
+      "group": 23,
+      "id": "q05",
+      "link": "A",
+      "local": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          4,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "D",
+      "flags": "",
+      "group": 23,
+      "id": "q30",
+      "link": "D",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    },
+    {
+      "ambiguous": false,
+      "cue": "B",
+      "flags": "",
+      "group": 23,
+      "id": "q28",
+      "link": "B",
+      "local": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "remote": {
+        "A": [
+          3,
+          1
+        ],
+        "B": 0,
+        "C": 0,
+        "D": 0
+      }
+    }
+  ]
+}

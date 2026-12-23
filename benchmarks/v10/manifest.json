@@ -1,0 +1,23 @@
+{
+  "base": "79a3f876b653166049032ae45e23e18ac4396800",
+  "files": {
+    "benchmarks/transfer/inventory.py": "5db77730d14f91c82e79d7243cbe92a09574723d37a2765fb6a5428d1787be82",
+    "benchmarks/transfer/prepare.py": "e97f4c5f55f0ac17da662b8ca8a78660aee2ee536e7dbb0b0693667279520b18",
+    "benchmarks/v10/PLAN.md": "91a63a130976e466b2169e8b585c3299dc80e41283149d1ec275d0af0595961c",
+    "benchmarks/v10/prepare.py": "33d3bfbe7ce96acb1f33310ec7a3efca4c1946c493c98d617bac97c4c38afc89",
+    "benchmarks/v10/trial.py": "fdfd123c58123ec612cf64238ce8e03dd9e8c7ad358e7383df800d60d3e91c98",
+    "benchmarks/v9/trial.py": "7d8f4b0dc73b6a666b80c98c27b304e22e4d3a2928d8936827098035abe6acd2",
+    "skillgraph/bench_v4.py": "0deaed150d61065b49a77a9dd5df87eae43c191249e2915a61ae6c95390c6ff6",
+    "skillgraph/bench_v6.py": "36621e1022f77b4d7e72ccf4c1752d507d44ce9264c9b5efc558470392b5773f",
+    "skillgraph/study.py": "10cd0f57f209c33b809c98373c7ce70160d2c0567f184b84d3c145f376c6ea05",
+    "skillgraph/study_v6.py": "07c3d7fab80906f3b46fcabf37c508c5e7f1d74c7dc31996bfcb6c3182e6d1e8",
+    "skillgraph/study_v9.py": "9e20bacc8002bdbc0c37c083dd0355f29607f20efffa6a3dee74b21affc331d2",
+    "skillgraph/transfer.py": "47cf19c7c3e9a04bf821b428edc74f3a820163f11d3c4f2a1e6dbb84e9b0c871",
+    "skillgraph/v10.py": "e240924fa0a321fe40bc0caf1e3383501d5d2f44826bf1f4eca7283ac41cf2c8",
+    "skillgraph/v4.py": "f9fd0176e386dde129a540e5c88e014edfe2ef8892cc46f6cfdcd6572a0a2d1f",
+    "skillgraph/v9.py": "5eb09954cfe3f60165966d467ce2e5cb82761fcc7dd2ceccbcbed7f6e97e5e99"
+  },
+  "inputs": "2c405dca068c92cf45251b3a5b1dd63086a352076f336e591dede2abf0b864fb",
+  "ledger": "77884c2d344d56984aaf98b6e18db529526b1d1ca0bd89849a56dd87cf280af1",
+  "study": "da082b223b5bd39f4c405a25ac11cca07da20ab14fd1124762970c163d565ca5"
+}
