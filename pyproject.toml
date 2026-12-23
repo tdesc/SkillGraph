@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "skillgraph-workflows"
-version = "0.10.0.dev1"
+version = "0.11.0.dev1"
 license = "LicenseRef-SkillGraph"
 license-files = ["LICENSE"]
 readme = "README.md"
