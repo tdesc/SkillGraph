@@ -52,3 +52,10 @@ credit excludes unconfirmed positives. A delivery problem does not change
 the checked diagnosis. Confirmed failures and mismatches raise delivery
 pressure. Unknown outcomes and policy refusals are not confirmed failures.
 A new unresolved episode never retries a prior effect automatically.
+
+Protocol amendment after ranking and before any inspection or scoring.
+Sol ranked x156 AECDC. Keep every raw answer. For all arms, preserve the
+first occurrence of each letter and append missing letters in menu order
+(AECDB here). Reject other lengths and foreign letters. Keep the original
+lock as preflight.json. Report a sensitivity check dropping x156 from the
+paired score, without retraining. No solver reroll.

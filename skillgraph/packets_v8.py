@@ -49,9 +49,16 @@ def plan_jobs(questions):
         )
 
 
+def permutation(item):
+    """Stable completion of duplicate letters, identical in every arm."""
+    letters = item["rank"].replace(" ", "")
+    require(len(letters) == len(CODES) and set(letters) <= set(CODES), "bad alphabet")
+    return ranking(dict(item, rank="".join(dict.fromkeys([*letters, *CODES]))))
+
+
 def proposals(raw):
     return {
-        k: ranking(item)
+        k: permutation(item)
         for i, g in batches()
         for k, item in decode(raw, f"plan-{i:02}", g).items()
     }
