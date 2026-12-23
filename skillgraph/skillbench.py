@@ -135,6 +135,7 @@ def main():
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("demo")
     for name, help_text in (
+        ("v9", "Compare Token Governor cost and matched effort"),
         ("transfer", "Score or replay anonymized PR review routes"),
         (
             "v8",
@@ -201,14 +202,21 @@ def main():
     p.add_argument("--model", default=MODEL)
     p.add_argument("--endpoint", default=LOCAL)
     args = parser.parse_args()
-    if args.action in ("v4", "v5", "v6", "v7", "v8", "transfer", "tokens"):
+    if args.action in ("v4", "v5", "v6", "v7", "v8", "v9", "transfer", "tokens"):
         from . import study
 
         try:
             if args.action == "tokens":
                 result = study.usage(study.ledger(args.calls).values())
             else:
-                from . import study_v5, study_v6, study_v7, study_v8, transfer_analysis
+                from . import (
+                    study_v5,
+                    study_v6,
+                    study_v7,
+                    study_v8,
+                    study_v9,
+                    transfer_analysis,
+                )
 
                 scorer = {
                     "v4": study,
@@ -216,12 +224,13 @@ def main():
                     "v6": study_v6,
                     "v7": study_v7,
                     "v8": study_v8,
+                    "v9": study_v9,
                     "transfer": transfer_analysis,
                 }[args.action]
                 result, rows = scorer.score(
                     args.study,
                     args.replay
-                    if args.action in ("v7", "v8", "transfer")
+                    if args.action in ("v7", "v8", "v9", "transfer")
                     else args.calls,
                 )
                 if args.details:

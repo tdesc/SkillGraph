@@ -49,6 +49,10 @@ def check(p):
 
 
 def execute(args):
+    if args.cmd == "v9":
+        from . import cli_v9
+
+        return cli_v9.run(args)
     if args.cmd == "v8":
         from . import cli_v8
 
@@ -196,6 +200,13 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="skillgraph")
     sub = parser.add_subparsers(dest="cmd", required=True)
     compose_cli.register(sub)
+    p = sub.add_parser("v9", help="Run local Core checks and bounded semantic batches")
+    p.add_argument("mission", type=Path)
+    p.add_argument(
+        "--endpoint",
+        help="Send only semantic questions and choices to a trusted chat-completions endpoint",
+    )
+    p.add_argument("--model")
     for version in ("v6", "v7", "v8"):
         p = sub.add_parser(
             version, help="Synthesize read-only probes with optional local feedback"
