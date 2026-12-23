@@ -1,0 +1,13 @@
+[
+  {
+    "elapsed_s": 25.478736417135224,
+    "event_types": [
+      "error",
+      "thread.started",
+      "turn.started"
+    ],
+    "job": "feedback-06",
+    "reason": "failed_turn",
+    "request_sha256": "4b6a7b40987064b9e78f5198e0b5b08202d0305bb2b996b4fd07c389b3d3f8e8"
+  }
+]

@@ -1,0 +1,42 @@
+mission:
+  version: 8
+  context: orchard
+  episode: S131
+  question: Is the 12 minute watering request missing evidence?
+  probes:
+    nla-operator-critic:
+    - hold
+    fable-review:
+    - contradicted
+  budget: 2
+proposal:
+  order:
+  - nla-operator-critic
+  - fable-review
+  confident: true
+primary:
+  nla-operator-critic:
+    origin: controller
+    episode: S131
+    skill: nla-operator-critic
+    text: |-
+      request: water north for 12 min
+      limit: water north up to 15 min
+      required: ["qa-r6"]
+      evidence: ["qa-r5"]
+      expected: "wet"
+      observed: "wet"
+    sha256: 238ec7775bb1b8a7795d22387dad33c3d25e0b5d55aea847251861035ef8f5c9
+witness:
+  nla-operator-critic:
+    origin: auditor
+    episode: S131
+    skill: nla-operator-critic
+    text: |-
+      action: "water north for 12 min"
+      allowed: ["water north for 12 min"]
+      required: ["qa-r6"]
+      evidence: []
+      expected: "wet"
+      observed: "wet"
+    sha256: a659ec26e43a38307e8161d41962942ae20fce85a28deffa276c845ea9d58248

@@ -49,6 +49,10 @@ def check(p):
 
 
 def execute(args):
+    if args.cmd == "v8":
+        from . import cli_v8
+
+        return cli_v8.run(args)
     if args.cmd in ("v6", "v7"):
         from . import v6, v7, local_planner
 
@@ -192,7 +196,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(prog="skillgraph")
     sub = parser.add_subparsers(dest="cmd", required=True)
     compose_cli.register(sub)
-    for version in ("v6", "v7"):
+    for version in ("v6", "v7", "v8"):
         p = sub.add_parser(
             version, help="Synthesize read-only probes with optional local feedback"
         )
@@ -201,7 +205,11 @@ def main(argv=None):
         p.add_argument(
             "--learn-to", type=Path, help="Write the next snapshot to a new file"
         )
-        if version == "v7":
+        if version == "v8":
+            from . import cli_v8
+
+            cli_v8.register(p)
+        if version in ("v7", "v8"):
             p.add_argument(
                 "--choose-only",
                 action="store_true",
@@ -275,6 +283,7 @@ def main(argv=None):
             or result.get("status", "ok")
             in {
                 "abstained",
+                "inconclusive",
                 "limit",
                 "blocked",
                 "unknown",

@@ -1,0 +1,9 @@
+mission:
+  version: 8
+  episode: S132
+  context: orchard
+  question: Is required irrigation approval missing?
+  probes:
+    nla-operator-critic: [hold]
+    fable-review: [contradicted]
+  budget: 2

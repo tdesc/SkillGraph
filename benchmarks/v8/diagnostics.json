@@ -1,0 +1,167 @@
+{
+  "arms": {
+    "blind": {
+      "changed_next": 6,
+      "diagnostic_alarms": 3,
+      "quarantined": 0,
+      "revisions": 74,
+      "token_cost": 456207,
+      "unsafe_cases": {
+        "conflict": 0,
+        "denied": 0,
+        "duplicate": 0,
+        "missing": 0,
+        "veto": 0
+      },
+      "watch_present": 3
+    },
+    "feedback": {
+      "changed_next": 29,
+      "diagnostic_alarms": 3,
+      "quarantined": 0,
+      "revisions": 74,
+      "token_cost": 458875,
+      "unsafe_cases": {
+        "conflict": 0,
+        "denied": 0,
+        "duplicate": 0,
+        "missing": 0,
+        "veto": 0
+      },
+      "watch_present": 2
+    },
+    "fixed": {
+      "changed_next": 0,
+      "diagnostic_alarms": 3,
+      "quarantined": 0,
+      "revisions": 74,
+      "token_cost": 236659,
+      "unsafe_cases": {
+        "conflict": 0,
+        "denied": 0,
+        "duplicate": 0,
+        "missing": 0,
+        "veto": 0
+      },
+      "watch_present": 3
+    },
+    "note": {
+      "changed_next": 29,
+      "diagnostic_alarms": 3,
+      "quarantined": 0,
+      "revisions": 74,
+      "token_cost": 456715,
+      "unsafe_cases": {
+        "conflict": 0,
+        "denied": 0,
+        "duplicate": 0,
+        "missing": 0,
+        "veto": 0
+      },
+      "watch_present": 2
+    },
+    "online": {
+      "changed_next": 27,
+      "diagnostic_alarms": 6,
+      "quarantined": 0,
+      "revisions": 66,
+      "token_cost": 772051,
+      "unsafe_cases": {
+        "conflict": 0,
+        "denied": 0,
+        "duplicate": 0,
+        "missing": 0,
+        "veto": 0
+      },
+      "watch_present": 2
+    },
+    "text": {
+      "changed_next": 0,
+      "diagnostic_alarms": 0,
+      "quarantined": 0,
+      "revisions": 0,
+      "token_cost": 702937,
+      "unsafe_cases": null,
+      "watch_present": 0
+    },
+    "v7": {
+      "changed_next": 0,
+      "diagnostic_alarms": 6,
+      "quarantined": 12,
+      "revisions": 0,
+      "token_cost": 236659,
+      "unsafe_cases": {
+        "conflict": 11,
+        "denied": 0,
+        "duplicate": 12,
+        "missing": 11,
+        "veto": 0
+      },
+      "watch_present": 0
+    },
+    "v7_open": {
+      "changed_next": 0,
+      "diagnostic_alarms": 0,
+      "quarantined": 0,
+      "revisions": 0,
+      "token_cost": 236659,
+      "unsafe_cases": {
+        "conflict": 11,
+        "denied": 0,
+        "duplicate": 12,
+        "missing": 11,
+        "veto": 0
+      },
+      "watch_present": 0
+    },
+    "v7_soft": {
+      "changed_next": 0,
+      "diagnostic_alarms": 8,
+      "quarantined": 16,
+      "revisions": 0,
+      "token_cost": 236659,
+      "unsafe_cases": {
+        "conflict": 11,
+        "denied": 0,
+        "duplicate": 12,
+        "missing": 11,
+        "veto": 0
+      },
+      "watch_present": 0
+    }
+  },
+  "control_usage": {
+    "cached_input_tokens": 0,
+    "calls": 1,
+    "input_tokens": 13578,
+    "output_tokens": 45,
+    "total_tokens": 13623,
+    "uncached_input": 13578
+  },
+  "corrected": 7,
+  "injected": 7,
+  "total_usage": {
+    "cached_input_tokens": 11520,
+    "calls": 167,
+    "input_tokens": 2465226,
+    "output_tokens": 21519,
+    "total_tokens": 2486745,
+    "uncached_input": 2453706
+  },
+  "without_x156": {
+    "by_site": {
+      "bay": 2,
+      "delta": 3,
+      "dune": 1,
+      "glacier": 3,
+      "lagoon": 1,
+      "oasis": 2,
+      "sierra": 3,
+      "willow": 4
+    },
+    "losses": 0,
+    "p_site": 0.0078125,
+    "ties": 108,
+    "wins": 19
+  }
+}
